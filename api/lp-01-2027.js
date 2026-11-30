@@ -85,9 +85,10 @@ module.exports = async (req, res) => {
     'IP: ' + ip
   ].join('\n');
 
-  // HighLevel stores this tag as lowercase: lp-01-2027 (id ma1LRgUBP5WlkmGyTqTb).
-  // Reuses existing consent + UTM tag patterns. Does not apply skier-ad or other December tags.
-  const tags = ['lp-01-2027'];
+  // Campaign tag lp-01-2027 (id ma1LRgUBP5WlkmGyTqTb) plus publication tag
+  // boise-foothills-living (id rUYEJV4K8gHgA1dYcHhe). HighLevel stores tags lowercase.
+  // Also reuses consent + UTM tag patterns. Does not apply skier-ad or other December tags.
+  const tags = ['lp-01-2027', 'boise-foothills-living'];
   if (utm.utm_source) tags.push('src:' + utm.utm_source);
   if (utm.utm_medium) tags.push('medium:' + utm.utm_medium);
   if (utm.utm_campaign) tags.push('campaign:' + utm.utm_campaign);

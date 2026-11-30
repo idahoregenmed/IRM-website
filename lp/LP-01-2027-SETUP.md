@@ -22,16 +22,16 @@ The HighLevel API can list forms but cannot create them. Do **not** edit the Dec
 4. Rename the copy **LP-01-2027**.
 5. Keep first name, last name, phone, email, and the same SMS/email consent wording: *“By submitting, you agree to be contacted by Idaho Regenerative Medicine by text or email about your request. Message and data rates may apply. Reply STOP to opt out.”*
 6. Add an optional short-text field: **What’s going on? (optional)**.
-7. Apply tag **lp-01-2027** (already created, id `ma1LRgUBP5WlkmGyTqTb`).
+7. Apply tags **lp-01-2027** (id `ma1LRgUBP5WlkmGyTqTb`) and **boise-foothills-living** (id `rUYEJV4K8gHgA1dYcHhe`). Both already exist.
 8. Publish the form and copy the LeadConnector embed iframe.
 9. Replace the placeholder inside `<template id="hl-fallback">` in `lp/01-2027.html` with that iframe (keep UTM query passthrough on the iframe `src`).
 
 ## Tags and workflows
 
-- New tag created via API: **lp-01-2027** (`ma1LRgUBP5WlkmGyTqTb`). HighLevel stores tag names lowercase.
-- Native form also applies existing consent tags (`sms-consent` / `no-sms-consent`) and UTM tags (`src:`, `medium:`, `campaign:`) the same way `/consult` does. It does **not** apply `skier-ad` or `consult-landing-page`.
-- No published workflow is clearly tied by name to the December consult form or `skier-ad` tag. Recommended: add a **new** workflow (or a new trigger) for tag `lp-01-2027`. Do not edit existing workflows to do this unless staff choose to.
+- Tags created via API: **lp-01-2027** (`ma1LRgUBP5WlkmGyTqTb`) and **boise-foothills-living** (`rUYEJV4K8gHgA1dYcHhe`). HighLevel stores tag names lowercase.
+- Native form applies both of those tags, plus existing consent tags (`sms-consent` / `no-sms-consent`) and UTM tags (`src:`, `medium:`, `campaign:`). It does **not** apply `skier-ad` or `consult-landing-page`.
+- No published workflow is clearly tied by name to the December consult form or `skier-ad` tag. Recommended: add a **new** workflow (or a new trigger) for tags `lp-01-2027` and `boise-foothills-living`. Do not edit existing workflows to do this unless staff choose to.
 
 ## Naming scheme
 
-Pattern: `LP-MM-YYYY`. A second page in the same month gets a letter suffix (`LP-01-2027-B`). The one-page scheme PDF is `IRM_Landing_Page_Naming_Scheme.pdf` (delivered with the January ad files).
+Pattern: `LP-MM-YYYY`. A second page in the same month gets a letter suffix (`LP-01-2027-B`). Each ad page’s tag set is its `LP-MM-YYYY` tag plus the publication tag (for this page: `lp-01-2027` + `boise-foothills-living`). The one-page scheme PDF is `IRM_Landing_Page_Naming_Scheme.pdf` (delivered with the January ad files).
