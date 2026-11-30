@@ -87,3 +87,12 @@
       .catch(function () { clearTimeout(to); fallback(); });
   });
 })();
+
+/* Header: translucent at top, more opaque once scrolled (matches main site nav) */
+(function () {
+  var header = document.querySelector('.lp-header');
+  if (!header) return;
+  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 12); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
