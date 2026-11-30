@@ -88,11 +88,21 @@
   });
 })();
 
-/* Header: translucent at top, more opaque once scrolled (matches main site nav) */
+/* Header: translucent at top, firmer once scrolled, slides away on scroll down and back on scroll up */
 (function () {
   var header = document.querySelector('.lp-header');
   if (!header) return;
-  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 12); }
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+  var lastY = window.scrollY, ticking = false;
+  function update() {
+    var y = window.scrollY;
+    header.classList.toggle('is-scrolled', y > 12);
+    if (y > 80 && y > lastY + 4) header.classList.add('is-hidden');
+    else if (y < lastY - 4 || y <= 80) header.classList.remove('is-hidden');
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
 })();
