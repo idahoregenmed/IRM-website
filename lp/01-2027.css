@@ -345,3 +345,14 @@ button, input, textarea { font: inherit; }
   .lp-row { grid-template-columns: 1fr; }
   .lp-hero { padding-top: 32px; }
 }
+
+/* Mobile / tablet: header scrolls away with the page (same fix as the December /consult page) */
+@media (max-width: 768px) {
+  .lp-header {
+    position: relative;
+    transform: none !important;
+    background: #f8f1ec;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
