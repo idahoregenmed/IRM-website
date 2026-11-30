@@ -74,11 +74,11 @@
           if (window.fbq) window.fbq('track', 'Lead');
         } else if (x.s === 422) {
           btn.disabled = false;
-          btn.textContent = 'Request your complimentary consultation';
+          btn.textContent = 'Request your complimentary Get to Know You Consult';
           showErr('Please check your phone number and email and try again.');
         } else if (x.s === 429) {
           btn.disabled = false;
-          btn.textContent = 'Request your complimentary consultation';
+          btn.textContent = 'Request your complimentary Get to Know You Consult';
           showErr('Too many attempts. Please try again in a few minutes.');
         } else {
           fallback();
