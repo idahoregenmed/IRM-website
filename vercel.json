@@ -9,6 +9,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.idahoregenmed.com"
+        }
+      ],
+      "destination": "https://idahoregenmed.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

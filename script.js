@@ -20,7 +20,7 @@
     const goToVirtualScheduling = event => {
       event.preventDefault();
       event.stopPropagation();
-      window.location.href = './scheduling.html#telehealth';
+      window.location.href = '/scheduling#telehealth';
     };
 
     label.addEventListener('click', goToVirtualScheduling);
@@ -28,6 +28,17 @@
       if (event.key === 'Enter' || event.key === ' ') goToVirtualScheduling(event);
     });
   });
+
+
+  /* clean URLs: ./page.html -> /page (keeps query strings and anchors) */
+  const cleanHref = url => {
+    if (typeof url !== 'string') return url;
+    const m = url.match(/^\.\/([A-Za-z0-9_\-/]*)\.html([?#].*)?$/);
+    if (!m) return url;
+    const tail = m[2] || '';
+    if (m[1] === 'index' || m[1] === '') return tail ? '/' + tail : '/';
+    return '/' + m[1] + tail;
+  };
 
   const conditionMenuItems = [
     { title: 'What We Help With', url: './conditions.html' },
@@ -48,14 +59,14 @@
 
   const buildConditionLink = item => {
     const link = document.createElement('a');
-    link.href = item.url;
+    link.href = cleanHref(item.url);
     link.textContent = item.title;
     if (item.url.replace('./', '') === currentFile) link.classList.add('is-active');
     return link;
   };
 
   const enhanceConditionMenus = () => {
-    const desktopConditionLink = $('.nav__links > a[href="./conditions.html"]');
+    const desktopConditionLink = $('.nav__links > a[href="/conditions"]');
     if (desktopConditionLink && !desktopConditionLink.closest('.nav__item')) {
       const item = document.createElement('div');
       item.className = 'nav__item nav__item--conditions';
@@ -63,7 +74,7 @@
       const trigger = document.createElement('a');
       trigger.className = 'nav__trigger';
       if (conditionFiles.includes(currentFile)) trigger.classList.add('is-active');
-      trigger.href = './conditions.html';
+      trigger.href = '/conditions';
       trigger.textContent = 'What We Help With';
 
       const dropdown = document.createElement('div');
@@ -75,7 +86,7 @@
       desktopConditionLink.replaceWith(item);
     }
 
-    const mobileConditionLink = $('.mobile > a[href="./conditions.html"]');
+    const mobileConditionLink = $('.mobile > a[href="/conditions"]');
     if (mobileConditionLink && !document.getElementById('mobileConditions')) {
       const accordion = document.createElement('div');
       accordion.className = 'mobile__accordion';
@@ -102,7 +113,7 @@
 
   const buildNavLink = item => {
     const link = document.createElement('a');
-    link.href = item.url;
+    link.href = cleanHref(item.url);
     link.textContent = item.title;
     if (item.url.replace('./', '') === currentFile) link.classList.add('is-active');
     return link;
@@ -110,17 +121,17 @@
 
   const enhanceAssessmentMenus = () => {
     const desktopDropdown = $('.nav__dropdown[aria-label="Assessment submenu"]');
-    if (desktopDropdown && !desktopDropdown.querySelector('[href="./new-patients.html"]')) {
+    if (desktopDropdown && !desktopDropdown.querySelector('[href="/new-patients"]')) {
       desktopDropdown.innerHTML = '';
       assessmentMenuItems.forEach(item => desktopDropdown.append(buildNavLink(item)));
     }
 
-    const desktopTrigger = $('.nav__item .nav__trigger[href="./assessment.html"]');
+    const desktopTrigger = $('.nav__item .nav__trigger[href="/assessment"]');
     if (desktopTrigger && assessmentFiles.includes(currentFile)) {
       desktopTrigger.classList.add('is-active');
     }
 
-    const mobileAssessmentLink = $('.mobile > a[href="./assessment.html"]');
+    const mobileAssessmentLink = $('.mobile > a[href="/assessment"]');
     if (mobileAssessmentLink && !document.getElementById('mobileAssessment')) {
       const accordion = document.createElement('div');
       accordion.className = 'mobile__accordion';
@@ -147,8 +158,8 @@
 
   const enhanceTherapiesMenus = () => {
     const therapiesGrid = $('.nav__dropdown[aria-label="Therapies submenu"] .nav__dropdown-grid');
-    if (therapiesGrid && !therapiesGrid.querySelector('[href="./stem-cell-therapies.html"]')) {
-      const biologicsLink = therapiesGrid.querySelector('[href="./biologics.html"]');
+    if (therapiesGrid && !therapiesGrid.querySelector('[href="/stem-cell-therapies"]')) {
+      const biologicsLink = therapiesGrid.querySelector('[href="/biologics"]');
       therapySubMenuItems.forEach(item => {
         const link = buildNavLink(item);
         link.classList.add('nav__dropdown-sub');
@@ -159,17 +170,17 @@
         }
       });
       const indexLink = document.createElement('a');
-      indexLink.href = './therapies.html#therapy-index';
+      indexLink.href = '/therapies#therapy-index';
       indexLink.textContent = 'Browse all therapies →';
       indexLink.className = 'nav__dropdown-more';
       therapiesGrid.append(indexLink);
     }
 
     const mobileTherapiesPanel = document.getElementById('mobileTherapies');
-    if (mobileTherapiesPanel && !mobileTherapiesPanel.querySelector('[href="./stem-cell-therapies.html"]')) {
+    if (mobileTherapiesPanel && !mobileTherapiesPanel.querySelector('[href="/stem-cell-therapies"]')) {
       therapySubMenuItems.forEach(item => mobileTherapiesPanel.append(buildNavLink(item)));
       const indexLink = document.createElement('a');
-      indexLink.href = './therapies.html#therapy-index';
+      indexLink.href = '/therapies#therapy-index';
       indexLink.textContent = 'Browse all therapies';
       mobileTherapiesPanel.append(indexLink);
     }
@@ -187,10 +198,10 @@
       startHere.innerHTML = `
         <h4>Start here</h4>
         <ul class="footer__links">
-          <li><a href="./new-patients.html">New Patients</a></li>
-          <li><a href="./before-your-visit.html">Before Your Visit</a></li>
-          <li><a href="./regenerative-medicine-boise.html">Boise &amp; Treasure Valley</a></li>
-          <li><a href="./virtual-appointments.html">Virtual Appointments</a></li>
+          <li><a href="/new-patients">New Patients</a></li>
+          <li><a href="/before-your-visit">Before Your Visit</a></li>
+          <li><a href="/regenerative-medicine-boise">Boise &amp; Treasure Valley</a></li>
+          <li><a href="/virtual-appointments">Virtual Appointments</a></li>
         </ul>
       `;
       const exploreDiv = exploreCol.closest('div');
@@ -226,7 +237,8 @@
       .some((node) => {
         try {
           const data = JSON.parse(node.textContent || '');
-          return data['@type'] === 'BreadcrumbList';
+          const nodes = Array.isArray(data) ? data : (Array.isArray(data['@graph']) ? data['@graph'] : [data]);
+          return nodes.some(node => node && node['@type'] === 'BreadcrumbList');
         } catch {
           return false;
         }
@@ -341,7 +353,7 @@
     section.className = 'page-section page-section--crosslinks';
     const cards = items.map(item => {
       const note = item.note ? `<p>${item.note}</p>` : '';
-      return `<a class="crosslink-card" href="${item.url}"><span class="crosslink-card__label">${item.label || 'Connected path'}</span><h3>${item.title}</h3>${note}<span class="crosslink-card__cta">Explore</span></a>`;
+      return `<a class="crosslink-card" href="${cleanHref(item.url)}"><span class="crosslink-card__label">${item.label || 'Connected path'}</span><h3>${item.title}</h3>${note}<span class="crosslink-card__cta">Explore</span></a>`;
     }).join('');
     section.innerHTML = `
       <div class="container">
@@ -470,7 +482,7 @@
     }
     results.forEach(result => {
       const link = document.createElement('a');
-      link.href = result.url;
+      link.href = cleanHref(result.url);
       link.textContent = result.title;
       resultsEl.append(link);
     });
@@ -486,7 +498,7 @@
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const first = makeSearchResults(input.value)[0];
-      if (first) window.location.href = first.url;
+      if (first) window.location.href = cleanHref(first.url);
     });
   };
 
@@ -767,7 +779,8 @@
   const hasFaqSchema = () => $$('script[type="application/ld+json"]').some(s => {
     try {
       const data = JSON.parse(s.textContent);
-      return data['@type'] === 'FAQPage';
+      const nodes = Array.isArray(data) ? data : (Array.isArray(data['@graph']) ? data['@graph'] : [data]);
+      return nodes.some(node => node && node['@type'] === 'FAQPage');
     } catch { return false; }
   });
 
