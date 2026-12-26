@@ -330,6 +330,7 @@ button, input, textarea { font: inherit; }
   color: var(--disclaim);
 }
 .lp-footer__bottom a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.lp-footer .footer__disambiguation { margin: 12px auto 0; font-size: 0.68rem; line-height: 1.45; color: var(--disclaim); }
 
 @media (max-width: 860px) {
   .lp-hero__grid, .lp-form-layout, .lp-steps, .lp-footer__grid { grid-template-columns: 1fr; }
