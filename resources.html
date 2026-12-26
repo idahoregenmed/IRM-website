@@ -26,46 +26,191 @@
   <link rel="icon" type="image/png" href="./assets/irm-dna-circle-blue.png" />
   <link rel="stylesheet" href="./styles.css" />
   <link rel="stylesheet" href="./contact.css" />
+  <script type="application/ld+json" data-schema="entity">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://idahoregenmed.com/#clinic",
+      "name": "Idaho Regenerative Medicine",
+      "legalName": "Natural Healing Dynamics LLC",
+      "alternateName": "Natural Healing Dynamics LLC d/b/a Idaho Regenerative Medicine",
+      "url": "https://idahoregenmed.com/",
+      "logo": "https://idahoregenmed.com/assets/irm-dna-circle-blue.png",
+      "image": "https://idahoregenmed.com/assets/irm-logo-blue-on-white.jpg",
+      "telephone": "+1-208-370-2380",
+      "email": "info@idahoregenmed.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5513 N Glenwood St Suite C",
+        "addressLocality": "Garden City",
+        "addressRegion": "ID",
+        "postalCode": "83714",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.6629,
+        "longitude": -116.2783
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Boise"
+        },
+        {
+          "@type": "City",
+          "name": "Meridian"
+        },
+        {
+          "@type": "City",
+          "name": "Eagle"
+        },
+        {
+          "@type": "City",
+          "name": "Nampa"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Treasure Valley"
+        },
+        {
+          "@type": "State",
+          "name": "Idaho"
+        }
+      ],
+      "medicalSpecialty": [
+        "Regenerative Medicine",
+        "Naturopathic Medicine",
+        "Physical Medicine"
+      ],
+      "founder": {
+        "@id": "https://idahoregenmed.com/#dr-walton"
+      },
+      "employee": {
+        "@id": "https://idahoregenmed.com/#dr-walton"
+      },
+      "description": "Doctor-led naturopathic regenerative medicine clinic in the Treasure Valley, serving patients from Boise, Meridian, Eagle, and Nampa."
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://idahoregenmed.com/#dr-walton",
+      "name": "Dr. Sara Jo Walton, NMD",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Founder and Medical Director",
+      "url": "https://idahoregenmed.com/connect-with-the-experts",
+      "worksFor": {
+        "@id": "https://idahoregenmed.com/#clinic"
+      },
+      "medicalSpecialty": [
+        "Regenerative Medicine",
+        "Naturopathic Medicine",
+        "Physical Medicine"
+      ],
+      "description": "Dr. Sara Jo Walton, NMD, is the founder and medical director of Idaho Regenerative Medicine, a naturopathic regenerative medicine clinic in the Treasure Valley."
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://idahoregenmed.com/resources#webpage",
+      "url": "https://idahoregenmed.com/resources",
+      "name": "Resources",
+      "author": {
+        "@id": "https://idahoregenmed.com/#dr-walton"
+      },
+      "reviewedBy": {
+        "@id": "https://idahoregenmed.com/#dr-walton"
+      },
+      "publisher": {
+        "@id": "https://idahoregenmed.com/#clinic"
+      },
+      "about": {
+        "@id": "https://idahoregenmed.com/#clinic"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://idahoregenmed.com/#website",
+        "name": "Idaho Regenerative Medicine",
+        "url": "https://idahoregenmed.com/"
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-schema="breadcrumb" data-breadcrumb-schema="static">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://idahoregenmed.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Resources",
+      "item": "https://idahoregenmed.com/resources"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav" id="nav">
     <div class="nav__inner">
-      <a class="brand" href="./index.html" aria-label="Idaho Regenerative Medicine home"><img class="brand__mark" src="./assets/irm-dna-blue.png" alt="" /><span class="brand__wordmark"><span class="brand__name">Idaho Regenerative Medicine</span><span class="brand__sub">Garden City · Boise, ID</span><span class="brand__virtual">Virtual Appointments</span></span></a>
-      <nav class="nav__links" aria-label="Primary"><a href="./approach.html">Approach</a><a href="./conditions.html">What We Help With</a><div class="nav__item"><a class="nav__trigger" href="./assessment.html">Assessment</a><div class="nav__dropdown" aria-label="Assessment submenu"><a href="./assessment.html">Assessment Overview</a><a href="./get-to-know-you-consult.html">Get to Know You Consult</a><a href="./scheduling.html">Scheduling</a></div></div><div class="nav__item"><a class="nav__trigger" href="./therapies.html">Therapies</a><div class="nav__dropdown nav__dropdown--wide" aria-label="Therapies submenu"><div class="nav__dropdown-grid"><a href="./therapies.html">Therapies Overview</a><a href="./regenerative-orthopedics.html">Regenerative Orthopedics</a><a href="./biologics.html">Biologics</a><a href="./hormone-optimization.html">Hormone Optimization</a><a href="./metabolic-health.html">Metabolic Optimization</a><a href="./iv-nutrient-therapy.html">IV Therapy</a><a href="./ozone-therapy.html">Ozone Therapy</a><a href="./total-nervous-system-reset.html">Total Nervous System Reset™</a><a href="./rehabilitation.html">Rehabilitation</a><a href="./peptide-therapy.html">Peptide Therapy</a><a href="./regenerative-aesthetics.html">Regenerative Aesthetics</a></div></div></div><div class="nav__item"><a class="nav__trigger is-active" href="./resources.html">Resources</a><div class="nav__dropdown" aria-label="Resources submenu"><a href="./scheduling.html">Scheduling</a><a href="./resources.html" class="is-active">Resources Overview</a><a href="./connect-with-the-experts.html">Connect with the Experts</a><a href="./vitality-reserve.html">Vitality Reserve™</a><a href="./story-behind-irm.html">The Story Behind IRM</a><a href="./book.html">Book &amp; Philosophy</a></div></div></nav>
-      <div class="nav__cta"><a class="btn btn--primary" href="./scheduling.html">Book Now</a></div>
+      <a class="brand" href="/" aria-label="Idaho Regenerative Medicine home"><img class="brand__mark" src="./assets/irm-dna-blue.png" alt="" /><span class="brand__wordmark"><span class="brand__name">Idaho Regenerative Medicine</span><span class="brand__sub">Garden City · Boise, ID</span><span class="brand__virtual">Virtual Appointments</span></span></a>
+      <nav class="nav__links" aria-label="Primary"><a href="/approach">Approach</a><a href="/conditions">What We Help With</a><div class="nav__item"><a class="nav__trigger" href="/assessment">Assessment</a><div class="nav__dropdown" aria-label="Assessment submenu"><a href="/assessment">Assessment Overview</a><a href="/get-to-know-you-consult">Get to Know You Consult</a><a href="/scheduling">Scheduling</a></div></div><div class="nav__item"><a class="nav__trigger" href="/therapies">Therapies</a><div class="nav__dropdown nav__dropdown--wide" aria-label="Therapies submenu"><div class="nav__dropdown-grid"><a href="/therapies">Therapies Overview</a><a href="/regenerative-orthopedics">Regenerative Orthopedics</a><a href="/biologics">Biologics</a><a href="/hormone-optimization">Hormone Optimization</a><a href="/metabolic-health">Metabolic Optimization</a><a href="/iv-nutrient-therapy">IV Therapy</a><a href="/ozone-therapy">Ozone Therapy</a><a href="/total-nervous-system-reset">Total Nervous System Reset™</a><a href="/rehabilitation">Rehabilitation</a><a href="/peptide-therapy">Peptide Therapy</a><a href="/regenerative-aesthetics">Regenerative Aesthetics</a></div></div></div><div class="nav__item"><a class="nav__trigger is-active" href="/resources">Resources</a><div class="nav__dropdown" aria-label="Resources submenu"><a href="/scheduling">Scheduling</a><a href="/resources" class="is-active">Resources Overview</a><a href="/connect-with-the-experts">Connect with the Experts</a><a href="/vitality-reserve">Vitality Reserve™</a><a href="/story-behind-irm">The Story Behind IRM</a><a href="/book">Book &amp; Philosophy</a></div></div></nav>
+      <div class="nav__cta"><a class="btn btn--primary" href="/scheduling">Book Now</a></div>
       <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
     </div>
     <div class="mobile" id="mobileMenu" hidden>
-      <a href="./approach.html">Approach</a>
-      <a href="./conditions.html">What We Help With</a>
-      <a href="./assessment.html">Assessment</a>
+      <a href="/approach">Approach</a>
+      <a href="/conditions">What We Help With</a>
+      <a href="/assessment">Assessment</a>
       <div class="mobile__accordion">
         <button class="mobile__toggle" type="button" aria-expanded="false" aria-controls="mobileTherapies" data-mobile-toggle>Therapies<span aria-hidden="true"></span></button>
         <div class="mobile__panel" id="mobileTherapies" hidden>
-          <a href="./therapies.html">Therapies Overview</a>
-          <a href="./regenerative-orthopedics.html">Regenerative Orthopedics</a>
-          <a href="./biologics.html">Biologics</a>
-          <a href="./hormone-optimization.html">Hormone Optimization</a>
-          <a href="./metabolic-health.html">Metabolic Optimization</a>
-          <a href="./iv-nutrient-therapy.html">IV Therapy</a><a href="./ozone-therapy.html">Ozone Therapy</a>
-          <a href="./total-nervous-system-reset.html">Total Nervous System Reset™</a><a href="./rehabilitation.html">Rehabilitation</a>
-          <a href="./peptide-therapy.html">Peptide Therapy</a>
-          <a href="./regenerative-aesthetics.html">Regenerative Aesthetics</a>
+          <a href="/therapies">Therapies Overview</a>
+          <a href="/regenerative-orthopedics">Regenerative Orthopedics</a>
+          <a href="/biologics">Biologics</a>
+          <a href="/hormone-optimization">Hormone Optimization</a>
+          <a href="/metabolic-health">Metabolic Optimization</a>
+          <a href="/iv-nutrient-therapy">IV Therapy</a><a href="/ozone-therapy">Ozone Therapy</a>
+          <a href="/total-nervous-system-reset">Total Nervous System Reset™</a><a href="/rehabilitation">Rehabilitation</a>
+          <a href="/peptide-therapy">Peptide Therapy</a>
+          <a href="/regenerative-aesthetics">Regenerative Aesthetics</a>
         </div>
       </div>
       <div class="mobile__accordion">
         <button class="mobile__toggle" type="button" aria-expanded="false" aria-controls="mobileResources" data-mobile-toggle>Resources<span aria-hidden="true"></span></button>
         <div class="mobile__panel" id="mobileResources" hidden>
-          <a href="./scheduling.html">Scheduling</a>
-          <a href="./resources.html" class="is-active">Resources Overview</a>
-          <a href="./connect-with-the-experts.html">Connect with the Experts</a>
-          <a href="./vitality-reserve.html">Vitality Reserve™</a>
-          <a href="./story-behind-irm.html">The Story Behind IRM</a>
-          <a href="./book.html">Book &amp; Philosophy</a>
+          <a href="/scheduling">Scheduling</a>
+          <a href="/resources" class="is-active">Resources Overview</a>
+          <a href="/connect-with-the-experts">Connect with the Experts</a>
+          <a href="/vitality-reserve">Vitality Reserve™</a>
+          <a href="/story-behind-irm">The Story Behind IRM</a>
+          <a href="/book">Book &amp; Philosophy</a>
         </div>
       </div>
-      <a href="./scheduling.html" class="btn btn--primary btn--block">Book Now</a>
+      <a href="/scheduling" class="btn btn--primary btn--block">Book Now</a>
     </div>
   </header>
 
@@ -76,7 +221,7 @@
           <p class="eyebrow"><span class="eyebrow__dot"></span>Resources</p>
           <h1 class="display">A place to understand the story, the philosophy, and the path forward.</h1>
           <p class="lede">Start here if you want to understand why Idaho Regenerative Medicine (IRM) exists, how Dr. Walton thinks about healing, and what it means to look at the body as one connected system.</p>
-          <div class="hero__cta"><a class="btn btn--primary btn--lg" href="./story-behind-irm.html">Read the Story Behind IRM</a><a class="btn btn--ghost btn--lg" href="./book.html">Explore the Book</a></div>
+          <div class="hero__cta"><a class="btn btn--primary btn--lg" href="/story-behind-irm">Read the Story Behind IRM</a><a class="btn btn--ghost btn--lg" href="/book">Explore the Book</a></div>
         </div>
         <aside class="page-hero__kicker">
           <h2>Education before decisions.</h2>
@@ -93,22 +238,22 @@
           <p class="prose section__lead">These pages are meant to educate and orient, not overwhelm. The goal is to help you feel clear about the philosophy, the practice, and whether this kind of care feels aligned for you.</p>
         </header>
         <div class="page-grid page-grid--two">
-          <a class="page-card page-card--link page-card--blue" href="./story-behind-irm.html">
+          <a class="page-card page-card--link page-card--blue" href="/story-behind-irm">
             <span class="page-card__label">Story</span>
             <h3>The Story Behind IRM</h3>
             <p>Why Idaho Regenerative Medicine exists, how Dr. Walton’s lived experience shaped the practice, and why listening comes before every plan.</p>
           </a>
-          <a class="page-card page-card--link" href="./connect-with-the-experts.html">
+          <a class="page-card page-card--link" href="/connect-with-the-experts">
             <span class="page-card__label">About</span>
             <h3>Connect with the Experts</h3>
             <p>Meet Dr. Sara Jo Walton, NMD, and the growing IRM team holding the standard for education, pattern recognition, and whole-person care.</p>
           </a>
-          <a class="page-card page-card--link" href="./vitality-reserve.html">
+          <a class="page-card page-card--link" href="/vitality-reserve">
             <span class="page-card__label">Continuity</span>
             <h3>Vitality Reserve<sup>™</sup></h3>
             <p>Explore the long-term care container being designed for patients who want to preserve progress and stay connected to a regenerative health rhythm.</p>
           </a>
-          <a class="page-card page-card--link" href="./book.html">
+          <a class="page-card page-card--link" href="/book">
             <span class="page-card__label">Book &amp; Philosophy</span>
             <h3>Medicine is Broken. You're Not!<sup>™</sup></h3>
             <p>The in-progress book and the philosophy behind a more integrated way to understand symptoms, healing, and repair.</p>
@@ -128,22 +273,22 @@
           <article class="page-card page-card--blue">
             <span class="page-card__label">Pain &amp; injury</span>
             <h3>When pain keeps returning</h3>
-            <p>Start with <a href="./persistent-pain-patterns.html">Persistent Pain Patterns</a>, explore <a href="./regenerative-orthopedics.html">Regenerative Orthopedics</a>, then book a <a href="./get-to-know-you-consult.html">Get to Know You Consult</a>.</p>
+            <p>Start with <a href="/persistent-pain-patterns">Persistent Pain Patterns</a>, explore <a href="/regenerative-orthopedics">Regenerative Orthopedics</a>, then book a <a href="/get-to-know-you-consult">Get to Know You Consult</a>.</p>
           </article>
           <article class="page-card">
             <span class="page-card__label">Energy &amp; hormones</span>
             <h3>When fatigue or hormone shifts dominate</h3>
-            <p>Read <a href="./hormone-energy-shifts.html">Hormone &amp; Energy Shifts</a>, explore <a href="./hormone-optimization.html">Hormone Optimization</a>, and learn how <a href="./assessment.html">Assessment</a> helps map the pattern.</p>
+            <p>Read <a href="/hormone-energy-shifts">Hormone &amp; Energy Shifts</a>, explore <a href="/hormone-optimization">Hormone Optimization</a>, and learn how <a href="/assessment">Assessment</a> helps map the pattern.</p>
           </article>
           <article class="page-card">
             <span class="page-card__label">Weight &amp; metabolism</span>
             <h3>When the scale will not move</h3>
-            <p>Start with <a href="./metabolic-dysfunction-weight-resistance.html">Metabolic Dysfunction &amp; Weight Resistance</a>, then <a href="./metabolic-health.html">Metabolic Optimization</a> and a consult to clarify fit.</p>
+            <p>Start with <a href="/metabolic-dysfunction-weight-resistance">Metabolic Dysfunction &amp; Weight Resistance</a>, then <a href="/metabolic-health">Metabolic Optimization</a> and a consult to clarify fit.</p>
           </article>
           <article class="page-card">
             <span class="page-card__label">New to IRM</span>
             <h3>When you want orientation first</h3>
-            <p>Read <a href="./approach.html">Our Approach</a>, browse <a href="./before-your-visit.html">Before Your Visit FAQ</a>, then <a href="./new-patients.html">New Patients</a> to book.</p>
+            <p>Read <a href="/approach">Our Approach</a>, browse <a href="/before-your-visit">Before Your Visit FAQ</a>, then <a href="/new-patients">New Patients</a> to book.</p>
           </article>
         </div>
       </div>
@@ -160,17 +305,17 @@
           <article class="page-card page-card--blue">
             <span class="page-card__label">Guide</span>
             <h3>Understanding regenerative medicine at IRM</h3>
-            <p>Regenerative care here is not a single injection or protocol. It is a sequence: listen for the pattern, support the terrain, regenerate tissue when ready, and optimize longevity over time. <a href="./approach.html">Read our four-phase framework →</a></p>
+            <p>Regenerative care here is not a single injection or protocol. It is a sequence: listen for the pattern, support the terrain, regenerate tissue when ready, and optimize longevity over time. <a href="/approach">Read our four-phase framework →</a></p>
           </article>
           <article class="page-card">
             <span class="page-card__label">Guide</span>
             <h3>Why sequence matters more than the trendiest therapy</h3>
-            <p>Many patients arrive asking about PRP, stem cells, or peptides first. At IRM, the question is what your body needs <em>next</em> — which may be assessment, terrain support, or nervous system regulation before a targeted therapy. <a href="./therapies.html">Explore the therapy toolkit →</a></p>
+            <p>Many patients arrive asking about PRP, stem cells, or peptides first. At IRM, the question is what your body needs <em>next</em> — which may be assessment, terrain support, or nervous system regulation before a targeted therapy. <a href="/therapies">Explore the therapy toolkit →</a></p>
           </article>
           <article class="page-card">
             <span class="page-card__label">Guide</span>
             <h3>What "normal labs" can miss</h3>
-            <p>Standard blood work is valuable — but it does not always capture early inflammation, nutrient gaps, gut-immune patterns, hormone rhythm issues, or tissue-level problems driving symptoms. <a href="./assessment.html">See how IRM assesses →</a></p>
+            <p>Standard blood work is valuable — but it does not always capture early inflammation, nutrient gaps, gut-immune patterns, hormone rhythm issues, or tissue-level problems driving symptoms. <a href="/assessment">See how IRM assesses →</a></p>
           </article>
         </div>
       </div>
@@ -184,26 +329,26 @@
           <p class="prose section__lead">Start with the resource that matches where you are today. This page will keep growing into a library for prospective patients, current patients, referral partners, and readers of the book.</p>
         </header>
         <div class="page-grid">
-          <a class="page-card page-card--link page-card--blue" href="./new-patients.html"><span class="page-card__label">Start here</span><h3>New Patients</h3><p>What to expect as a new patient, how the Get to Know You Consult works, and how to book your first visit.</p></a>
-          <a class="page-card page-card--link" href="./before-your-visit.html"><span class="page-card__label">FAQ</span><h3>Before Your Visit</h3><p>Answers to common questions about referrals, payment, insurance, virtual care, and what to expect before you book.</p></a>
-          <a class="page-card page-card--link" href="./regenerative-medicine-boise.html"><span class="page-card__label">Location</span><h3>Regenerative Medicine in Boise</h3><p>Clinic location, areas served across the Treasure Valley, and therapies available locally.</p></a>
-          <a class="page-card page-card--link" href="./virtual-appointments.html"><span class="page-card__label">Virtual care</span><h3>Virtual Appointments</h3><p>Telehealth visits for new patient consults, follow-ups, care planning, and ongoing support.</p></a>
-          <a class="page-card page-card--link" href="./get-to-know-you-consult.html"><span class="page-card__label">Consult</span><h3>Get to Know You Consult</h3><p>Understand the first conversation, how fit is explored, and why the process begins with your story.</p></a>
-          <a class="page-card page-card--link" href="./connect-with-the-experts.html"><span class="page-card__label">About</span><h3>Connect with the Experts</h3><p>Meet the people behind the practice and understand the clinical lens shaping each patient experience.</p></a>
-          <a class="page-card page-card--link" href="./vitality-reserve.html"><span class="page-card__label">Continuity</span><h3>Vitality Reserve<sup>™</sup></h3><p>Learn how IRM is thinking about long-term care rhythm, progress preservation, and regenerative health support over time.</p></a>
-          <a class="page-card page-card--link" href="./therapies.html"><span class="page-card__label">Therapies</span><h3>Explore the toolkit</h3><p>Use the therapy overview to orient yourself to the major categories without needing to know which therapy you need yet.</p></a>
-          <a class="page-card page-card--link" href="./story-behind-irm.html"><span class="page-card__label">Story</span><h3>The human reason behind the practice</h3><p>Learn why Dr. Walton built IRM for people who are tired of being told everything is normal when they do not feel well.</p></a>
-          <a class="page-card page-card--link" href="./book.html"><span class="page-card__label">Book</span><h3>Medicine is Broken. You're Not!<sup>™</sup></h3><p>Read about the philosophy that shapes the clinic, the website, and the larger education ecosystem IRM is building.</p></a>
+          <a class="page-card page-card--link page-card--blue" href="/new-patients"><span class="page-card__label">Start here</span><h3>New Patients</h3><p>What to expect as a new patient, how the Get to Know You Consult works, and how to book your first visit.</p></a>
+          <a class="page-card page-card--link" href="/before-your-visit"><span class="page-card__label">FAQ</span><h3>Before Your Visit</h3><p>Answers to common questions about referrals, payment, insurance, virtual care, and what to expect before you book.</p></a>
+          <a class="page-card page-card--link" href="/regenerative-medicine-boise"><span class="page-card__label">Location</span><h3>Regenerative Medicine in Boise</h3><p>Clinic location, areas served across the Treasure Valley, and therapies available locally.</p></a>
+          <a class="page-card page-card--link" href="/virtual-appointments"><span class="page-card__label">Virtual care</span><h3>Virtual Appointments</h3><p>Telehealth visits for new patient consults, follow-ups, care planning, and ongoing support.</p></a>
+          <a class="page-card page-card--link" href="/get-to-know-you-consult"><span class="page-card__label">Consult</span><h3>Get to Know You Consult</h3><p>Understand the first conversation, how fit is explored, and why the process begins with your story.</p></a>
+          <a class="page-card page-card--link" href="/connect-with-the-experts"><span class="page-card__label">About</span><h3>Connect with the Experts</h3><p>Meet the people behind the practice and understand the clinical lens shaping each patient experience.</p></a>
+          <a class="page-card page-card--link" href="/vitality-reserve"><span class="page-card__label">Continuity</span><h3>Vitality Reserve<sup>™</sup></h3><p>Learn how IRM is thinking about long-term care rhythm, progress preservation, and regenerative health support over time.</p></a>
+          <a class="page-card page-card--link" href="/therapies"><span class="page-card__label">Therapies</span><h3>Explore the toolkit</h3><p>Use the therapy overview to orient yourself to the major categories without needing to know which therapy you need yet.</p></a>
+          <a class="page-card page-card--link" href="/story-behind-irm"><span class="page-card__label">Story</span><h3>The human reason behind the practice</h3><p>Learn why Dr. Walton built IRM for people who are tired of being told everything is normal when they do not feel well.</p></a>
+          <a class="page-card page-card--link" href="/book"><span class="page-card__label">Book</span><h3>Medicine is Broken. You're Not!<sup>™</sup></h3><p>Read about the philosophy that shapes the clinic, the website, and the larger education ecosystem IRM is building.</p></a>
         </div>
       </div>
     </section>
 
     <section class="section section--cta">
-      <div class="container cta"><div class="cta__inner"><p class="eyebrow eyebrow--onDark">Begin</p><h2 class="cta__head">The next step is a <em>conversation,</em><br />not a commitment.</h2><p class="cta__body">If what you are reading sounds familiar, start with a focused conversation about what has been happening, what you want your health to make possible, and whether IRM may be the right place for your next step.</p><div class="cta__actions"><a class="btn btn--gold btn--lg" href="https://idahoregenmed.intakeq.com/booking?serviceId=d97dc65d-bb0d-4dc3-b6fa-80adab4ebea8" target="_top" rel="noopener">Book the Consult</a><a class="btn btn--ghost btn--ghost--onDark btn--lg" href="./get-to-know-you-consult.html">Learn About the Consult</a></div></div></div>
+      <div class="container cta"><div class="cta__inner"><p class="eyebrow eyebrow--onDark">Begin</p><h2 class="cta__head">The next step is a <em>conversation,</em><br />not a commitment.</h2><p class="cta__body">If what you are reading sounds familiar, start with a focused conversation about what has been happening, what you want your health to make possible, and whether IRM may be the right place for your next step.</p><div class="cta__actions"><a class="btn btn--gold btn--lg" href="https://idahoregenmed.intakeq.com/booking?serviceId=d97dc65d-bb0d-4dc3-b6fa-80adab4ebea8" target="_top" rel="noopener">Book the Consult</a><a class="btn btn--ghost btn--ghost--onDark btn--lg" href="/get-to-know-you-consult">Learn About the Consult</a></div></div></div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer__grid"><div><a class="brand brand--footer" href="./index.html" aria-label="Idaho Regenerative Medicine home"><img class="brand__mark" src="./assets/irm-dna-white.png" alt="" /><span class="brand__wordmark"><span class="brand__name">Idaho Regenerative Medicine</span><span class="brand__sub">Garden City · Treasure Valley</span><span class="brand__virtual">Virtual Appointments</span></span></a><p class="footer__note">Naturopathic regenerative medicine. Doctor-led, root-cause, whole-person care.</p></div><div><h4>Explore</h4><ul class="footer__links"><li><a href="./approach.html">Approach</a></li><li><a href="./conditions.html">What We Help With</a></li><li><a href="./assessment.html">Assessment</a></li><li><a href="./therapies.html">Therapies</a></li><li><a href="./resources.html">Resources</a></li></ul></div><div><h4>Visit</h4><p><a class="footer__address" href="https://www.google.com/maps/search/?api=1&amp;query=5513%20N%20Glenwood%20St%20Suite%20C%20Garden%20City%20ID%2083714" target="_blank" rel="noopener">5513 N Glenwood St. Suite C<br/>Garden City, ID 83714</a></p><p>Monday–Friday<br/>10am–6pm<br/>By appointment only</p></div><div><h4>Contact</h4><ul class="footer__links"><li><a href="tel:+12083702380">Phone: 208-370-2380</a></li><li><span>Fax: 208-370-2381</span></li><li><a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a></li><li><a href="./scheduling.html">Book now</a></li><li><a href="./contact.html">Contact form</a></li></ul></div></div><div class="container footer-contact" id="footer-contact">
+  <footer class="footer"><div class="container footer__grid"><div><a class="brand brand--footer" href="/" aria-label="Idaho Regenerative Medicine home"><img class="brand__mark" src="./assets/irm-dna-white.png" alt="" /><span class="brand__wordmark"><span class="brand__name">Idaho Regenerative Medicine</span><span class="brand__sub">Garden City · Treasure Valley</span><span class="brand__virtual">Virtual Appointments</span></span></a><p class="footer__note">Naturopathic regenerative medicine. Doctor-led, root-cause, whole-person care.</p></div><div><h4>Explore</h4><ul class="footer__links"><li><a href="/approach">Approach</a></li><li><a href="/conditions">What We Help With</a></li><li><a href="/assessment">Assessment</a></li><li><a href="/therapies">Therapies</a></li><li><a href="/resources">Resources</a></li></ul></div><div><h4>Visit</h4><p><a class="footer__address" href="https://www.google.com/maps/search/?api=1&amp;query=5513%20N%20Glenwood%20St%20Suite%20C%20Garden%20City%20ID%2083714" target="_blank" rel="noopener">5513 N Glenwood St. Suite C<br/>Garden City, ID 83714</a></p><p>Monday–Friday<br/>10am–6pm<br/>By appointment only</p></div><div><h4>Contact</h4><ul class="footer__links"><li><a href="tel:+12083702380">Phone: 208-370-2380</a></li><li><span>Fax: 208-370-2381</span></li><li><a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a></li><li><a href="/scheduling">Book now</a></li><li><a href="/contact">Contact form</a></li></ul></div></div><div class="container footer-contact" id="footer-contact">
       <div class="footer-contact__intro">
         <h2 class="footer-contact__title">Send us a message</h2>
         <p class="footer-contact__text">Questions about your health or whether our approach is right for you? Write to us here and our team in the Treasure Valley will get back to you personally.</p>
@@ -222,12 +367,13 @@
         <div class="footer-contact__hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
         <label class="footer-contact__consent"><input type="checkbox" name="consent" /><span>By submitting, you agree to be contacted by Idaho Regenerative Medicine by text or email about your request. Message and data rates may apply. Reply STOP to opt out.</span></label>
         <p class="footer-contact__error" data-fc-error role="alert" hidden></p>
-        <div class="footer-contact__actions"><button class="btn footer-contact__submit" type="submit" data-fc-submit>Send Message</button><span class="footer-contact__legal"><a href="./privacy.html">Privacy Policy</a></span></div>
+        <div class="footer-contact__actions"><button class="btn footer-contact__submit" type="submit" data-fc-submit>Send Message</button><span class="footer-contact__legal"><a href="/privacy">Privacy Policy</a></span></div>
       </form>
       <div class="footer-contact__thanks" data-fc-thanks tabindex="-1" hidden><h3>Thank you for reaching out.</h3><p>We received your message, and a member of our team will be in touch soon.</p></div>
       <div class="footer-contact__fallback" data-fc-fallback tabindex="-1" hidden><p>Sorry, our form isn&#x27;t sending right now. Please call us at <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>, and we&#x27;ll be glad to help.</p></div>
     </div>
-    <div class="container footer__bottom"><p>© <span id="year"></span> Idaho Regenerative Medicine. All rights reserved.</p><p class="footer__fineprint">Information on this site is educational and is not medical advice. Regenerative therapies are offered as part of an individualized plan; outcomes vary and are not guaranteed. Website content, frameworks, and brand language are protected; unauthorized copying, AI training use, or derivative use is not permitted.</p><p class="footer__legal"><a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a></p></div>
+    <div class="container footer__bottom"><p>© <span id="year"></span> Idaho Regenerative Medicine. All rights reserved.</p><p class="footer__fineprint">Information on this site is educational and is not medical advice. Regenerative therapies are offered as part of an individualized plan; outcomes vary and are not guaranteed. Website content, frameworks, and brand language are protected; unauthorized copying, AI training use, or derivative use is not permitted.</p><p class="footer__legal"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p></div>
+  <footer class="footer"><div class="container footer__grid"><div><a class="brand brand--footer" href="/" aria-label="Idaho Regenerative Medicine home"><img class="brand__mark" src="./assets/irm-dna-white.png" alt="" /><span class="brand__wordmark"><span class="brand__name">Idaho Regenerative Medicine</span><span class="brand__sub">Garden City · Treasure Valley</span><span class="brand__virtual">Virtual Appointments</span></span></a><p class="footer__note">Naturopathic regenerative medicine. Doctor-led, root-cause, whole-person care.</p></div><div><h4>Explore</h4><ul class="footer__links"><li><a href="/approach">Approach</a></li><li><a href="/conditions">What We Help With</a></li><li><a href="/assessment">Assessment</a></li><li><a href="/therapies">Therapies</a></li><li><a href="/resources">Resources</a></li></ul></div><div><h4>Visit</h4><p><a class="footer__address" href="https://www.google.com/maps/search/?api=1&amp;query=5513%20N%20Glenwood%20St%20Suite%20C%20Garden%20City%20ID%2083714" target="_blank" rel="noopener">5513 N Glenwood St. Suite C<br/>Garden City, ID 83714</a></p><p>Monday–Friday<br/>10am–6pm<br/>By appointment only</p></div><div><h4>Contact</h4><ul class="footer__links"><li><a href="tel:+12083702380">Phone: 208-370-2380</a></li><li><span>Fax: 208-370-2381</span></li><li><a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a></li><li><a href="/scheduling">Book now</a></li><li><a href="/contact">Contact form</a></li></ul></div></div><div class="container footer__bottom"><p>© <span id="year"></span> Idaho Regenerative Medicine. All rights reserved.</p><p class="footer__fineprint">Information on this site is educational and is not medical advice. Regenerative therapies are offered as part of an individualized plan; outcomes vary and are not guaranteed. Website content, frameworks, and brand language are protected; unauthorized copying, AI training use, or derivative use is not permitted.</p><p class="footer__legal"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p></div>
     <p class="footer__disambiguation">Idaho Regenerative Medicine is an independent clinic and is not affiliated with or associated with the Idaho Center for Regenerative Medicine or other similarly named clinics in the Treasure Valley.</p>
 </footer>
   <script src="./script.js" defer></script><script src="./contact.js" defer></script>

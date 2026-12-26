@@ -3178,3 +3178,14 @@ a.page-card:focus-visible {
 
 .footer__legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .footer__legal a:hover { color: var(--aqua); }
+
+/* AEO: subtle author attribution on therapy and condition pages */
+.page-byline {
+  margin: 0 0 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(74, 100, 112, 0.18);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-mute);
+}
+.page-byline a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
