@@ -1,88 +1,107 @@
-/* /contact form. Posts to /api/contact. */
+/* Contact forms. Posts to /api/contact. Handles the /contact page form (#contactForm)
+   and the contact form embedded in the site footer ([data-footer-contact]). */
 (function () {
-  var form = document.getElementById('contactForm');
-  if (!form) return;
-  var t0 = Date.now();
-  var err = document.getElementById('cf-error');
-  var btn = document.getElementById('cf-submit');
-  var btnLabel = btn.textContent;
   var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid'];
   var qs = new URLSearchParams(window.location.search);
   var utm = {};
   keys.forEach(function (k) { if (qs.get(k)) utm[k] = qs.get(k); });
 
-  function showErr(m, focusEl) { err.textContent = m; err.hidden = false; if (focusEl) focusEl.focus(); }
-  function resetBtn() { btn.disabled = false; btn.textContent = btnLabel; }
-  function fallback() {
-    form.hidden = true;
-    var f = document.getElementById('cf-fallback');
-    f.hidden = false;
-    f.focus();
+  function bind(form, ui) {
+    if (!form || form.getAttribute('data-contact-bound')) return;
+    form.setAttribute('data-contact-bound', '1');
+    var t0 = Date.now();
+    var btn = ui.submit;
+    var btnLabel = btn.textContent;
+    function showErr(m, focusEl) { ui.error.textContent = m; ui.error.hidden = false; if (focusEl) focusEl.focus(); }
+    function resetBtn() { btn.disabled = false; btn.textContent = btnLabel; }
+    function fallback() { form.hidden = true; ui.fallback.hidden = false; ui.fallback.focus(); }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      ui.error.hidden = true;
+      var d = new FormData(form);
+      var first = (d.get('firstName') || '').trim();
+      var last = (d.get('lastName') || '').trim();
+      var email = (d.get('email') || '').trim();
+      var phone = (d.get('phone') || '').replace(/\D/g, '');
+      if (phone.length === 11 && phone[0] === '1') phone = phone.slice(1);
+      var message = (d.get('message') || '').trim();
+      if (!first) return showErr('Please enter your first name.', form.elements.firstName);
+      if (!last) return showErr('Please enter your last name.', form.elements.lastName);
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return showErr('Please enter a valid email address.', form.elements.email);
+      if (phone && phone.length !== 10) return showErr('Please enter a valid 10-digit phone number, or leave it blank.', form.elements.phone);
+      if (!message) return showErr('Please tell us how we can help.', form.elements.message);
+
+      btn.disabled = true;
+      btn.textContent = 'Sending\u2026';
+      var ctl = new AbortController();
+      var to = setTimeout(function () { ctl.abort(); }, 15000);
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: ctl.signal,
+        body: JSON.stringify({
+          firstName: first,
+          lastName: last,
+          email: email,
+          phone: phone,
+          topic: d.get('topic') || '',
+          message: message,
+          smsConsent: !!d.get('consent'),
+          website: d.get('website'),
+          elapsedMs: Date.now() - t0,
+          utm: utm,
+          page: location.href,
+          referrer: document.referrer
+        })
+      })
+        .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (x) {
+          clearTimeout(to);
+          if (x.j && x.j.ok) {
+            form.hidden = true;
+            ui.thanks.hidden = false;
+            ui.thanks.focus();
+          } else if (x.s === 422) {
+            resetBtn();
+            showErr('Please check your details and try again.');
+          } else if (x.s === 429) {
+            resetBtn();
+            showErr('Too many attempts. Please wait a few minutes and try again, or call 208-370-2380.');
+          } else {
+            fallback();
+          }
+        })
+        .catch(function () { clearTimeout(to); fallback(); });
+    });
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    err.hidden = true;
-    var d = new FormData(form);
-    var first = (d.get('firstName') || '').trim();
-    var last = (d.get('lastName') || '').trim();
-    var email = (d.get('email') || '').trim();
-    var phone = (d.get('phone') || '').replace(/\D/g, '');
-    if (phone.length === 11 && phone[0] === '1') phone = phone.slice(1);
-    var message = (d.get('message') || '').trim();
-    if (!first) return showErr('Please enter your first name.', form.elements.firstName);
-    if (!last) return showErr('Please enter your last name.', form.elements.lastName);
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return showErr('Please enter a valid email address.', form.elements.email);
-    if (phone && phone.length !== 10) return showErr('Please enter a valid 10-digit phone number, or leave it blank.', form.elements.phone);
-    if (!message) return showErr('Please tell us how we can help.', form.elements.message);
+  var pageForm = document.getElementById('contactForm');
+  if (pageForm) {
+    bind(pageForm, {
+      submit: document.getElementById('cf-submit'),
+      error: document.getElementById('cf-error'),
+      thanks: document.getElementById('cf-thanks'),
+      fallback: document.getElementById('cf-fallback')
+    });
+  }
 
-    btn.disabled = true;
-    btn.textContent = 'Sending\u2026';
-    var ctl = new AbortController();
-    var to = setTimeout(function () { ctl.abort(); }, 15000);
-    fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      signal: ctl.signal,
-      body: JSON.stringify({
-        firstName: first,
-        lastName: last,
-        email: email,
-        phone: phone,
-        topic: d.get('topic') || '',
-        message: message,
-        smsConsent: !!d.get('consent'),
-        website: d.get('website'),
-        elapsedMs: Date.now() - t0,
-        utm: utm,
-        page: location.href,
-        referrer: document.referrer
-      })
-    })
-      .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
-      .then(function (x) {
-        clearTimeout(to);
-        if (x.j && x.j.ok) {
-          form.hidden = true;
-          var t = document.getElementById('cf-thanks');
-          t.hidden = false;
-          t.focus();
-        } else if (x.s === 422) {
-          resetBtn();
-          showErr('Please check your details and try again.');
-        } else if (x.s === 429) {
-          resetBtn();
-          showErr('Too many attempts. Please wait a few minutes and try again, or call 208-370-2380.');
-        } else {
-          fallback();
-        }
-      })
-      .catch(function () { clearTimeout(to); fallback(); });
-  });
+  var footerForms = document.querySelectorAll('form[data-footer-contact]');
+  for (var i = 0; i < footerForms.length; i++) {
+    var ff = footerForms[i];
+    var wrap = ff.parentNode;
+    bind(ff, {
+      submit: ff.querySelector('[data-fc-submit]'),
+      error: ff.querySelector('[data-fc-error]'),
+      thanks: wrap.querySelector('[data-fc-thanks]'),
+      fallback: wrap.querySelector('[data-fc-fallback]')
+    });
+  }
 })();
 
-/* Floating menu button: appears once the (unpinned) header scrolls out of view, so the menu stays reachable. */
+/* Floating menu button on /contact only: appears once the (unpinned) header scrolls out of view, so the menu stays reachable. */
 (function () {
+  if (!document.body.classList.contains('contact-page')) return;
   var nav = document.getElementById('nav'), btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
   if (!nav || !btn || !menu) return;
   var fab = document.createElement('div');
