@@ -820,3 +820,42 @@
     footer.append(note);
   });
 })();
+
+/* Floating menu button (all standard pages except /contact, which builds its own in contact.js, and /consult):
+   appears once the unpinned header scrolls out of view, so the menu stays reachable. */
+(function () {
+  var body = document.body;
+  if (body.classList.contains('contact-page') || document.querySelector('.fab')) return;
+  if (/\/consult(\.html)?\/?$/.test(location.pathname) || document.querySelector('link[href*="consult.css"]')) {
+    return;
+  }
+  var nav = document.getElementById('nav'), btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  if (!nav || !btn || !menu) return;
+  var fab = document.createElement('div');
+  fab.className = 'fab';
+  fab.innerHTML = '<a class="fab__book" href="./scheduling.html">Book</a><button class="fab__menu" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>';
+  body.appendChild(fab);
+  var fb = fab.querySelector('.fab__menu');
+  function sync() {
+    var o = btn.getAttribute('aria-expanded') === 'true';
+    if (!o) body.classList.remove('fab-open');
+    fb.setAttribute('aria-expanded', String(o && body.classList.contains('fab-open')));
+    fb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu');
+  }
+  fb.addEventListener('click', function () {
+    var o = btn.getAttribute('aria-expanded') === 'true';
+    if (!o) body.classList.add('fab-open');
+    btn.click();
+    sync();
+  });
+  new MutationObserver(sync).observe(btn, { attributes: true, attributeFilter: ['aria-expanded'] });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') btn.click(); });
+  function set(off) { fab.classList.toggle('is-on', off); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { set(!es[0].isIntersecting); }, { threshold: 0 }).observe(nav);
+  } else {
+    var f = function () { set(nav.getBoundingClientRect().bottom <= 0); };
+    addEventListener('scroll', f, { passive: true });
+    f();
+  }
+})();
