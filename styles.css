@@ -3179,32 +3179,84 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 .cta__local a:hover { color: #FFE6A3; }
 
 
-/* Mid-page editorial lifestyle photos (reusable) */
+/* Mid-page editorial lifestyle photos: full-bleed bands that fade into the sections above and below. */
 .editorial-feature {
-  padding: clamp(36px, 5vw, 72px) 0;
-  background: var(--cream);
+  --fade-top: var(--cream);
+  --fade-bottom: var(--cream);
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  background: var(--fade-bottom);
+}
+/* Healthy cooking: tint section above ends on parchment, cream section below. */
+.editorial-feature--from-tint {
+  --fade-top: var(--parchment);
+  --fade-bottom: var(--cream);
+}
+/* Meditation: cream section above, tint section below starts on parchment-2. */
+.editorial-feature--to-tint {
+  --fade-top: var(--cream);
+  --fade-bottom: var(--parchment-2);
 }
 .editorial-feature__figure {
-  margin: 0 auto;
-  max-width: 960px;
-  border-radius: 18px;
+  position: relative;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: clamp(320px, 38vw, 480px);
+  border-radius: 0;
+  box-shadow: none;
   overflow: hidden;
-  aspect-ratio: 4 / 3;
-  box-shadow: 0 18px 48px rgba(92, 64, 32, 0.14), 0 2px 8px rgba(92, 64, 32, 0.06);
-  background: var(--parchment, #f6efe6);
 }
 .editorial-feature__figure img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 22%;
+}
+.editorial-feature::before,
+.editorial-feature::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.editorial-feature::before {
+  top: 0;
+  height: 18%;
+  background: linear-gradient(180deg, var(--fade-top) 0%, transparent 100%);
+}
+.editorial-feature::after {
+  bottom: 0;
+  height: 22%;
+  background: linear-gradient(0deg, var(--fade-bottom) 0%, transparent 100%);
+}
+/* Tighten the empty space in the sections that touch a photo band. */
+.page-section:has(+ .editorial-feature) {
+  padding-bottom: clamp(28px, 3.5vw, 48px);
+}
+.editorial-feature + .page-section {
+  padding-top: clamp(28px, 3.5vw, 48px);
 }
 @media (max-width: 700px) {
-  .editorial-feature {
-    padding: 28px 0;
-  }
   .editorial-feature__figure {
-    border-radius: 14px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .editorial-feature__figure img {
+    object-position: center 18%;
+  }
+  .page-section:has(+ .editorial-feature) {
+    padding-bottom: 24px;
+  }
+  .editorial-feature + .page-section {
+    padding-top: 24px;
   }
 }
