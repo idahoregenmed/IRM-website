@@ -2244,7 +2244,7 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 }
 /* Discovery Call portrait: keep Dr. Walton centered on phones and clear of the left fade on desktop. */
 .page-hero__art.page-hero__art--centered img {
-  object-position: 50% 15%;
+  object-position: 55% 15%;
 }
 @media (min-width: 701px) {
   .page-hero--editorial .page-hero__art.page-hero__art--centered img {
@@ -2254,7 +2254,7 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 }
 @media (max-width: 700px) {
   .page-hero--editorial .page-hero__art.page-hero__art--centered img {
-    object-position: 50% 15%;
+    object-position: 55% 15%;
   }
 }
 
