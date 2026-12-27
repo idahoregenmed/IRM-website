@@ -2256,6 +2256,26 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 .page-hero__art.page-hero__art--centered img {
   object-position: 55% 15%;
 }
+
+/* What We Help With category pages: restore the wider text column and the
+   original photo crop from before the hero column change, so subjects sit
+   clear of the left fade. Scheduling keeps its own centered portrait rules. */
+@media (min-width: 701px) {
+  .page-editorial .page-hero--editorial .page-hero__grid {
+    grid-template-columns: minmax(0, 56%);
+  }
+  .page-editorial .page-hero__art {
+    width: 52%;
+  }
+  .page-editorial .page-hero__art img {
+    object-position: 30% 12%;
+  }
+  /* Subjects that sit on the right of their photo: keep the later crop so
+     the person stays in frame instead of being cut off at the right edge. */
+  .page-editorial .page-hero__art.page-hero__art--subject-right img {
+    object-position: 58% 15%;
+  }
+}
 @media (min-width: 701px) {
   .page-hero--editorial .page-hero__art.page-hero__art--centered img {
     -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 8%, #000 22%);
