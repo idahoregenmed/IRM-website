@@ -2283,6 +2283,10 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 .page-section--tint {
   background: linear-gradient(180deg, var(--parchment-2) 0%, var(--parchment) 100%);
 }
+/* /womens-health only: softly fade tinted sections into the cream above and below so there is no hard horizontal seam. */
+.page-womens-health .page-section--tint {
+  background: linear-gradient(180deg, var(--cream) 0%, var(--parchment-2) 64px, var(--parchment) calc(100% - 64px), var(--cream) 100%);
+}
 .therapy-expectations {
   position: relative;
   overflow: hidden;
@@ -3282,5 +3286,14 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     background:
       linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 14%),
       linear-gradient(to top, var(--cream) 0%, rgba(255, 251, 247, 0) 18%);
+  }
+}
+@media (max-width: 700px) {
+  /* /womens-health: tighten the blank gap above the editorial photos on mobile. */
+  .page-womens-health .page-section:has(.editorial-split) {
+    padding-top: 24px;
+  }
+  .page-womens-health .page-section:has(+ .page-section .editorial-split) {
+    padding-bottom: 32px;
   }
 }
