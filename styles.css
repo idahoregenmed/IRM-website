@@ -632,6 +632,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav__dropdown[aria-label="What we help with submenu"] a[href$="longevity-healthspan.html"]::before,
 .nav__dropdown[aria-label="What we help with submenu"] a[href$="/longevity-healthspan"]::before,
 .nav__dropdown[aria-label="What we help with submenu"] a[href$="/longevity-healthspan.html"]::before { content: "✧"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/womens-health"]::before { content: "♀"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/mens-health"]::before { content: "♂"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/metabolic-health"]::before { content: "Δ"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/cancer-support"]::before { content: "♡"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/regenerative-aesthetics"]::before { content: "✦"; }
 
 .nav__cta { display: flex; gap: 10px; justify-content: flex-end; align-items: center; }
 
@@ -1045,6 +1050,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 #mobileConditions a[href$="longevity-healthspan.html"]::before,
 #mobileConditions a[href$="/longevity-healthspan"]::before,
 #mobileConditions a[href$="/longevity-healthspan.html"]::before { content: "✧"; }
+#mobileConditions a[href$="/womens-health"]::before { content: "♀"; }
+#mobileConditions a[href$="/mens-health"]::before { content: "♂"; }
+#mobileConditions a[href$="/metabolic-health"]::before { content: "Δ"; }
+#mobileConditions a[href$="/cancer-support"]::before { content: "♡"; }
+#mobileConditions a[href$="/regenerative-aesthetics"]::before { content: "✦"; }
 #mobileResources a::before {
   width: 28px;
   flex-basis: 28px;
