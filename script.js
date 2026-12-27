@@ -332,7 +332,7 @@
     'emsculpt-neo-rehabilitation.html': ['recovery-performance.html', 'metabolic-dysfunction-weight-resistance.html', 'joint-degeneration.html'],
     'rehabilitation.html': ['recovery-performance.html', 'tendon-ligament-injuries.html', 'metabolic-dysfunction-weight-resistance.html', 'joint-degeneration.html'],
     'hormone-optimization.html': ['hormone-energy-shifts.html', 'metabolic-dysfunction-weight-resistance.html', 'longevity-healthspan.html', 'recovery-performance.html'],
-    'metabolic-health.html': ['metabolic-dysfunction-weight-resistance.html', 'hormone-energy-shifts.html', 'longevity-healthspan.html'],
+    'metabolic-health.html': ['womens-health.html', 'mens-health.html', 'longevity-healthspan.html', 'autoimmune-inflammatory-patterns.html'],
     'iv-nutrient-therapy.html': ['autoimmune-inflammatory-patterns.html', 'recovery-performance.html', 'longevity-healthspan.html', 'hormone-energy-shifts.html'],
     'ozone-therapy.html': ['autoimmune-inflammatory-patterns.html', 'persistent-pain-patterns.html', 'recovery-performance.html'],
     'eboo.html': ['autoimmune-inflammatory-patterns.html', 'recovery-performance.html', 'longevity-healthspan.html'],
@@ -342,7 +342,7 @@
     'perineural-therapy.html': ['persistent-pain-patterns.html', 'stress-nervous-system-dysregulation.html'],
     'nerve-hydrodissection.html': ['persistent-pain-patterns.html', 'tendon-ligament-injuries.html'],
     'peptide-therapy.html': ['recovery-performance.html', 'metabolic-dysfunction-weight-resistance.html', 'hormone-energy-shifts.html', 'longevity-healthspan.html'],
-    'regenerative-aesthetics.html': ['longevity-healthspan.html', 'hormone-energy-shifts.html', 'recovery-performance.html']
+    'regenerative-aesthetics.html': ['longevity-healthspan.html', 'womens-health.html', 'mens-health.html', 'metabolic-health.html']
   };
 
   const conditionByFile = new Map(conditionMenuItems.slice(1).map(item => [item.url.replace('./', ''), item]));
