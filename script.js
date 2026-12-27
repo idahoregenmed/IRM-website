@@ -319,7 +319,7 @@
   };
 
   const therapyPatternConnections = {
-    'regenerative-orthopedics.html': ['persistent-pain-patterns.html', 'joint-degeneration.html', 'tendon-ligament-injuries.html', 'recovery-performance.html'],
+    'regenerative-orthopedics.html': ['persistent-pain-patterns.html', 'longevity-healthspan.html', 'mens-health.html', 'womens-health.html'],
     'prolotherapy.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'persistent-pain-patterns.html'],
     'prolozone.html': ['tendon-ligament-injuries.html', 'joint-degeneration.html', 'persistent-pain-patterns.html'],
     'platelet-rich-plasma.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'recovery-performance.html'],
