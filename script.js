@@ -186,6 +186,33 @@
   };
   enhanceTherapiesMenus();
 
+  /* Therapies dropdown: nested category accordions (desktop dropdown and mobile panel) */
+  const setTherapyGroupState = (toggle, open) => {
+    const panel = document.getElementById(toggle.getAttribute('aria-controls'));
+    toggle.setAttribute('aria-expanded', String(open));
+    if (panel) {
+      if (open) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    }
+    const label = toggle.getAttribute('aria-label');
+    if (label) toggle.setAttribute('aria-label', label.replace(open ? /^Show/ : /^Hide/, open ? 'Hide' : 'Show'));
+  };
+
+  $$('[data-therapy-toggle]').forEach(toggle => {
+    toggle.addEventListener('click', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      const container = toggle.closest('.nav__dropdown--accordion, #mobileTherapies');
+      const willOpen = toggle.getAttribute('aria-expanded') !== 'true';
+      if (container) {
+        $$('[data-therapy-toggle]', container).forEach(other => {
+          if (other !== toggle) setTherapyGroupState(other, false);
+        });
+      }
+      setTherapyGroupState(toggle, willOpen);
+    });
+  });
+
   const enhanceFooterStartHere = () => {
     $$('.footer__grid').forEach(grid => {
       if (grid.querySelector('.footer__start-here')) return;
