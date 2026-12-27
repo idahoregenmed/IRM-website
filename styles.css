@@ -3179,84 +3179,112 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 .cta__local a:hover { color: #FFE6A3; }
 
 
-/* Mid-page editorial lifestyle photos: full-bleed bands that fade into the sections above and below. */
-.editorial-feature {
-  --fade-top: var(--cream);
-  --fade-bottom: var(--cream);
-  position: relative;
-  width: 100%;
+/* Mid-page lifestyle photos: uncropped 4:3 editorial split beside the section text, like the editorial hero. */
+.editorial-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+}
+.editorial-split--lens {
+  margin-bottom: clamp(40px, 5vw, 64px);
+}
+.editorial-split--lens .section__head {
   margin: 0;
-  padding: 0;
-  border-radius: 0;
-  box-shadow: none;
-  overflow: hidden;
-  background: var(--fade-bottom);
-}
-/* Healthy cooking: tint section above ends on parchment, cream section below. */
-.editorial-feature--from-tint {
-  --fade-top: var(--parchment);
-  --fade-bottom: var(--cream);
-}
-/* Meditation: cream section above, tint section below starts on parchment-2. */
-.editorial-feature--to-tint {
-  --fade-top: var(--cream);
-  --fade-bottom: var(--parchment-2);
-}
-.editorial-feature__figure {
-  position: relative;
-  margin: 0;
-  width: 100%;
   max-width: none;
-  height: clamp(320px, 38vw, 480px);
+  text-align: left;
+}
+.editorial-split--lens .section__head .section__lead {
+  margin-left: 0;
+}
+.editorial-split__text .h2 {
+  margin-top: 0;
+}
+.editorial-split__text .prose--lead {
+  margin-top: 1rem;
+}
+.editorial-split__photo {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  max-width: 540px;
+  aspect-ratio: 4 / 3;
+  justify-self: end;
   border-radius: 0;
   box-shadow: none;
   overflow: hidden;
 }
-.editorial-feature__figure img {
+.editorial-split__photo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 8%;
+  object-position: center top;
 }
-.editorial-feature::before,
-.editorial-feature::after {
+/* Desktop: soft fade on the inner, text-facing edge and a subtle bottom feather. Never a top fade. */
+.editorial-split__photo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 22%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--cream) 0%, rgba(255, 251, 247, 0) 100%);
+}
+/* Photo on the left, text on the right: fade the photo's right edge. */
+.editorial-split--photo-left {
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+}
+.editorial-split--photo-left .editorial-split__photo {
+  justify-self: start;
+}
+.editorial-split--photo-left .editorial-split__photo::before {
+  left: auto;
+  right: 0;
+  background: linear-gradient(270deg, var(--cream) 0%, rgba(255, 251, 247, 0) 100%);
+}
+.editorial-split__photo::after {
   content: "";
   position: absolute;
   left: 0;
   right: 0;
+  bottom: 0;
+  height: 12%;
   z-index: 2;
   pointer-events: none;
-}
-.editorial-feature::before {
-  top: 0;
-  height: 7%;
-  background: linear-gradient(180deg, var(--fade-top) 0%, transparent 100%);
-}
-.editorial-feature::after {
-  bottom: 0;
-  height: 20%;
-  background: linear-gradient(0deg, var(--fade-bottom) 0%, transparent 100%);
-}
-/* Tighten the empty space in the sections that touch a photo band. */
-.page-section:has(+ .editorial-feature) {
-  padding-bottom: clamp(28px, 3.5vw, 48px);
-}
-.editorial-feature + .page-section {
-  padding-top: clamp(28px, 3.5vw, 48px);
+  background: linear-gradient(0deg, var(--cream) 0%, rgba(255, 251, 247, 0) 100%);
 }
 @media (max-width: 700px) {
-  .editorial-feature__figure {
-    height: auto;
-    aspect-ratio: 4 / 3;
+  /* Mobile: photo first, full-bleed and uncropped, crisp top, soft bottom fade into the text below. */
+  .editorial-split {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
   }
-  .editorial-feature__figure img {
-    object-position: center 0%;
+  .editorial-split--lens {
+    margin-bottom: clamp(32px, 6vw, 48px);
   }
-  .page-section:has(+ .editorial-feature) {
-    padding-bottom: 24px;
+  .editorial-split--lens .section__head {
+    text-align: center;
   }
-  .editorial-feature + .page-section {
-    padding-top: 24px;
+  .editorial-split--lens .section__head .section__lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .editorial-split__photo {
+    order: -1;
+    max-width: none;
+    width: auto;
+    margin-left: calc(-1 * var(--gutter));
+    margin-right: calc(-1 * max(var(--gutter), 64px));
+  }
+  .editorial-split__photo::before {
+    display: none;
+  }
+  .editorial-split__photo::after {
+    height: 18%;
   }
 }
