@@ -105,7 +105,7 @@
     { title: 'New Patients', url: './new-patients.html' },
     { title: 'Before Your Visit', url: './before-your-visit.html' },
     { title: 'Assessment Overview', url: './assessment.html' },
-    { title: 'Get to Know You Consult', url: './get-to-know-you-consult.html' },
+    { title: 'Discovery Call', url: './get-to-know-you-consult.html' },
     { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'Scheduling', url: './scheduling.html' }
   ];
@@ -214,7 +214,7 @@
     'index.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }],
     'new-patients.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'New Patients', url: 'https://idahoregenmed.com/new-patients' }],
     'before-your-visit.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Before Your Visit', url: 'https://idahoregenmed.com/before-your-visit' }],
-    'get-to-know-you-consult.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Assessment', url: 'https://idahoregenmed.com/assessment' }, { name: 'Get to Know You Consult', url: 'https://idahoregenmed.com/get-to-know-you-consult' }],
+    'get-to-know-you-consult.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Assessment', url: 'https://idahoregenmed.com/assessment' }, { name: 'Discovery Call', url: 'https://idahoregenmed.com/get-to-know-you-consult' }],
     'virtual-appointments.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Virtual Appointments', url: 'https://idahoregenmed.com/virtual-appointments' }],
     'regenerative-medicine-boise.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Regenerative Medicine in Boise', url: 'https://idahoregenmed.com/regenerative-medicine-boise' }],
     'stem-cell-therapies.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Therapies', url: 'https://idahoregenmed.com/therapies' }, { name: 'Stem Cell Therapies', url: 'https://idahoregenmed.com/stem-cell-therapies' }],
@@ -417,7 +417,7 @@
     { title: 'Longevity and Healthspan', url: './longevity-healthspan.html', keywords: 'longevity & healthspan healthspan pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
     { title: 'Integrative Cancer Support', url: './cancer-support.html', keywords: 'cancer support integrative cancer oncology oncologist chemotherapy radiation treatment recovery fatigue appetite sleep strength Boise Treasure Valley' },
     { title: 'Assessment', url: './assessment.html', keywords: 'assessment testing live blood analysis ultrasound labs imaging environmental toxins lyme gut genetics' },
-    { title: 'Get to Know You Consult', url: './get-to-know-you-consult.html', keywords: 'consult consultation meet the doc new patient story goals first step' },
+    { title: 'Discovery Call', url: './get-to-know-you-consult.html', keywords: 'consult consultation discovery call new patient story goals first step' },
     { title: 'Scheduling', url: './scheduling.html', keywords: 'book now schedule appointment new patient established telehealth IV assessment lab review' },
     { title: 'Therapies Overview', url: './therapies.html', keywords: 'therapies regenerative medicine biologics hormones metabolic IV ozone nervous system rehabilitation peptides aesthetics' },
     { title: 'Regenerative Orthopedics', url: './regenerative-orthopedics.html', keywords: 'orthopedics pain joint instability ligament laxity prolotherapy PRP shockwave knee back hip shoulder ultrasound guided injections' },
