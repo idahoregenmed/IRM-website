@@ -1,11 +1,10 @@
 # Idaho Regenerative Medicine
 # Search engines and AI answer engines may index for discovery and citation.
-# Bulk training dataset creation and automated replication remain restricted (see llms.txt).
 
 User-agent: *
 Allow: /
 
-# AI search & answer engines — allowed for citation and patient discovery
+# AI search & answer engines: allowed for citation and patient discovery
 User-agent: GPTBot
 Allow: /
 
@@ -30,7 +29,7 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# Bulk scrapers — disallowed
+# Bulk scrapers: disallowed
 User-agent: CCBot
 Disallow: /
 
@@ -38,12 +37,12 @@ User-agent: Bytespider
 Disallow: /
 
 User-agent: Meta-ExternalAgent
-Disallow: /
+Allow: /
 
 User-agent: FacebookBot
-Disallow: /
+Allow: /
 
 User-agent: Amazonbot
-Disallow: /
+Allow: /
 
 Sitemap: https://idahoregenmed.com/sitemap.xml

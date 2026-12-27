@@ -374,7 +374,7 @@
     if (main && cta) main.insertBefore(section, cta);
   };
 
-  if (conditionTherapyConnections[currentFile] && !$('[data-condition-crosslinks]')) {
+  if (conditionTherapyConnections[currentFile] && !$('[data-condition-crosslinks]') && !$('.page-section--crosslinks')) {
     const section = makeCrosslinkSection({
       eyebrow: 'Commonly connected therapies',
       heading: 'From the pattern to the possible care paths.',
@@ -385,7 +385,7 @@
     insertBeforeCta(section);
   }
 
-  if (therapyPatternConnections[currentFile] && !$('[data-therapy-crosslinks]')) {
+  if (therapyPatternConnections[currentFile] && !$('[data-therapy-crosslinks]') && !$('.page-section--crosslinks')) {
     const patterns = therapyPatternConnections[currentFile]
       .map(file => conditionByFile.get(file))
       .filter(Boolean)
