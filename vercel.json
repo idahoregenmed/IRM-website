@@ -63,6 +63,16 @@
       "source": "/metabolic-dysfunction-weight-resistance.html",
       "destination": "/metabolic-health",
       "permanent": true
+    },
+    {
+      "source": "/biologics",
+      "destination": "/stem-cell-therapies",
+      "permanent": true
+    },
+    {
+      "source": "/biologics.html",
+      "destination": "/stem-cell-therapies",
+      "permanent": true
     }
   ],
   "headers": [

@@ -320,12 +320,12 @@
 
   const therapyPatternConnections = {
     'regenerative-orthopedics.html': ['persistent-pain-patterns.html', 'longevity-healthspan.html', 'mens-health.html', 'womens-health.html'],
-    'prolotherapy.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'persistent-pain-patterns.html'],
-    'prolozone.html': ['tendon-ligament-injuries.html', 'joint-degeneration.html', 'persistent-pain-patterns.html'],
-    'platelet-rich-plasma.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'recovery-performance.html'],
+    'prolotherapy.html': ['persistent-pain-patterns.html', 'womens-health.html', 'mens-health.html', 'longevity-healthspan.html'],
+    'prolozone.html': ['persistent-pain-patterns.html', 'autoimmune-inflammatory-patterns.html', 'longevity-healthspan.html', 'stress-nervous-system-dysregulation.html'],
+    'platelet-rich-plasma.html': ['persistent-pain-patterns.html', 'longevity-healthspan.html', 'mens-health.html', 'regenerative-aesthetics.html'],
     'biologics.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'recovery-performance.html', 'longevity-healthspan.html'],
-    'stem-cell-therapies.html': ['joint-degeneration.html', 'tendon-ligament-injuries.html', 'persistent-pain-patterns.html'],
-    'exosomes.html': ['joint-degeneration.html', 'autoimmune-inflammatory-patterns.html', 'recovery-performance.html', 'longevity-healthspan.html'],
+    'stem-cell-therapies.html': ['persistent-pain-patterns.html', 'longevity-healthspan.html', 'regenerative-aesthetics.html', 'autoimmune-inflammatory-patterns.html'],
+    'exosomes.html': ['persistent-pain-patterns.html', 'autoimmune-inflammatory-patterns.html', 'longevity-healthspan.html', 'regenerative-aesthetics.html'],
     'intra-articular-injections.html': ['joint-degeneration.html', 'persistent-pain-patterns.html'],
     'intra-osseous-injections.html': ['joint-degeneration.html', 'persistent-pain-patterns.html'],
     'shockwave-therapy.html': ['tendon-ligament-injuries.html', 'persistent-pain-patterns.html', 'recovery-performance.html'],
