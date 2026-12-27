@@ -25,6 +25,16 @@
       "permanent": true
     },
     {
+      "source": "/vitality-reserve",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vitality-reserve.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/cell-therapies",
       "destination": "/stem-cell-therapies",
       "permanent": true

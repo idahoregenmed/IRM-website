@@ -316,8 +316,7 @@
     'hormone-energy-shifts.html': [
       { title: 'Hormone Optimization', url: './hormone-optimization.html', note: 'For men’s and women’s hormones, thyroid context, energy, mood, sleep, recovery, and vitality.' },
       { title: 'Metabolic Optimization', url: './metabolic-health.html', note: 'When energy, weight resistance, insulin signaling, body composition, and hormones overlap.' },
-      { title: 'Peptide Therapy', url: './peptide-therapy.html', note: 'May support hormone rhythm, recovery, performance, metabolism, and tissue repair in the right context.' },
-      { title: 'Vitality Reserve™', url: './vitality-reserve.html', note: 'A long-term continuity rhythm for preserving progress and refining care over time.' }
+      { title: 'Peptide Therapy', url: './peptide-therapy.html', note: 'May support hormone rhythm, recovery, performance, metabolism, and tissue repair in the right context.' }
     ],
     'metabolic-dysfunction-weight-resistance.html': [
       { title: 'Metabolic Optimization', url: './metabolic-health.html', note: 'The primary pathway for weight resistance, insulin signaling, body composition, and long-term metabolic resilience.' },
@@ -338,7 +337,6 @@
       { title: 'Shockwave Therapy', url: './shockwave-therapy.html', note: 'A mechanical signal for stubborn tendon, fascia, and slow-repair patterns.' }
     ],
     'longevity-healthspan.html': [
-      { title: 'Vitality Reserve™', url: './vitality-reserve.html', note: 'A continuity care container for long-term regenerative health rhythm and progress preservation.' },
       { title: 'Assessment', url: './assessment.html', note: 'Creates a map for metabolic health, hormones, nutrients, inflammation, cardiovascular risk, and cellular resilience.' },
       { title: 'Peptide Therapy', url: './peptide-therapy.html', note: 'May support repair signaling, resilience, healthy aging, recovery, skin, hair, and performance goals.' },
       { title: 'Hormone Optimization', url: './hormone-optimization.html', note: 'Supports vitality, cognition, muscle, bone, recovery, mood, and long-term capacity.' }
@@ -467,7 +465,6 @@
     { title: 'Autonomic Response Testing', url: './autonomic-response-testing.html', keywords: 'autonomic response testing ART interference fields nervous system assessment' },
     { title: 'Resources', url: './resources.html', keywords: 'resources scheduling story book philosophy education referral partners blog' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
-    { title: 'Vitality Reserve™', url: './vitality-reserve.html', keywords: 'Vitality Reserve membership reserve continuity care long term regenerative health resilience longevity programs Foundation Reserve Transformation Reserve Optimization Reserve' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
     { title: 'Book & Philosophy', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },
@@ -475,7 +472,7 @@
     { title: 'Before Your Visit', url: './before-your-visit.html', keywords: 'FAQ before visit questions referral insurance payment first visit virtual what to bring hours location cash pay HSA FSA' },
     { title: 'Virtual Appointments', url: './virtual-appointments.html', keywords: 'virtual telehealth remote online video consult Idaho telemedicine' },
     { title: 'Privacy Policy', url: './privacy.html', keywords: 'privacy policy data protection cookies legal' },
-    { title: 'Terms of Use', url: './terms.html', keywords: 'terms of service terms conditions legal text messaging SMS consent STOP disclaimer' },
+    { title: 'Terms of Use', url: './terms.html', keywords: 'terms of service terms conditions legal text messaging SMS consent STOP disclaimer' }
   ];
 
   const scoreSearchResult = (page, query) => {
