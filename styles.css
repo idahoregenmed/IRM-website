@@ -3718,3 +3718,69 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 }
 
 .therapy-acc__chev { flex: 0 0 auto; }
+
+/* =========================================================================
+   IV Nutrient Therapy preview: contact form moved out of the footer into its
+   own section between the Discovery Call CTA and the footer. Scoped to
+   .contact-invite, which exists only on iv-nutrient-therapy.html.
+   ========================================================================= */
+.contact-invite {
+  background: linear-gradient(180deg, var(--evergreen-3) 0%, var(--cream) 72px, var(--cream) calc(100% - 72px), var(--evergreen-3) 100%);
+  padding: clamp(104px, 10vw, 140px) 0 clamp(100px, 9.5vw, 132px);
+}
+.contact-invite .footer-contact {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: clamp(24px, 3vw, 40px) clamp(22px, 3.4vw, 48px);
+  border-top: 0;
+  border: 1px solid rgba(0, 125, 181, 0.12);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--parchment) 100%);
+  box-shadow: 0 24px 60px -40px rgba(1, 62, 95, 0.35);
+  align-items: center;
+}
+.contact-invite .footer-contact__title { color: var(--ink); }
+.contact-invite .footer-contact__text { color: var(--ink-2); }
+.contact-invite .footer-contact__alt a { color: var(--evergreen-2); }
+.contact-invite .footer-contact__field label { color: var(--ink); }
+.contact-invite .footer-contact__opt { color: var(--ink-mute); }
+.contact-invite .footer-contact__field input,
+.contact-invite .footer-contact__field textarea {
+  border: 1px solid rgba(0, 125, 181, 0.28);
+  background: #fff;
+  color: var(--ink);
+}
+.contact-invite .footer-contact__field input:focus,
+.contact-invite .footer-contact__field textarea:focus { outline: 2px solid var(--evergreen); outline-offset: 1px; border-color: transparent; }
+.contact-invite .footer-contact__consent { color: var(--ink-mute); }
+.contact-invite .footer-contact__consent input { accent-color: var(--evergreen); }
+.contact-invite .footer-contact__error { color: #9B2C1F; }
+.contact-invite .footer-contact__submit {
+  background: linear-gradient(135deg, rgba(255,230,163,.96), rgba(212,162,58,.9));
+  color: var(--evergreen-3);
+  border: 1px solid rgba(255,230,163,.72);
+  box-shadow: inset 0 1px 0 rgba(255,251,247,.38), 0 10px 30px -18px rgba(212,162,58,.72);
+  transition: transform .35s var(--ease), background .25s var(--ease);
+}
+.contact-invite .footer-contact__submit:hover,
+.contact-invite .footer-contact__submit:focus-visible {
+  filter: none;
+  background: linear-gradient(135deg, rgba(255,238,186,.98), rgba(220,174,68,.94));
+  transform: translateY(-1px);
+}
+.contact-invite .footer-contact__legal a { color: var(--ink-mute); }
+.contact-invite .footer-contact__thanks h3 { color: var(--ink); }
+.contact-invite .footer-contact__thanks p,
+.contact-invite .footer-contact__fallback p { color: var(--ink-2); }
+.contact-invite .footer-contact__fallback { border-color: rgba(0, 125, 181, 0.28); }
+.contact-invite .footer-contact__fallback a { color: var(--evergreen-2); }
+@media (max-width: 860px) {
+  .contact-invite .footer-contact { align-items: start; }
+}
+@media (max-width: 700px) {
+  .contact-invite {
+    background: linear-gradient(180deg, var(--evergreen-3) 0%, var(--cream) 48px, var(--cream) calc(100% - 48px), var(--evergreen-3) 100%);
+    padding: 76px 0 72px;
+  }
+  .contact-invite .footer-contact { padding: 24px 18px 26px; border-radius: 18px; }
+}
