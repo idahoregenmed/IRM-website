@@ -3289,3 +3289,6 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   }
 }
 @media print { .fab { display: none; } }
+.cta__local { color: rgba(255,251,247,.92); font-size: 1rem; line-height: 1.55; margin: 1.35rem auto 0; max-width: 62ch; }
+.cta__local a { color: #E1B456; text-decoration: underline; text-underline-offset: 3px; }
+.cta__local a:hover { color: #FFE6A3; }
