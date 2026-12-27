@@ -121,14 +121,14 @@
             </div>
           </div>
           <p class="philosophy__caption">Coming soon. Join the waitlist to be notified when it is ready.</p>
-          <a class="btn btn--ghost btn--sm" href="mailto:info@idahoregenmed.com?subject=Medicine%20is%20Broken%20Book%20Waitlist">Join the waitlist</a>
+          <a class="btn btn--ghost btn--sm" href="#book-waitlist">Join the waitlist</a>
         </aside>
 
         <div>
           <p class="eyebrow"><span class="eyebrow__dot"></span>The book &amp; philosophy</p>
           <h2 class="display">Medicine is Broken. You're Not!<sup>™</sup></h2>
           <p class="lede">This book is for people who have been told “everything looks normal” while their body keeps telling a different story. The philosophy is simple: stop chasing symptoms. Start restoring the body.</p>
-          <div class="hero__cta"><a class="btn btn--primary btn--lg" href="mailto:info@idahoregenmed.com?subject=Medicine%20is%20Broken%20Book%20Waitlist">Join the Waitlist</a><a class="btn btn--ghost btn--lg" href="/get-to-know-you-consult">Learn About the Consult</a></div>
+          <div class="hero__cta"><a class="btn btn--primary btn--lg" href="#book-waitlist">Join the Waitlist</a><a class="btn btn--ghost btn--lg" href="/get-to-know-you-consult">Learn About the Consult</a></div>
         </div>
       </div>
     </section>
@@ -184,7 +184,24 @@
         <div class="callout">
           <h3>Join the book waitlist</h3>
           <p>Be among the first to hear when <em>Medicine is Broken. You're Not!™</em> is ready for readers, early excerpts, and patient-centered education from Dr. Walton.</p>
-          <a class="btn btn--primary" href="mailto:info@idahoregenmed.com?subject=Medicine%20is%20Broken%20Book%20Waitlist">Join the waitlist</a>
+          <div class="book-waitlist" id="book-waitlist">
+            <form class="book-waitlist__form" id="bookWaitlistForm" novalidate>
+              <div class="book-waitlist__row">
+                <div class="book-waitlist__field"><label for="bw-first">First name <span aria-hidden="true">*</span></label><input id="bw-first" name="firstName" type="text" autocomplete="given-name" required /></div>
+                <div class="book-waitlist__field"><label for="bw-last">Last name <span aria-hidden="true">*</span></label><input id="bw-last" name="lastName" type="text" autocomplete="family-name" required /></div>
+              </div>
+              <div class="book-waitlist__row">
+                <div class="book-waitlist__field"><label for="bw-email">Email <span aria-hidden="true">*</span></label><input id="bw-email" name="email" type="email" autocomplete="email" required /></div>
+                <div class="book-waitlist__field"><label for="bw-phone">Phone <span class="book-waitlist__opt">(optional)</span></label><input id="bw-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" /></div>
+              </div>
+              <div class="book-waitlist__hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+              <label class="book-waitlist__consent"><input type="checkbox" name="consent" /><span>I agree to receive text messages and emails from Idaho Regenerative Medicine about the book waitlist. Message and data rates may apply. Reply STOP to opt out.</span></label>
+              <p class="book-waitlist__error" data-bw-error role="alert" hidden></p>
+              <div class="book-waitlist__actions"><button class="btn btn--primary book-waitlist__submit" type="submit" data-bw-submit>Join the Waitlist</button><span class="book-waitlist__legal"><a href="/privacy">Privacy Policy</a></span></div>
+            </form>
+            <div class="book-waitlist__thanks" data-bw-thanks tabindex="-1" hidden><h4>Thank you for joining the waitlist.</h4><p>You're on the list. We'll be in touch when <em>Medicine is Broken. You're Not!™</em> is ready for readers.</p></div>
+            <div class="book-waitlist__fallback" data-bw-fallback tabindex="-1" hidden><p>Sorry, the waitlist form isn't sending right now. Please call or text <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>, and we'll add you to the list.</p></div>
+          </div>
         </div>
       </div>
     </section>
@@ -256,6 +273,6 @@
     <p class="footer__disambiguation">Idaho Regenerative Medicine (formerly NHD Regenerative Medicine) is an independent clinic and is not affiliated with or associated with the Idaho Center for Regenerative Medicine or other similarly named clinics in the Treasure Valley.</p>
 
   </footer>
-  <script src="./script.js" defer></script><script src="./contact.js" defer></script>
+  <script src="./script.js" defer></script><script src="./contact.js" defer></script><script src="./book-waitlist.js" defer></script>
 </body>
 </html>

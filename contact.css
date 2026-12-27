@@ -248,3 +248,42 @@ body.contact-page.fab-open .mobile.is-open {
 }
 
 .footer-contact { scroll-margin-top: 96px; }
+
+/* Book waitlist form (/book) */
+#book-waitlist { scroll-margin-top: 84px; }
+.book-waitlist { margin-top: 6px; max-width: 720px; }
+.book-waitlist__form { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.book-waitlist__row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.book-waitlist__field { min-width: 0; }
+.book-waitlist__field label { display: block; font-weight: 600; font-size: .92rem; margin: 0 0 6px; color: var(--evergreen-3, #013E5F); }
+.book-waitlist__opt { font-weight: 400; color: var(--ink-mute, #6B7C84); }
+.book-waitlist__field input {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: 16px;
+  padding: 11px 13px;
+  border: 1px solid var(--line-strong, #cfd8dc);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink, #1d2b33);
+}
+.book-waitlist__field input:focus { outline: 2px solid var(--terracotta, #D4A23A); outline-offset: 1px; border-color: transparent; }
+.book-waitlist__hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.book-waitlist__consent { display: flex; gap: 10px; align-items: flex-start; font-size: .85rem; line-height: 1.45; color: var(--ink-mute, #4d5c64); cursor: pointer; }
+.book-waitlist__consent input { margin-top: 3px; width: 18px; height: 18px; flex: 0 0 18px; accent-color: var(--terracotta, #D4A23A); }
+.book-waitlist__error { color: #B3261E; font-size: .92rem; margin: 0; }
+.book-waitlist__actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.book-waitlist__submit { border: 0; cursor: pointer; min-height: 46px; }
+.book-waitlist__submit[disabled] { opacity: .7; cursor: wait; }
+.book-waitlist__legal a { color: var(--evergreen-2, #005F8E); font-size: .85rem; text-decoration: underline; text-underline-offset: 2px; }
+.book-waitlist__thanks h4 { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; margin: 0 0 8px; color: var(--evergreen-3, #013E5F); }
+.book-waitlist__thanks p, .book-waitlist__fallback p { margin: 0; line-height: 1.6; color: var(--ink, #1d2b33); }
+.book-waitlist__thanks { border-left: 3px solid var(--terracotta, #D4A23A); padding: 4px 0 4px 16px; }
+.book-waitlist__fallback { border: 1px solid var(--line-strong, #cfd8dc); border-radius: 12px; padding: 16px 18px; }
+.book-waitlist__fallback a { color: var(--evergreen-2, #005F8E); font-weight: 600; }
+.book-waitlist__form[hidden], .book-waitlist__thanks[hidden], .book-waitlist__fallback[hidden], .book-waitlist__error[hidden] { display: none; }
+@media (max-width: 560px) {
+  .book-waitlist__row { grid-template-columns: 1fr; }
+  .book-waitlist__submit { width: 100%; }
+}
