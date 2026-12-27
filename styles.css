@@ -483,17 +483,40 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--terracotta);
   font: 850 17px/1 var(--sans);
 }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="therapies.html"]::before { content: "⌬"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="regenerative-orthopedics.html"]::before { content: "◎"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="biologics.html"]::before { content: "✺"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="hormone-optimization.html"]::before { content: "∞"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="metabolic-health.html"]::before { content: "Δ"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="iv-nutrient-therapy.html"]::before { content: "∴"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="ozone-therapy.html"]::before { content: "O₃"; font-size: 15px; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="total-nervous-system-reset.html"]::before { content: "∿"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="rehabilitation.html"]::before { content: "⟲"; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="peptide-therapy.html"]::before { content: "⋯"; letter-spacing: -.06em; }
-.nav__dropdown[aria-label="Therapies submenu"] a[href$="regenerative-aesthetics.html"]::before { content: "✧"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="therapies.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/therapies"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="therapies"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/therapies.html"]::before { content: "⌬"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="regenerative-orthopedics.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/regenerative-orthopedics"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/regenerative-orthopedics.html"]::before { content: "◎"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="biologics.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/biologics"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/biologics.html"]::before { content: "✺"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="hormone-optimization.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/hormone-optimization"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/hormone-optimization.html"]::before { content: "∞"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="metabolic-health.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/metabolic-health"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/metabolic-health.html"]::before { content: "Δ"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="iv-nutrient-therapy.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/iv-nutrient-therapy"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/iv-nutrient-therapy.html"]::before { content: "∴"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="ozone-therapy.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/ozone-therapy"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/ozone-therapy.html"]::before { content: "O₃"; font-size: 15px; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="total-nervous-system-reset.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/total-nervous-system-reset"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/total-nervous-system-reset.html"]::before { content: "∿"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="rehabilitation.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/rehabilitation"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/rehabilitation.html"]::before { content: "⟲"; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="peptide-therapy.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/peptide-therapy"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/peptide-therapy.html"]::before { content: "⋯"; letter-spacing: -.06em; }
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="regenerative-aesthetics.html"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/regenerative-aesthetics"]::before,
+.nav__dropdown[aria-label="Therapies submenu"] a[href$="/regenerative-aesthetics.html"]::before { content: "✧"; }
 .nav__dropdown[aria-label="Resources submenu"] a::before {
   width: 24px;
   flex-basis: 24px;
@@ -507,12 +530,24 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font: 850 17px/1 var(--sans);
   letter-spacing: -.03em;
 }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="scheduling.html"]::before { content: "↗"; }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="resources.html"]::before { content: "⌬"; }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="connect-with-the-experts.html"]::before { content: "☤"; font-size: 16px; }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="vitality-reserve.html"]::before { content: "✧"; }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="story-behind-irm.html"]::before { content: "§"; }
-.nav__dropdown[aria-label="Resources submenu"] a[href$="book.html"]::before { content: "▤"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="scheduling.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/scheduling"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/scheduling.html"]::before { content: "↗"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="resources.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/resources"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/resources.html"]::before { content: "⌬"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="connect-with-the-experts.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/connect-with-the-experts"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/connect-with-the-experts.html"]::before { content: "☤"; font-size: 16px; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="vitality-reserve.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/vitality-reserve"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/vitality-reserve.html"]::before { content: "✧"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="story-behind-irm.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/story-behind-irm"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/story-behind-irm.html"]::before { content: "§"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="book.html"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/book"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/book.html"]::before { content: "▤"; }
 .nav__dropdown a::after { display: none; }
 .nav__dropdown a:hover,
 .nav__dropdown a:focus-visible,
@@ -567,16 +602,36 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font: 900 19px/1 var(--sans);
   letter-spacing: -.04em;
 }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="conditions.html"]::before { content: "⌁"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="persistent-pain-patterns.html"]::before { content: "∿"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="joint-degeneration.html"]::before { content: "◎"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="tendon-ligament-injuries.html"]::before { content: "⧖"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="autoimmune-inflammatory-patterns.html"]::before { content: "✺"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="hormone-energy-shifts.html"]::before { content: "∞"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="metabolic-dysfunction-weight-resistance.html"]::before { content: "Δ"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="stress-nervous-system-dysregulation.html"]::before { content: "↯"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="recovery-performance.html"]::before { content: "⟲"; }
-.nav__dropdown[aria-label="What we help with submenu"] a[href$="longevity-healthspan.html"]::before { content: "✧"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="conditions.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/conditions"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/conditions.html"]::before { content: "⌁"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="persistent-pain-patterns.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/persistent-pain-patterns"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/persistent-pain-patterns.html"]::before { content: "∿"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="joint-degeneration.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/joint-degeneration"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/joint-degeneration.html"]::before { content: "◎"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="tendon-ligament-injuries.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/tendon-ligament-injuries"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/tendon-ligament-injuries.html"]::before { content: "⧖"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="autoimmune-inflammatory-patterns.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/autoimmune-inflammatory-patterns"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/autoimmune-inflammatory-patterns.html"]::before { content: "✺"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="hormone-energy-shifts.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/hormone-energy-shifts"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/hormone-energy-shifts.html"]::before { content: "∞"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="metabolic-dysfunction-weight-resistance.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/metabolic-dysfunction-weight-resistance"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/metabolic-dysfunction-weight-resistance.html"]::before { content: "Δ"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="stress-nervous-system-dysregulation.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/stress-nervous-system-dysregulation"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/stress-nervous-system-dysregulation.html"]::before { content: "↯"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="recovery-performance.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/recovery-performance"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/recovery-performance.html"]::before { content: "⟲"; }
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="longevity-healthspan.html"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/longevity-healthspan"]::before,
+.nav__dropdown[aria-label="What we help with submenu"] a[href$="/longevity-healthspan.html"]::before { content: "✧"; }
 
 .nav__cta { display: flex; gap: 10px; justify-content: flex-end; align-items: center; }
 
@@ -926,27 +981,70 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font: 900 20px/1 var(--sans);
   letter-spacing: -.04em;
 }
-#mobileTherapies a[href$="therapies.html"]::before { content: "⌬"; }
-#mobileTherapies a[href$="regenerative-orthopedics.html"]::before { content: "◎"; }
-#mobileTherapies a[href$="biologics.html"]::before { content: "✺"; }
-#mobileTherapies a[href$="hormone-optimization.html"]::before { content: "∞"; }
-#mobileTherapies a[href$="metabolic-health.html"]::before { content: "Δ"; }
-#mobileTherapies a[href$="iv-nutrient-therapy.html"]::before { content: "∴"; }
-#mobileTherapies a[href$="ozone-therapy.html"]::before { content: "O₃"; font-size: 15px; }
-#mobileTherapies a[href$="total-nervous-system-reset.html"]::before { content: "∿"; }
-#mobileTherapies a[href$="rehabilitation.html"]::before { content: "⟲"; }
-#mobileTherapies a[href$="peptide-therapy.html"]::before { content: "⋯"; letter-spacing: -.06em; }
-#mobileTherapies a[href$="regenerative-aesthetics.html"]::before { content: "✧"; }
-#mobileConditions a[href$="conditions.html"]::before { content: "⌁"; }
-#mobileConditions a[href$="persistent-pain-patterns.html"]::before { content: "∿"; }
-#mobileConditions a[href$="joint-degeneration.html"]::before { content: "◎"; }
-#mobileConditions a[href$="tendon-ligament-injuries.html"]::before { content: "⧖"; }
-#mobileConditions a[href$="autoimmune-inflammatory-patterns.html"]::before { content: "✺"; }
-#mobileConditions a[href$="hormone-energy-shifts.html"]::before { content: "∞"; }
-#mobileConditions a[href$="metabolic-dysfunction-weight-resistance.html"]::before { content: "Δ"; }
-#mobileConditions a[href$="stress-nervous-system-dysregulation.html"]::before { content: "↯"; }
-#mobileConditions a[href$="recovery-performance.html"]::before { content: "⟲"; }
-#mobileConditions a[href$="longevity-healthspan.html"]::before { content: "✧"; }
+#mobileTherapies a[href$="therapies.html"]::before,
+#mobileTherapies a[href$="/therapies"]::before,
+#mobileTherapies a[href$="therapies"]::before,
+#mobileTherapies a[href$="/therapies.html"]::before { content: "⌬"; }
+#mobileTherapies a[href$="regenerative-orthopedics.html"]::before,
+#mobileTherapies a[href$="/regenerative-orthopedics"]::before,
+#mobileTherapies a[href$="/regenerative-orthopedics.html"]::before { content: "◎"; }
+#mobileTherapies a[href$="biologics.html"]::before,
+#mobileTherapies a[href$="/biologics"]::before,
+#mobileTherapies a[href$="/biologics.html"]::before { content: "✺"; }
+#mobileTherapies a[href$="hormone-optimization.html"]::before,
+#mobileTherapies a[href$="/hormone-optimization"]::before,
+#mobileTherapies a[href$="/hormone-optimization.html"]::before { content: "∞"; }
+#mobileTherapies a[href$="metabolic-health.html"]::before,
+#mobileTherapies a[href$="/metabolic-health"]::before,
+#mobileTherapies a[href$="/metabolic-health.html"]::before { content: "Δ"; }
+#mobileTherapies a[href$="iv-nutrient-therapy.html"]::before,
+#mobileTherapies a[href$="/iv-nutrient-therapy"]::before,
+#mobileTherapies a[href$="/iv-nutrient-therapy.html"]::before { content: "∴"; }
+#mobileTherapies a[href$="ozone-therapy.html"]::before,
+#mobileTherapies a[href$="/ozone-therapy"]::before,
+#mobileTherapies a[href$="/ozone-therapy.html"]::before { content: "O₃"; font-size: 15px; }
+#mobileTherapies a[href$="total-nervous-system-reset.html"]::before,
+#mobileTherapies a[href$="/total-nervous-system-reset"]::before,
+#mobileTherapies a[href$="/total-nervous-system-reset.html"]::before { content: "∿"; }
+#mobileTherapies a[href$="rehabilitation.html"]::before,
+#mobileTherapies a[href$="/rehabilitation"]::before,
+#mobileTherapies a[href$="/rehabilitation.html"]::before { content: "⟲"; }
+#mobileTherapies a[href$="peptide-therapy.html"]::before,
+#mobileTherapies a[href$="/peptide-therapy"]::before,
+#mobileTherapies a[href$="/peptide-therapy.html"]::before { content: "⋯"; letter-spacing: -.06em; }
+#mobileTherapies a[href$="regenerative-aesthetics.html"]::before,
+#mobileTherapies a[href$="/regenerative-aesthetics"]::before,
+#mobileTherapies a[href$="/regenerative-aesthetics.html"]::before { content: "✧"; }
+#mobileConditions a[href$="conditions.html"]::before,
+#mobileConditions a[href$="/conditions"]::before,
+#mobileConditions a[href$="/conditions.html"]::before { content: "⌁"; }
+#mobileConditions a[href$="persistent-pain-patterns.html"]::before,
+#mobileConditions a[href$="/persistent-pain-patterns"]::before,
+#mobileConditions a[href$="/persistent-pain-patterns.html"]::before { content: "∿"; }
+#mobileConditions a[href$="joint-degeneration.html"]::before,
+#mobileConditions a[href$="/joint-degeneration"]::before,
+#mobileConditions a[href$="/joint-degeneration.html"]::before { content: "◎"; }
+#mobileConditions a[href$="tendon-ligament-injuries.html"]::before,
+#mobileConditions a[href$="/tendon-ligament-injuries"]::before,
+#mobileConditions a[href$="/tendon-ligament-injuries.html"]::before { content: "⧖"; }
+#mobileConditions a[href$="autoimmune-inflammatory-patterns.html"]::before,
+#mobileConditions a[href$="/autoimmune-inflammatory-patterns"]::before,
+#mobileConditions a[href$="/autoimmune-inflammatory-patterns.html"]::before { content: "✺"; }
+#mobileConditions a[href$="hormone-energy-shifts.html"]::before,
+#mobileConditions a[href$="/hormone-energy-shifts"]::before,
+#mobileConditions a[href$="/hormone-energy-shifts.html"]::before { content: "∞"; }
+#mobileConditions a[href$="metabolic-dysfunction-weight-resistance.html"]::before,
+#mobileConditions a[href$="/metabolic-dysfunction-weight-resistance"]::before,
+#mobileConditions a[href$="/metabolic-dysfunction-weight-resistance.html"]::before { content: "Δ"; }
+#mobileConditions a[href$="stress-nervous-system-dysregulation.html"]::before,
+#mobileConditions a[href$="/stress-nervous-system-dysregulation"]::before,
+#mobileConditions a[href$="/stress-nervous-system-dysregulation.html"]::before { content: "↯"; }
+#mobileConditions a[href$="recovery-performance.html"]::before,
+#mobileConditions a[href$="/recovery-performance"]::before,
+#mobileConditions a[href$="/recovery-performance.html"]::before { content: "⟲"; }
+#mobileConditions a[href$="longevity-healthspan.html"]::before,
+#mobileConditions a[href$="/longevity-healthspan"]::before,
+#mobileConditions a[href$="/longevity-healthspan.html"]::before { content: "✧"; }
 #mobileResources a::before {
   width: 28px;
   flex-basis: 28px;
@@ -960,12 +1058,24 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font: 900 20px/1 var(--sans);
   letter-spacing: -.04em;
 }
-#mobileResources a[href$="scheduling.html"]::before { content: "↗"; }
-#mobileResources a[href$="resources.html"]::before { content: "⌬"; }
-#mobileResources a[href$="connect-with-the-experts.html"]::before { content: "☤"; font-size: 18px; }
-#mobileResources a[href$="vitality-reserve.html"]::before { content: "✧"; }
-#mobileResources a[href$="story-behind-irm.html"]::before { content: "§"; }
-#mobileResources a[href$="book.html"]::before { content: "▤"; }
+#mobileResources a[href$="scheduling.html"]::before,
+#mobileResources a[href$="/scheduling"]::before,
+#mobileResources a[href$="/scheduling.html"]::before { content: "↗"; }
+#mobileResources a[href$="resources.html"]::before,
+#mobileResources a[href$="/resources"]::before,
+#mobileResources a[href$="/resources.html"]::before { content: "⌬"; }
+#mobileResources a[href$="connect-with-the-experts.html"]::before,
+#mobileResources a[href$="/connect-with-the-experts"]::before,
+#mobileResources a[href$="/connect-with-the-experts.html"]::before { content: "☤"; font-size: 18px; }
+#mobileResources a[href$="vitality-reserve.html"]::before,
+#mobileResources a[href$="/vitality-reserve"]::before,
+#mobileResources a[href$="/vitality-reserve.html"]::before { content: "✧"; }
+#mobileResources a[href$="story-behind-irm.html"]::before,
+#mobileResources a[href$="/story-behind-irm"]::before,
+#mobileResources a[href$="/story-behind-irm.html"]::before { content: "§"; }
+#mobileResources a[href$="book.html"]::before,
+#mobileResources a[href$="/book"]::before,
+#mobileResources a[href$="/book.html"]::before { content: "▤"; }
 .mobile__panel a.is-active {
   color: var(--terracotta);
 }
@@ -1500,30 +1610,81 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .section--therapies .section__lead { color: rgba(255,251,247,.98); }
 
 /* Therapy icon language */
-a[href$="therapies.html"] { --therapy-icon: "⌬"; }
-a[href$="regenerative-orthopedics.html"] { --therapy-icon: "◎"; }
-a[href$="biologics.html"] { --therapy-icon: "✺"; }
-a[href$="hormone-optimization.html"] { --therapy-icon: "∞"; }
-a[href$="metabolic-health.html"] { --therapy-icon: "Δ"; }
-a[href$="iv-nutrient-therapy.html"] { --therapy-icon: "∴"; }
-a[href$="ozone-therapy.html"] { --therapy-icon: "O₃"; }
-a[href$="total-nervous-system-reset.html"] { --therapy-icon: "∿"; }
-a[href$="rehabilitation.html"] { --therapy-icon: "⟲"; }
-a[href$="peptide-therapy.html"] { --therapy-icon: "⋯"; }
-a[href$="regenerative-aesthetics.html"] { --therapy-icon: "✧"; }
-a[href$="prolotherapy.html"] { --therapy-icon: "⊕"; }
-a[href$="prolozone.html"] { --therapy-icon: "O₃"; }
-a[href$="platelet-rich-plasma.html"] { --therapy-icon: "◉"; }
-a[href$="stem-cell-therapies.html"] { --therapy-icon: "◍"; }
-a[href$="exosomes.html"] { --therapy-icon: "⟡"; }
-a[href$="neural-therapy.html"] { --therapy-icon: "∿"; }
-a[href$="perineural-therapy.html"] { --therapy-icon: "≋"; }
-a[href$="nerve-hydrodissection.html"] { --therapy-icon: "↔"; }
-a[href$="intra-articular-injections.html"] { --therapy-icon: "◎"; }
-a[href$="intra-osseous-injections.html"] { --therapy-icon: "◈"; }
-a[href$="shockwave-therapy.html"] { --therapy-icon: "≋"; }
-a[href$="emsculpt-neo-rehabilitation.html"] { --therapy-icon: "⟳"; }
-a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
+a[href$="therapies.html"],
+/* Therapy icon language */
+a[href$="/therapies"],
+a[href$="therapies"],
+/* Therapy icon language */
+a[href$="/therapies.html"] { --therapy-icon: "⌬"; }
+a[href$="regenerative-orthopedics.html"],
+a[href$="/regenerative-orthopedics"],
+a[href$="/regenerative-orthopedics.html"] { --therapy-icon: "◎"; }
+a[href$="biologics.html"],
+a[href$="/biologics"],
+a[href$="/biologics.html"] { --therapy-icon: "✺"; }
+a[href$="hormone-optimization.html"],
+a[href$="/hormone-optimization"],
+a[href$="/hormone-optimization.html"] { --therapy-icon: "∞"; }
+a[href$="metabolic-health.html"],
+a[href$="/metabolic-health"],
+a[href$="/metabolic-health.html"] { --therapy-icon: "Δ"; }
+a[href$="iv-nutrient-therapy.html"],
+a[href$="/iv-nutrient-therapy"],
+a[href$="/iv-nutrient-therapy.html"] { --therapy-icon: "∴"; }
+a[href$="ozone-therapy.html"],
+a[href$="/ozone-therapy"],
+a[href$="/ozone-therapy.html"] { --therapy-icon: "O₃"; }
+a[href$="total-nervous-system-reset.html"],
+a[href$="/total-nervous-system-reset"],
+a[href$="/total-nervous-system-reset.html"] { --therapy-icon: "∿"; }
+a[href$="rehabilitation.html"],
+a[href$="/rehabilitation"],
+a[href$="/rehabilitation.html"] { --therapy-icon: "⟲"; }
+a[href$="peptide-therapy.html"],
+a[href$="/peptide-therapy"],
+a[href$="/peptide-therapy.html"] { --therapy-icon: "⋯"; }
+a[href$="regenerative-aesthetics.html"],
+a[href$="/regenerative-aesthetics"],
+a[href$="/regenerative-aesthetics.html"] { --therapy-icon: "✧"; }
+a[href$="prolotherapy.html"],
+a[href$="/prolotherapy"],
+a[href$="/prolotherapy.html"] { --therapy-icon: "⊕"; }
+a[href$="prolozone.html"],
+a[href$="/prolozone"],
+a[href$="/prolozone.html"] { --therapy-icon: "O₃"; }
+a[href$="platelet-rich-plasma.html"],
+a[href$="/platelet-rich-plasma"],
+a[href$="/platelet-rich-plasma.html"] { --therapy-icon: "◉"; }
+a[href$="stem-cell-therapies.html"],
+a[href$="/stem-cell-therapies"],
+a[href$="/stem-cell-therapies.html"] { --therapy-icon: "◍"; }
+a[href$="exosomes.html"],
+a[href$="/exosomes"],
+a[href$="/exosomes.html"] { --therapy-icon: "⟡"; }
+a[href$="neural-therapy.html"],
+a[href$="/neural-therapy"],
+a[href$="/neural-therapy.html"] { --therapy-icon: "∿"; }
+a[href$="perineural-therapy.html"],
+a[href$="/perineural-therapy"],
+a[href$="/perineural-therapy.html"] { --therapy-icon: "≋"; }
+a[href$="nerve-hydrodissection.html"],
+a[href$="/nerve-hydrodissection"],
+a[href$="/nerve-hydrodissection.html"] { --therapy-icon: "↔"; }
+a[href$="intra-articular-injections.html"],
+a[href$="/intra-articular-injections"],
+a[href$="/intra-articular-injections.html"] { --therapy-icon: "◎"; }
+a[href$="intra-osseous-injections.html"],
+a[href$="/intra-osseous-injections"],
+a[href$="/intra-osseous-injections.html"] { --therapy-icon: "◈"; }
+a[href$="shockwave-therapy.html"],
+a[href$="/shockwave-therapy"],
+a[href$="/shockwave-therapy.html"] { --therapy-icon: "≋"; }
+a[href$="emsculpt-neo-rehabilitation.html"],
+a[href$="/emsculpt-neo-rehabilitation"],
+a[href$="/emsculpt-neo-rehabilitation.html"] { --therapy-icon: "⟳"; }
+a[href$="autonomic-response-testing.html"],
+a[href$="/autonomic-response-testing"],
+a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 
 .therapy__title::before,
 .therapy-card h3::before,
