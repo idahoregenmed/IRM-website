@@ -465,6 +465,7 @@
     { title: 'Autonomic Response Testing', url: './autonomic-response-testing.html', keywords: 'autonomic response testing ART interference fields nervous system assessment' },
     { title: 'Resources', url: './resources.html', keywords: 'resources scheduling story book philosophy education referral partners blog' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
+    { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
     { title: 'Book & Philosophy', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },

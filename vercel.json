@@ -26,12 +26,12 @@
     },
     {
       "source": "/vitality-reserve",
-      "destination": "/",
+      "destination": "/the-vitalism-club",
       "permanent": true
     },
     {
       "source": "/vitality-reserve.html",
-      "destination": "/",
+      "destination": "/the-vitalism-club",
       "permanent": true
     },
     {
