@@ -3720,10 +3720,10 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 .therapy-acc__chev { flex: 0 0 auto; }
 
 /* =========================================================================
-   IV Nutrient Therapy preview: compact "Send Us a Message" toggle at the
+   Sitewide: compact "Send Us a Message" toggle at the
    bottom of the dark Discovery Call CTA, expanding the contact form in the
-   same dark teal palette. Scoped to .contact-toggle, which exists only on
-   iv-nutrient-therapy.html.
+   same dark teal palette. Scoped to .contact-toggle, which is used on pages
+   across the site.
    ========================================================================= */
 .contact-toggle {
   position: relative;
@@ -3842,11 +3842,11 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 }
 
 /* =========================================================================
-   IV Nutrient Therapy preview: bottom "Book Your Discovery Call" button
+   Sitewide: bottom "Book Your Discovery Call" button
    expands the Discovery Call request form inline, in the same dark teal
    panel style as the "Send Us a Message" toggle. Scoped to
-   .discovery-toggle and .discovery-toggle__btn, which exist only on
-   iv-nutrient-therapy.html.
+   .discovery-toggle and .discovery-toggle__btn, which are used on pages
+   across the site.
    ========================================================================= */
 .discovery-toggle__btn { gap: 10px; }
 .discovery-toggle__btn[aria-expanded="true"] .contact-toggle__chev { transform: rotate(180deg); }

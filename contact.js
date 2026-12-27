@@ -132,3 +132,30 @@
     f();
   }
 })();
+
+/* "Book Your Discovery Call" and "Send Us a Message" toggles at the bottom of the dark CTA.
+   Both start collapsed. Opening one closes the other. Pages without these toggles are unaffected. */
+(function () {
+  var dBtn = document.getElementById('discovery-toggle-btn');
+  var dPanel = document.getElementById('discovery-toggle-panel');
+  var cBtn = document.getElementById('contact-toggle-btn');
+  var cPanel = document.getElementById('contact-toggle-panel');
+  var toggles = [];
+  if (dBtn && dPanel) toggles.push({ btn: dBtn, panel: dPanel, openClassOn: dPanel });
+  if (cBtn && cPanel) toggles.push({ btn: cBtn, panel: cPanel, openClassOn: cBtn.closest('.contact-toggle') || cPanel });
+  if (!toggles.length) return;
+  function setOpen(t, open) {
+    t.btn.setAttribute('aria-expanded', String(open));
+    t.openClassOn.classList.toggle('is-open', open);
+    if (open) { t.panel.removeAttribute('inert'); }
+    else { t.panel.setAttribute('inert', ''); }
+  }
+  toggles.forEach(function (t) {
+    setOpen(t, false);
+    t.btn.addEventListener('click', function () {
+      var open = t.btn.getAttribute('aria-expanded') !== 'true';
+      if (open) { toggles.forEach(function (o) { if (o !== t) setOpen(o, false); }); }
+      setOpen(t, open);
+    });
+  });
+})();

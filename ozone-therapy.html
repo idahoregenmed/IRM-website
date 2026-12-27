@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="Ozone Therapy (MAH &amp; Hemealumen) in Boise | Idaho Regenerative Medicine" />
   <meta name="twitter:description" content="Ozone therapy in Boise with Dr. Walton: Major Auto Heme (MAH), Hemealumen, EBOO, and orthopedic ozone such as Prolozone, matched to the layer of the body asking for support." />
   <meta name="twitter:image" content="https://idahoregenmed.com/assets/ozone-therapy-hero.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" /><link rel="icon" type="image/png" href="./assets/irm-dna-circle-blue.png" /><link rel="stylesheet" href="./styles.css?v=20261227c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" /><link rel="icon" type="image/png" href="./assets/irm-dna-circle-blue.png" /><link rel="stylesheet" href="./styles.css?v=20261227j" />
   <link rel="stylesheet" href="./contact.css" />
   <script type="application/ld+json" data-schema="entity">
 {
@@ -686,9 +686,93 @@
 <br />not a commitment.</h2>
           <p class="cta__body">Start with a complimentary Discovery Call to share what has been happening, name what you are hoping for, and understand which form of ozone therapy may fit your next step.</p>
           <div class="cta__actions">
-            <a class="btn btn--gold btn--lg" href="/scheduling">Book Your Discovery Call</a>
+            <button class="btn btn--gold btn--lg discovery-toggle__btn" type="button" id="discovery-toggle-btn" aria-expanded="false" aria-controls="discovery-toggle-panel"><span>Book Your Discovery Call</span><svg class="contact-toggle__chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
-          <p class="cta__local">Patients from Boise, Meridian, Eagle, Nampa, and across the Treasure Valley come to Dr. Walton for ozone therapy. Call or text 208-370-2380.</p>
+          <div class="discovery-toggle" id="discovery-toggle-panel">
+            <div class="discovery-toggle__inner">
+              <div class="discovery-toggle__card">
+                <h2 class="discovery-toggle__title">Discovery Call request</h2>
+                <p class="discovery-toggle__intro">Fields marked with * are required. Please do not include sensitive medical records or private health details in this form. Our team will follow up personally to schedule your complimentary Discovery Call.</p>
+                <form class="contact-form" id="discoveryCallForm" novalidate>
+                  <div class="contact-row">
+                    <div class="contact-field"><label for="dc-first">First name <span class="req" aria-hidden="true">*</span></label><input id="dc-first" name="firstName" type="text" autocomplete="given-name" required /></div>
+                    <div class="contact-field"><label for="dc-last">Last name <span class="req" aria-hidden="true">*</span></label><input id="dc-last" name="lastName" type="text" autocomplete="family-name" required /></div>
+                  </div>
+                  <div class="contact-row">
+                    <div class="contact-field"><label for="dc-email">Email <span class="req" aria-hidden="true">*</span></label><input id="dc-email" name="email" type="email" autocomplete="email" required /></div>
+                    <div class="contact-field"><label for="dc-phone">Phone <span class="req" aria-hidden="true">*</span></label><input id="dc-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required /></div>
+                  </div>
+                  <fieldset class="discovery-areas">
+                    <legend>Area of interest <span class="opt">(optional)</span></legend>
+                    <div class="discovery-areas__grid">
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Joint, Back &amp; Sports Pain" /> <span>Joint, Back &amp; Sports Pain</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Women's Health &amp; Menopause" /> <span>Women's Health &amp; Menopause</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Men's Health &amp; Testosterone" /> <span>Men's Health &amp; Testosterone</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Medical Weight Loss &amp; Metabolism" /> <span>Medical Weight Loss &amp; Metabolism</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Autoimmune &amp; Chronic Illness" /> <span>Autoimmune &amp; Chronic Illness</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Nervous System &amp; Chronic Stress" /> <span>Nervous System &amp; Chronic Stress</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Integrative Cancer Support" /> <span>Integrative Cancer Support</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Longevity &amp; Peak Performance" /> <span>Longevity &amp; Peak Performance</span></label>
+                  <label class="discovery-check"><input type="checkbox" name="areasOfInterest" value="Regenerative Aesthetics &amp; Fat Transfer" /> <span>Regenerative Aesthetics &amp; Fat Transfer</span></label>
+                    </div>
+                  </fieldset>
+                  <div class="contact-field"><label for="dc-time">Preferred call time <span class="opt">(optional)</span></label><input id="dc-time" name="preferredCallTime" type="text" maxlength="200" placeholder="Weekday mornings, afternoons, or specific days" /></div>
+                  <div class="contact-field"><label for="dc-concern">What would you like help with? <span class="opt">(optional)</span></label><textarea id="dc-concern" name="areasOfConcern" rows="4" maxlength="3000" placeholder="A brief, general overview is enough."></textarea></div>
+                  <div class="contact-hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+                  <label class="contact-consent"><input type="checkbox" name="consent" id="dc-consent" /><span>By submitting, you agree to be contacted by Idaho Regenerative Medicine by text or email about your request. Message and data rates may apply. Reply STOP to opt out.</span></label>
+                  <p class="contact-error" id="dc-error" role="alert" hidden></p>
+                  <button class="btn btn--gold btn--lg contact-submit discovery-toggle__submit" type="submit" id="dc-submit">Request Your Discovery Call</button>
+                  <p class="contact-legal">By submitting this form you agree to our <a href="/terms">Terms of Use</a> and <a href="/privacy">Privacy Policy</a>.</p>
+                </form>
+                <div class="contact-thanks" id="dc-thanks" tabindex="-1" hidden>
+                  <h3>Thank you.</h3>
+                  <p>We received your Discovery Call request, and our team will reach out shortly to get you scheduled.</p>
+                </div>
+                <div class="contact-fallback" id="dc-fallback" tabindex="-1" hidden>
+                  <p>Sorry, our form is not sending right now. Please call or text <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>.</p>
+                </div>
+                <p class="discovery-existing">Already a patient? Call or text <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>.</p>
+              </div>
+            </div>
+          </div>
+          <p class="cta__local">Patients from Boise, Meridian, Eagle, Nampa, and across the Treasure Valley come to Dr. Walton for ozone therapy. Call or text <a class="cta__phone" href="tel:+12083702380">208-370-2380</a>.</p>
+        </div>
+      </div>
+    
+      <div class="contact-toggle">
+        <div class="container contact-toggle__bar">
+          <p class="contact-toggle__lead">Not ready to schedule yet? Send us a message with your questions.</p>
+          <button class="contact-toggle__btn" type="button" id="contact-toggle-btn" aria-expanded="false" aria-controls="contact-toggle-panel">
+            <span>Send Us a Message</span><svg class="contact-toggle__chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="contact-toggle__panel" id="contact-toggle-panel">
+          <div class="contact-toggle__panel-inner">
+            <div class="container footer-contact" id="footer-contact">
+              <div class="footer-contact__intro">
+                <h2 class="footer-contact__title">Send us a message</h2>
+                <p class="footer-contact__text">Questions about your health or whether our approach is right for you? Write to us here and our team in the Treasure Valley will get back to you personally.</p>
+                <p class="footer-contact__text footer-contact__alt">Call or text <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>.</p>
+              </div>
+              <form class="footer-contact__form" data-footer-contact novalidate>
+                <div class="footer-contact__row">
+                  <div class="footer-contact__field"><label for="fc-first">First name <span aria-hidden="true">*</span></label><input id="fc-first" name="firstName" type="text" autocomplete="given-name" required /></div>
+                  <div class="footer-contact__field"><label for="fc-last">Last name <span aria-hidden="true">*</span></label><input id="fc-last" name="lastName" type="text" autocomplete="family-name" required /></div>
+                </div>
+                <div class="footer-contact__row">
+                  <div class="footer-contact__field"><label for="fc-email">Email <span aria-hidden="true">*</span></label><input id="fc-email" name="email" type="email" autocomplete="email" required /></div>
+                  <div class="footer-contact__field"><label for="fc-phone">Phone <span class="footer-contact__opt">(optional)</span></label><input id="fc-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" /></div>
+                </div>
+                <div class="footer-contact__field"><label for="fc-message">How can we help? <span aria-hidden="true">*</span></label><textarea id="fc-message" name="message" rows="4" required></textarea></div>
+                <div class="footer-contact__hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+                <label class="footer-contact__consent"><input type="checkbox" name="consent" /><span>By submitting, you agree to be contacted by Idaho Regenerative Medicine by text or email about your request. Message and data rates may apply. Reply STOP to opt out.</span></label>
+                <p class="footer-contact__error" data-fc-error role="alert" hidden></p>
+                <div class="footer-contact__actions"><button class="btn footer-contact__submit" type="submit" data-fc-submit>Send Message</button><span class="footer-contact__legal"><a href="/privacy">Privacy Policy</a></span></div>
+              </form>
+              <div class="footer-contact__thanks" data-fc-thanks tabindex="-1" hidden><h3>Thank you for reaching out.</h3><p>We received your message, and a member of our team will be in touch soon.</p></div>
+              <div class="footer-contact__fallback" data-fc-fallback tabindex="-1" hidden><p>Sorry, our form isn&#x27;t sending right now. Please call us at <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>, and we&#x27;ll be glad to help.</p></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -713,34 +797,10 @@
         <ul class="footer__links"><li><a href="tel:+12083702380">Call or text 208-370-2380</a></li><li><span>Fax: 208-370-2381</span></li><li><a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a></li><li><a href="/scheduling">Book now</a></li><li><a href="/contact">Contact form</a></li></ul>
       </div>
     </div>
-    <div class="container footer-contact" id="footer-contact">
-      <div class="footer-contact__intro">
-        <h2 class="footer-contact__title">Send us a message</h2>
-        <p class="footer-contact__text">Questions about your health or whether our approach is right for you? Write to us here and our team in the Treasure Valley will get back to you personally.</p>
-        <p class="footer-contact__text footer-contact__alt">Call or text <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>.</p>
-      </div>
-      <form class="footer-contact__form" data-footer-contact novalidate>
-        <div class="footer-contact__row">
-          <div class="footer-contact__field"><label for="fc-first">First name <span aria-hidden="true">*</span></label><input id="fc-first" name="firstName" type="text" autocomplete="given-name" required /></div>
-          <div class="footer-contact__field"><label for="fc-last">Last name <span aria-hidden="true">*</span></label><input id="fc-last" name="lastName" type="text" autocomplete="family-name" required /></div>
-        </div>
-        <div class="footer-contact__row">
-          <div class="footer-contact__field"><label for="fc-email">Email <span aria-hidden="true">*</span></label><input id="fc-email" name="email" type="email" autocomplete="email" required /></div>
-          <div class="footer-contact__field"><label for="fc-phone">Phone <span class="footer-contact__opt">(optional)</span></label><input id="fc-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" /></div>
-        </div>
-        <div class="footer-contact__field"><label for="fc-message">How can we help? <span aria-hidden="true">*</span></label><textarea id="fc-message" name="message" rows="4" required></textarea></div>
-        <div class="footer-contact__hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
-        <label class="footer-contact__consent"><input type="checkbox" name="consent" /><span>By submitting, you agree to be contacted by Idaho Regenerative Medicine by text or email about your request. Message and data rates may apply. Reply STOP to opt out.</span></label>
-        <p class="footer-contact__error" data-fc-error role="alert" hidden></p>
-        <div class="footer-contact__actions"><button class="btn footer-contact__submit" type="submit" data-fc-submit>Send Message</button><span class="footer-contact__legal"><a href="/privacy">Privacy Policy</a></span></div>
-      </form>
-      <div class="footer-contact__thanks" data-fc-thanks tabindex="-1" hidden><h3>Thank you for reaching out.</h3><p>We received your message, and a member of our team will be in touch soon.</p></div>
-      <div class="footer-contact__fallback" data-fc-fallback tabindex="-1" hidden><p>Sorry, our form isn&#x27;t sending right now. Please call us at <a href="tel:+12083702380">208-370-2380</a> or email <a href="mailto:info@idahoregenmed.com">info@idahoregenmed.com</a>, and we&#x27;ll be glad to help.</p></div>
-    </div>
     <div class="container footer__bottom"><p>© <span id="year"></span> Idaho Regenerative Medicine. All rights reserved.</p><p class="footer__fineprint">Information on this site is educational and is not medical advice. Regenerative therapies are offered as part of an individualized plan; outcomes vary and are not guaranteed. Website content, frameworks, and brand language are protected; unauthorized copying or derivative use is not permitted.</p><p class="footer__legal"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p></div>
     <p class="footer__disambiguation">Idaho Regenerative Medicine (formerly NHD Regenerative Medicine) is an independent clinic and is not affiliated with or associated with the Idaho Center for Regenerative Medicine or other similarly named clinics in the Treasure Valley.</p>
 
   </footer>
-  <script src="./script.js?v=20261227b" defer></script><script src="./contact.js" defer></script>
+  <script src="./script.js?v=20261227b" defer></script><script src="./contact.js?v=20261227a" defer></script><script src="./discovery-call.js" defer></script>
 </body>
 </html>
