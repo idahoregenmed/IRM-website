@@ -2168,6 +2168,23 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
   gap: clamp(32px, 6vw, 88px);
   align-items: end;
 }
+.page-hero__media {
+  margin: 0;
+  align-self: center;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-1);
+  background: var(--parchment);
+}
+.page-hero__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 35%;
+}
 .page-hero__kicker {
   background: rgba(255,255,255,.7);
   border: 1px solid var(--line);
