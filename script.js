@@ -345,7 +345,7 @@
     'regenerative-aesthetics.html': ['longevity-healthspan.html', 'womens-health.html', 'mens-health.html', 'metabolic-health.html']
   };
 
-  const conditionByFile = new Map(conditionMenuItems.slice(1).map(item => [item.url.replace('./', ''), item]));
+  const conditionByFile = new Map(conditionMenuItems.map(item => [item.url.replace('./', ''), item]));
 
   const makeCrosslinkSection = ({ eyebrow, heading, lead, items, mode = 'cards' }) => {
     const section = document.createElement('section');
