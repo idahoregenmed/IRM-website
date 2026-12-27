@@ -3221,7 +3221,7 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   object-fit: cover;
   object-position: center top;
 }
-/* Desktop: one overlay feathers all four edges into the cream. Top feather is a thin 6%, clear of her hair. */
+/* Desktop: one overlay feathers all four edges into the cream. Top feather is 14%, kept clear of her hair by the wider headroom in the photos. */
 .editorial-split__photo::before {
   content: none;
 }
@@ -3232,10 +3232,10 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   z-index: 2;
   pointer-events: none;
   background:
-    linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 6%),
+    linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 14%),
     linear-gradient(to top, var(--cream) 0%, rgba(255, 251, 247, 0) 15%),
     linear-gradient(to right, var(--cream) 0%, rgba(255, 251, 247, 0) 22%),
-    linear-gradient(to left, var(--cream) 0%, rgba(255, 251, 247, 0) 12%);
+    linear-gradient(to left, var(--cream) 0%, rgba(255, 251, 247, 0) 14%);
 }
 /* Photo on the left, text on the right: fade the photo's right edge. */
 .editorial-split--photo-left {
@@ -3246,9 +3246,9 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 }
 .editorial-split--photo-left .editorial-split__photo::after {
   background:
-    linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 6%),
+    linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 14%),
     linear-gradient(to top, var(--cream) 0%, rgba(255, 251, 247, 0) 15%),
-    linear-gradient(to right, var(--cream) 0%, rgba(255, 251, 247, 0) 12%),
+    linear-gradient(to right, var(--cream) 0%, rgba(255, 251, 247, 0) 14%),
     linear-gradient(to left, var(--cream) 0%, rgba(255, 251, 247, 0) 22%);
 }
 @media (max-width: 700px) {
@@ -3276,11 +3276,11 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     margin-left: calc(-1 * var(--gutter));
     margin-right: calc(-1 * max(var(--gutter), 64px));
   }
-  /* Mobile: full-bleed sides, ultra-thin 4% top feather, soft 18% bottom fade. */
+  /* Mobile: full-bleed sides, smooth 14% top fade, soft 18% bottom fade. */
   .editorial-split__photo::after,
   .editorial-split--photo-left .editorial-split__photo::after {
     background:
-      linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 4%),
+      linear-gradient(to bottom, var(--cream) 0%, rgba(255, 251, 247, 0) 14%),
       linear-gradient(to top, var(--cream) 0%, rgba(255, 251, 247, 0) 18%);
   }
 }
