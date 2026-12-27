@@ -724,41 +724,6 @@
     });
   });
 
-  /* active section highlighting (nav + rail) */
-  const sectionIds = ['top', 'not-broken', 'guide', 'approach', 'help', 'next-step', 'assessment', 'therapies', 'reviews', 'philosophy', 'book'];
-  const sections = sectionIds
-    .map(id => document.getElementById(id))
-    .filter(Boolean);
-
-  const navLinks = $$('.nav__links a[data-link]');
-  const railLinks = $$('.rail a[data-rail]');
-
-  const setActive = (id) => {
-    navLinks.forEach(a => {
-      const target = a.getAttribute('href').replace('#', '');
-      a.classList.toggle('is-active', target === id);
-    });
-    railLinks.forEach(a => {
-      a.classList.toggle('is-active', a.dataset.rail === id);
-    });
-  };
-
-  if ('IntersectionObserver' in window && sections.length) {
-    const io = new IntersectionObserver((entries) => {
-      // pick the entry with largest intersection ratio that is intersecting
-      const visible = entries
-        .filter(e => e.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-      if (visible && visible.target && visible.target.id) {
-        setActive(visible.target.id);
-      }
-    }, {
-      rootMargin: '-40% 0px -50% 0px',
-      threshold: [0, 0.2, 0.5, 0.8, 1]
-    });
-    sections.forEach(s => io.observe(s));
-  }
-
   /* reveal-on-scroll ✦ cards/steps subtly lift and fade in as they enter view.
      Only applied if motion is allowed AND IntersectionObserver is supported. */
   if (!reduceMotion && 'IntersectionObserver' in window) {
@@ -776,50 +741,6 @@
     revealEls.forEach(el => ro.observe(el));
   }
 
-  /* SEO: auto-generate FAQPage JSON-LD from .faq-list content when not already present */
-  const hasFaqSchema = () => $$('script[type="application/ld+json"]').some(s => {
-    try {
-      const data = JSON.parse(s.textContent);
-      const nodes = Array.isArray(data) ? data : (Array.isArray(data['@graph']) ? data['@graph'] : [data]);
-      return nodes.some(node => node && node['@type'] === 'FAQPage');
-    } catch { return false; }
-  });
-
-  const injectFaqSchema = () => {
-    if (hasFaqSchema()) return;
-    const faqs = $$('.faq-list .faq, .faq-list article.faq');
-    if (!faqs.length) return;
-    const mainEntity = faqs.map(faq => {
-      const q = $('h3', faq) || $('h2', faq);
-      const a = $('p', faq);
-      if (!q || !a) return null;
-      return {
-        '@type': 'Question',
-        name: q.textContent.trim(),
-        acceptedAnswer: { '@type': 'Answer', text: a.textContent.trim() }
-      };
-    }).filter(Boolean);
-    if (!mainEntity.length) return;
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.dataset.faqSchema = 'auto';
-    script.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity
-    });
-    document.head.append(script);
-  };
-  injectFaqSchema();
-
-  /* SEO: clinic name disambiguation (distinct from similarly named local clinics) */
-  $$('footer.footer').forEach(footer => {
-    if (footer.querySelector('.footer__disambiguation')) return;
-    const note = document.createElement('p');
-    note.className = 'footer__disambiguation';
-    note.textContent = 'Idaho Regenerative Medicine (formerly NHD Regenerative Medicine) is an independent clinic and is not affiliated with or associated with the Idaho Center for Regenerative Medicine or other similarly named clinics in the Treasure Valley.';
-    footer.append(note);
-  });
 })();
 
 /* Floating menu button (all standard pages except /contact, which builds its own in contact.js, and /consult):

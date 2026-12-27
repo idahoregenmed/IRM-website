@@ -999,7 +999,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .hero__content { max-width: 720px; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 2.4rem; }
-.hero__cta--book { margin-top: 1rem; }
 .hero__badges {
   display: flex; flex-wrap: wrap; gap: 18px 28px;
   border-top: 1px dashed var(--line-strong);
@@ -1070,10 +1069,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .panel__steps p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
 .panel__steps strong { color: var(--evergreen); font-weight: 600; }
-.panel__signal {
-  width: 100%; height: 70px; margin: 22px 0 6px;
-  color: var(--teal);
-}
 .panel__caption {
   font-family: var(--mono);
   font-size: 11px;
@@ -1240,51 +1235,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--teal);
   border-color: currentColor;
 }
-.guide__card {
-  position: relative;
-  padding: clamp(28px, 4vw, 42px);
-  border-radius: var(--r-xl);
-  border: 1px solid rgba(212,162,58,.36);
-  background:
-    linear-gradient(145deg, rgba(255,251,247,.96), rgba(248,241,229,.9)),
-    var(--cream);
-  box-shadow: 0 22px 70px rgba(24,61,64,.12);
-  overflow: hidden;
-}
-.guide__card::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 5px;
-  background: linear-gradient(90deg, var(--gold), rgba(255,230,163,.84), var(--teal));
-}
-.guide__label {
-  display: inline-flex;
-  margin-bottom: 24px;
-  font: 700 12px/1 var(--mono);
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: var(--gold-deep);
-}
-.guide__card ul {
-  display: grid;
-  gap: 22px;
-}
-.guide__card li {
-  display: grid;
-  gap: 6px;
-  padding-left: 18px;
-  border-left: 2px solid rgba(212,162,58,.42);
-}
-.guide__card strong {
-  color: var(--evergreen);
-  font-size: 16px;
-}
-.guide__card span {
-  color: var(--ink-mute);
-  font-size: 14.5px;
-  line-height: 1.55;
-}
 
 /* Approach */
 .section--approach {
@@ -1336,18 +1286,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin: 0 0 10px;
 }
 .step__body { color: var(--ink-mute); font-size: 14.5px; margin: 0 0 18px; line-height: 1.55; }
-.step__tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.step__tags li {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent, var(--ink-mute));
-  border: 1px solid currentColor;
-  padding: 5px 9px;
-  border-radius: 999px;
-  opacity: .75;
-}
 
 /* Next step */
 .section--nextstep {
@@ -1449,56 +1387,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .assessment-home__body { max-width: 760px; }
 .assessment-home__body .btn { margin-top: 10px; }
-.assessment-home__panel {
-  border-radius: var(--r-xl);
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--terracotta);
-  background: rgba(255,255,255,.68);
-  box-shadow: var(--shadow-2);
-  padding: 30px;
-}
-.assessment-home__insight {
-  margin: 0 0 20px;
-  font-family: var(--serif);
-  font-size: clamp(24px, 3vw, 32px);
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-  color: var(--evergreen);
-}
-.assessment-home__label {
-  display: inline-flex;
-  margin-bottom: 20px;
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: var(--terracotta);
-}
-.assessment-home__panel ul {
-  display: grid;
-  gap: 14px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.assessment-home__panel li {
-  position: relative;
-  padding-left: 24px;
-  color: var(--ink-2);
-  font-size: 15px;
-  line-height: 1.55;
-}
-.assessment-home__panel li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: .68em;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--evergreen);
-  box-shadow: 0 0 0 4px rgba(185,226,236,.65);
-}
 
 /* Help cards */
 .section--help {
@@ -1526,11 +1414,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   box-shadow: var(--shadow-1);
   border-color: var(--line-strong);
 }
-.card__icon {
-  width: 32px; height: 32px;
-  color: var(--teal);
-  margin-bottom: 18px;
-}
 .card h3 {
   font-family: var(--serif);
   font-size: 1.2rem;
@@ -1540,7 +1423,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin: 0 0 8px;
 }
 .card p { color: var(--ink-mute); font-size: 14.5px; margin: 0; line-height: 1.55; }
-.card__cta,
 .page-card__cta {
   display: inline-flex;
   margin-top: 18px;
@@ -1566,8 +1448,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .card--feature > * { position: relative; }
 .card--feature h3 { color: var(--cream); }
 .card--feature p { color: rgba(255,251,247,.86); }
-.card--feature .card__icon { color: rgba(255,251,247,.92); }
-.card--feature .card__cta { color: rgba(255,230,163,.95); }
 
 /* Reviews */
 .section--reviews {
@@ -1594,30 +1474,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding: clamp(16px, 2.5vw, 24px);
   overflow: hidden;
 }
-.review-widget__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 22px;
-}
-.review-widget__badge {
-  display: inline-flex;
-  align-items: center;
-  height: 30px;
-  padding: 0 12px;
-  border-radius: 999px;
-  background: rgba(0,125,181,.1);
-  color: var(--evergreen);
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-.review-widget__stars {
-  color: #D4A23A;
-  letter-spacing: .08em;
-}
 .review-widget h3 {
   font-family: var(--serif);
   font-size: 1.45rem;
@@ -1631,11 +1487,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-size: 14.5px;
   line-height: 1.6;
   margin: 0 0 22px;
-}
-.review-widget__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
 }
 
 /* Therapies */
@@ -1733,10 +1584,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
   justify-content: space-between;
   gap: 14px;
 }
-.therapy__index {
-  font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.16em;
-  color: var(--gold);
-}
 .therapy__title {
   font-family: var(--serif);
   font-size: 1.45rem;
@@ -1750,41 +1597,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 .therapy:hover .therapy__title,
 .therapy:focus-visible .therapy__title {
   color: var(--gold);
-}
-.therapy__tag {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #FFE6A3;
-  border: 1px solid rgba(255,230,163,.48);
-  background: rgba(1,62,95,.24);
-  padding: 5px 10px;
-  border-radius: 999px;
-}
-.therapy__arrow {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #FFE6A3;
-  border-bottom: 1px solid rgba(255,230,163,.55);
-  padding-bottom: 2px;
-  white-space: nowrap;
-  transition: color .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease);
-}
-.therapy:hover .therapy__arrow,
-.therapy:focus-visible .therapy__arrow {
-  color: var(--cream);
-  border-color: var(--cream);
-  transform: translateX(3px);
-}
-.therapy__body {
-  color: #FFFBF7;
-  font-size: 15.5px;
-  line-height: 1.68;
-  margin: 4px 0 0;
-  max-width: 56ch;
 }
 .disclaimer {
   margin-top: 36px;
@@ -1960,23 +1772,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
   color: var(--evergreen);
   margin: 0;
 }
-.philosophy__pillars {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px 28px;
-  margin-top: 28px;
-  border-top: 1px solid var(--line);
-  padding-top: 22px;
-}
-.philosophy__pillars li { display: grid; gap: 4px; }
-.philosophy__pillars strong {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.05rem;
-  font-weight: 500;
-  color: var(--gold-deep);
-}
-.philosophy__pillars span { font-size: 14px; color: var(--ink-mute); }
 
 /* CTA */
 .section--cta {
@@ -1984,11 +1779,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
   color: var(--cream);
   position: relative;
   overflow: hidden;
-}
-.section--cta--gold-flow {
-  background:
-    radial-gradient(780px 280px at 50% 0%, rgba(212,162,58,.18), transparent 64%),
-    linear-gradient(180deg, var(--evergreen-2) 0%, var(--evergreen-3) 100%);
 }
 .section--cta::before {
   content: "";
@@ -1999,21 +1789,7 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
   opacity: .6;
   pointer-events: none;
 }
-.section--cta--gold-flow::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: min(820px, calc(100% - 48px));
-  height: 1px;
-  transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, rgba(255,230,163,.82), transparent);
-  box-shadow: 0 0 42px rgba(212,162,58,.36);
-  pointer-events: none;
-}
 .cta { position: relative; }
-.section--cta--gold-flow .cta { z-index: 1; }
-.section--cta--gold-flow .eyebrow--onDark { color: #FFE6A3; }
 .cta__inner {
   text-align: center;
   max-width: 820px;
@@ -2032,24 +1808,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 .cta__head em { font-style: italic; font-weight: 400; color: #E1B456; }
 .cta__body { color: rgba(255,251,247,.92); font-size: var(--lead); margin: 0 auto 2rem; max-width: 56ch; }
 .cta__actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 0; }
-.cta__details {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  border-top: 1px solid var(--line-onDark);
-  padding-top: 22px;
-  text-align: left;
-}
-.cta__details li { display: grid; gap: 4px; }
-.cta__details strong {
-  font-family: var(--serif);
-  font-size: 18px;
-  font-weight: 500;
-  color: var(--cream);
-  letter-spacing: -0.01em;
-}
-.cta__details span { font-family: var(--mono); font-size: clamp(13px, .22vw + 12px, 14px); font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: rgba(255,230,163,.94); }
-.cta__details a { color: inherit; }
-.cta__details a:hover { color: var(--gold); }
 
 /* =========================================================================
    Footer
@@ -2083,7 +1841,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
     padding-top: 28px;
     border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
-  .footer-search { max-width: none; }
   .footer__note { max-width: none; }
 }
 .footer__start-here h4 {
@@ -2364,7 +2121,6 @@ a[href$="autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 }
 .page-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .page-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.page-card--span { grid-column: 1 / -1; }
 .page-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .page-grid--framework { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .page-grid--button-bottom .page-card {
@@ -2752,48 +2508,7 @@ a.page-card:focus-visible {
   border-color: rgba(212,162,58,.9);
   box-shadow: inset 0 1px 0 rgba(255,251,247,.4), 0 10px 28px -18px rgba(212,162,58,.8);
 }
-.filter-tabs--dark {
-  margin: -6px 0 30px;
-}
-.filter-tabs--dark .filter-tab {
-  background: rgba(255,251,247,.08);
-  border-color: rgba(255,251,247,.18);
-  color: rgba(255,251,247,.88);
-  box-shadow: inset 0 1px 0 rgba(255,251,247,.08);
-}
-.filter-tabs--dark .filter-tab:hover,
-.filter-tabs--dark .filter-tab:focus-visible {
-  border-color: rgba(255,230,163,.76);
-  color: var(--cream);
-}
-.filter-tabs--dark .filter-tab.is-active {
-  background: linear-gradient(135deg, rgba(255,230,163,.95), rgba(212,162,58,.9));
-  border-color: rgba(255,230,163,.92);
-  color: var(--evergreen-3);
-}
-.filter-tabs--dark .filter-tab.filter-tab.is-active {
-  color: var(--evergreen-3);
-}
-.filter-tabs--dark .filter-tab.filter-tab.is-pressing,
-.filter-tabs--dark .filter-tab.filter-tab:active {
-  background: rgba(225, 181, 82, .92);
-  color: var(--evergreen-3);
-  border-color: rgba(255,230,163,.94);
-  box-shadow: inset 0 1px 0 rgba(255,251,247,.42), 0 10px 28px -16px rgba(212,162,58,.84);
-}
 .therapy[hidden] { display: none; }
-.therapies--filterable.is-filtered .therapy {
-  border-right: 0;
-  padding-left: 0;
-  padding-right: 0;
-}
-.therapies--filterable.is-filtered .therapy.is-filter-odd {
-  border-right: 1px solid var(--line-onDark);
-  padding-right: 32px;
-}
-.therapies--filterable.is-filtered .therapy.is-filter-even {
-  padding-left: 32px;
-}
 .therapy-card {
   min-height: 100%;
   display: flex;
@@ -2859,38 +2574,10 @@ a.page-card:focus-visible {
 .therapy-card:hover .therapy-card__arrow::after {
   padding-left: 4px;
 }
-.therapy-card--featured {
-  grid-column: span 2;
-  background:
-    radial-gradient(80% 70% at 5% 0%, rgba(255,251,247,.14), transparent 48%),
-    linear-gradient(145deg, #087AAA 0%, var(--evergreen) 54%, #04577D 100%);
-  border-color: rgba(255,251,247,.20);
-  border-top-color: rgba(255,230,163,.76);
-  color: var(--cream);
-  box-shadow:
-    inset 0 1px 0 rgba(255,251,247,.24),
-    inset 0 0 0 1px rgba(255,251,247,.07),
-    0 24px 58px -36px rgba(0,74,113,.58);
-}
-.therapy-card--featured .page-card__label,
-.therapy-card--featured .therapy-card__arrow {
-  color: #FFE6A3;
-}
-.therapy-card--featured h3,
-.therapy-card--featured p {
-  color: var(--cream);
-}
-.therapy-card--featured p {
-  max-width: 62ch;
-}
 .therapy-card--warm {
   background:
     radial-gradient(260px 170px at 100% 0%, rgba(212,162,58,.20), transparent 62%),
     linear-gradient(180deg, rgba(255,251,247,.96), rgba(246,237,221,.94));
-}
-.therapy-card--wide {
-  grid-column: span 3;
-  min-height: 180px;
 }
 .therapy-card--biologics {
   background:
@@ -2905,24 +2592,6 @@ a.page-card:focus-visible {
 .therapy-card--biologics .therapy-card__arrow { color: #FFE6A3; }
 .therapy-card--biologics h3,
 .therapy-card--biologics p { color: var(--cream); }
-.therapy__reveal {
-  display: block;
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  margin-top: 0;
-  color: rgba(255,251,247,.86);
-  font-size: 14px;
-  line-height: 1.55;
-  transition: max-height .35s var(--ease), opacity .25s var(--ease), margin-top .25s var(--ease);
-}
-.therapy:hover .therapy__reveal,
-.therapy:focus-visible .therapy__reveal,
-.therapy:focus-within .therapy__reveal {
-  max-height: 140px;
-  opacity: 1;
-  margin-top: 10px;
-}
 .faq-list {
   display: grid;
   gap: 14px;
@@ -2998,20 +2667,6 @@ a.page-card:focus-visible {
   background: rgba(255,255,255,.55);
   transition: width .35s var(--ease), background .35s var(--ease);
 }
-.rail__num { display: none; }
-.rail__label {
-  padding-right: 8px;
-  min-width: 0;
-  opacity: 0;
-  transform: translateX(-4px);
-  transition: opacity .35s var(--ease), transform .35s var(--ease);
-}
-.rail:hover .rail__label,
-.rail a.is-active .rail__label,
-.rail a:focus-visible .rail__label {
-  opacity: 1;
-  transform: translateX(0);
-}
 .rail:hover a, .rail a:focus-visible { opacity: 1; }
 .rail:hover a, .rail a.is-active { grid-template-columns: 22px 1fr; }
 .rail a:hover { color: rgba(255, 240, 200, .95); }
@@ -3069,12 +2724,10 @@ a.page-card:focus-visible {
   .footer-search { max-width: none; }
   .footer__bottom { flex-direction: column; }
   .footer__fineprint { text-align: left; }
-  .therapy-card--wide { grid-column: auto; }
 }
 
 @media (max-width: 720px) {
   .two-col { grid-template-columns: 1fr; }
-  .guide__card { padding: 28px 22px; }
   .therapies { grid-template-columns: 1fr; }
   .therapy:nth-child(odd) { border-right: 0; padding-right: 0; }
   .therapy:nth-child(even) { padding-left: 0; }
@@ -3104,15 +2757,7 @@ a.page-card:focus-visible {
     margin-top: 18px;
     padding-left: 0;
   }
-  .expert-profile__headline {
-    margin-top: 20px;
-  }
-  .page-card--span { grid-column: auto; }
-  .therapy-card--featured,
-  .therapy-card--wide { grid-column: auto; }
   .therapy-principles { grid-template-columns: 1fr; }
-  .cta__details { grid-template-columns: 1fr; }
-  .philosophy__pillars { grid-template-columns: 1fr; }
   .footer {
     padding-top: 44px;
   }
@@ -3178,17 +2823,6 @@ a.page-card:focus-visible {
 
 .footer__legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .footer__legal a:hover { color: var(--aqua); }
-
-/* AEO: subtle author attribution on therapy and condition pages */
-.page-byline {
-  margin: 0 0 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid rgba(74, 100, 112, 0.18);
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--ink-mute);
-}
-.page-byline a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 /* Header rule (site-wide): the header is never pinned, so it scrolls away with the page
    and can never sit over a heading. A small floating menu button keeps the menu reachable
    once the header has scrolled out of view. /consult keeps its own header behavior. */
