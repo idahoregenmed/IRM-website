@@ -3423,13 +3423,6 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   padding-bottom: 14px;
 }
 @media (min-width: 701px) {
-  .page-editorial .page-hero--editorial {
-    padding-top: clamp(58px, 7.2vw, 96px);
-    padding-bottom: clamp(40px, 5vw, 62px);
-  }
-  .page-editorial .page-hero--editorial .hero__cta {
-    margin-bottom: 0;
-  }
   .page-editorial .page-section:has(.editorial-split) {
     padding-top: clamp(24px, 3vw, 40px);
   }
