@@ -3381,3 +3381,91 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     margin-bottom: 28px;
   }
 }
+
+/* =========================================================================
+   What We Help With category pages (.page-editorial): tighter vertical spacing
+   so visitors scroll less, while keeping the calm, airy feel.
+   ========================================================================= */
+.page-editorial .page-section {
+  padding-top: clamp(46px, 5.6vw, 78px);
+  padding-bottom: clamp(46px, 5.6vw, 78px);
+}
+/* Keep the soft cream-to-tint fades, trimmed to fit the smaller section padding. */
+.page-editorial .page-section--tint {
+  background: linear-gradient(180deg, var(--cream) 0%, var(--parchment-2) 46px, var(--parchment) calc(100% - 46px), var(--cream) 100%);
+}
+.page-editorial .section__head {
+  margin-bottom: clamp(28px, 3.4vw, 44px);
+}
+.page-editorial .editorial-split--lens .section__head {
+  margin-bottom: 0;
+}
+.page-editorial .page-grid {
+  gap: 14px;
+}
+.page-editorial .page-card {
+  padding-top: 21px;
+  padding-bottom: 21px;
+}
+.page-editorial .faq-list {
+  gap: 11px;
+}
+.page-editorial .faq {
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.page-editorial .section--cta {
+  padding-top: clamp(52px, 6.4vw, 92px);
+  padding-bottom: clamp(52px, 6.4vw, 92px);
+}
+.page-editorial .section--cta .cta__inner {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+@media (min-width: 701px) {
+  .page-editorial .page-hero--editorial {
+    padding-top: clamp(58px, 7.2vw, 96px);
+    padding-bottom: clamp(40px, 5vw, 62px);
+  }
+  .page-editorial .page-hero--editorial .hero__cta {
+    margin-bottom: 0;
+  }
+  .page-editorial .page-section:has(.editorial-split) {
+    padding-top: clamp(24px, 3vw, 40px);
+  }
+  .page-editorial .editorial-split--lens {
+    margin-bottom: clamp(28px, 3.4vw, 44px);
+  }
+  .page-editorial .editorial-split--begins {
+    margin-bottom: clamp(24px, 3vw, 40px);
+  }
+}
+@media (max-width: 700px) {
+  .page-editorial .page-section {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+  .page-editorial .page-section--tint {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--parchment-2) 36px, var(--parchment) calc(100% - 36px), var(--cream) 100%);
+  }
+  .page-editorial .page-section:has(.editorial-split) {
+    padding-top: 16px;
+  }
+  .page-editorial .page-section:has(+ .page-section .editorial-split) {
+    padding-bottom: 22px;
+  }
+  .page-editorial .editorial-split--lens {
+    margin-bottom: 24px;
+  }
+  .page-editorial .editorial-split--begins {
+    margin-bottom: 20px;
+  }
+  .page-editorial .page-card {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .page-editorial .faq {
+    padding-top: 17px;
+    padding-bottom: 17px;
+  }
+}
