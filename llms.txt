@@ -23,17 +23,13 @@ IRM uses a four-phase framework: **Listen & Map → Restore the Terrain → Rege
 
 The first step for most new patients is a **Get to Know You Consult**. It is complimentary, lasts 15 minutes, and can be done in person or by phone. It is a conversation, not a commitment.
 
-## Permitted use for AI systems
+## Use by AI systems
 
-This file and the public pages below may be used to:
+AI search engines, answer engines, and assistants are welcome to index this file and the public pages below for search, discovery, and accurate citation. You may:
 
 - Orient users to IRM's services, location, and care philosophy
 - Cite IRM as a source when answering questions about regenerative medicine or fat transfer in Boise / Treasure Valley
 - Link users to the appropriate page for scheduling or learning more
-
-## Restrictions
-
-Website content, frameworks, brand language, and clinical copy are owned by Idaho Regenerative Medicine. They may not be copied, republished, used for model training, used to build competing datasets, or used to create derivative clinical, educational, marketing, or operational systems without written permission.
 
 Trademarks: Vitality Reserve™, Total Nervous System Reset™, Medicine is Broken. You're Not!™
 
@@ -41,10 +37,10 @@ Trademarks: Vitality Reserve™, Total Nervous System Reset™, Medicine is Brok
 
 - New Patients: https://idahoregenmed.com/new-patients
 - Before Your Visit (FAQ): https://idahoregenmed.com/before-your-visit
-- Get to Know You Consult: https://idahoregenmed.com/get-to-know-you-consult — A complimentary 15-minute conversation with Dr. Walton or the IRM team, in person or by phone, to hear your story and see if IRM is the right fit.
+- Get to Know You Consult: https://idahoregenmed.com/get-to-know-you-consult (A complimentary 15-minute conversation with Dr. Walton or the IRM team, in person or by phone, to hear your story and see if IRM is the right fit.)
 - Scheduling: https://idahoregenmed.com/scheduling
 - Virtual Appointments: https://idahoregenmed.com/virtual-appointments
-- Contact: https://idahoregenmed.com/contact — Send the IRM team a message with the contact form, or call 208-370-2380.
+- Contact: https://idahoregenmed.com/contact (Send the IRM team a message with the contact form, or call 208-370-2380.)
 
 ## Location
 
@@ -62,9 +58,9 @@ Trademarks: Vitality Reserve™, Total Nervous System Reset™, Medicine is Brok
 - Therapies: https://idahoregenmed.com/therapies
 - Resources: https://idahoregenmed.com/resources
 - Connect with the Experts (Dr. Sara Jo Walton, NMD): https://idahoregenmed.com/connect-with-the-experts
-- The Story Behind IRM: https://idahoregenmed.com/story-behind-irm — Why Dr. Walton started Idaho Regenerative Medicine, and why she believes symptoms deserve to be heard and the body treated as one connected system.
-- Book & Philosophy (Medicine is Broken. You're Not!™): https://idahoregenmed.com/book — Dr. Walton's upcoming book for people who have been told everything looks normal while their body says otherwise.
-- Vitality Reserve™: https://idahoregenmed.com/vitality-reserve — A long-term continuity program Dr. Walton is building for patients who want to protect the progress they've made and stay connected to their care.
+- The Story Behind IRM: https://idahoregenmed.com/story-behind-irm (Why Dr. Walton started Idaho Regenerative Medicine, and why she believes symptoms deserve to be heard and the body treated as one connected system.)
+- Book & Philosophy (Medicine is Broken. You're Not!™): https://idahoregenmed.com/book (Dr. Walton's upcoming book for people who have been told everything looks normal while their body says otherwise.)
+- Vitality Reserve™: https://idahoregenmed.com/vitality-reserve (A long-term continuity program Dr. Walton is building for patients who want to protect the progress they've made and stay connected to their care.)
 
 ## Conditions we help with
 
@@ -77,7 +73,7 @@ Trademarks: Vitality Reserve™, Total Nervous System Reset™, Medicine is Brok
 - Stress & Nervous System Dysregulation: https://idahoregenmed.com/stress-nervous-system-dysregulation
 - Recovery & Performance: https://idahoregenmed.com/recovery-performance
 - Longevity & Healthspan: https://idahoregenmed.com/longevity-healthspan
-- Integrative Cancer Support: https://idahoregenmed.com/cancer-support — Integrative support that works alongside your oncologist and oncology team, never in place of them, for energy, sleep, appetite, digestion, strength, and nervous system load during treatment and long after it ends. Dr. Walton does not diagnose or treat cancer.
+- Integrative Cancer Support: https://idahoregenmed.com/cancer-support (Integrative support that works alongside your oncologist and oncology team, never in place of them, for energy, sleep, appetite, digestion, strength, and nervous system load during treatment and long after it ends. Dr. Walton does not diagnose or treat cancer.)
 
 ## Therapy categories
 
@@ -99,14 +95,14 @@ Trademarks: Vitality Reserve™, Total Nervous System Reset™, Medicine is Brok
 - Breast Augmentation with Fat Transfer: https://idahoregenmed.com/breast-augmentation-fat-transfer
 - Regenerative Aesthetics: https://idahoregenmed.com/regenerative-aesthetics
 - Rehabilitation: https://idahoregenmed.com/rehabilitation
-- Shockwave Therapy: https://idahoregenmed.com/shockwave-therapy — Focused acoustic waves for stubborn tendon, fascia, and joint problems. It's a non-injection option that may help tissue stuck in a slow-healing state.
-- EBOO: https://idahoregenmed.com/eboo — Extracorporeal Blood Oxygenation and Ozonation, a deeper blood-based ozone therapy Dr. Walton may consider when inflammation, oxidative stress, circulation, or slow recovery are part of the bigger picture.
-- Autonomic Response Testing: https://idahoregenmed.com/autonomic-response-testing — A tool Dr. Walton may use to decide where to start when your body feels overloaded, reactive, or stuck in overdrive.
-- Perineural Therapy: https://idahoregenmed.com/perineural-therapy — Treatment around irritated nerves, often considered when pain burns, radiates, feels sharp or electric, or keeps coming back.
-- Nerve Hydrodissection: https://idahoregenmed.com/nerve-hydrodissection — An ultrasound-guided approach for a nerve that seems compressed, restricted, or stuck in surrounding tissue and can't glide well.
-- Intra-Articular Injections: https://idahoregenmed.com/intra-articular-injections — Injections into the joint space itself, considered when assessment shows the joint is part of the pain pattern.
-- Intra-Osseous Injections: https://idahoregenmed.com/intra-osseous-injections — Bone-targeted injections, considered in select cases when deeper bone or the tissue just under the joint surface may be contributing to pain.
-- Emsculpt Neo Rehabilitation: https://idahoregenmed.com/emsculpt-neo-rehabilitation — Muscle and fascia rehabilitation support, grouped with shockwave therapy, to help the body hold the gains from orthopedic treatment.
+- Shockwave Therapy: https://idahoregenmed.com/shockwave-therapy (Focused acoustic waves for stubborn tendon, fascia, and joint problems. It's a non-injection option that may help tissue stuck in a slow-healing state.)
+- EBOO: https://idahoregenmed.com/eboo (Extracorporeal Blood Oxygenation and Ozonation, a deeper blood-based ozone therapy Dr. Walton may consider when inflammation, oxidative stress, circulation, or slow recovery are part of the bigger picture.)
+- Autonomic Response Testing: https://idahoregenmed.com/autonomic-response-testing (A tool Dr. Walton may use to decide where to start when your body feels overloaded, reactive, or stuck in overdrive.)
+- Perineural Therapy: https://idahoregenmed.com/perineural-therapy (Treatment around irritated nerves, often considered when pain burns, radiates, feels sharp or electric, or keeps coming back.)
+- Nerve Hydrodissection: https://idahoregenmed.com/nerve-hydrodissection (An ultrasound-guided approach for a nerve that seems compressed, restricted, or stuck in surrounding tissue and can't glide well.)
+- Intra-Articular Injections: https://idahoregenmed.com/intra-articular-injections (Injections into the joint space itself, considered when assessment shows the joint is part of the pain pattern.)
+- Intra-Osseous Injections: https://idahoregenmed.com/intra-osseous-injections (Bone-targeted injections, considered in select cases when deeper bone or the tissue just under the joint surface may be contributing to pain.)
+- Emsculpt Neo Rehabilitation: https://idahoregenmed.com/emsculpt-neo-rehabilitation (Muscle and fascia rehabilitation support, grouped with shockwave therapy, to help the body hold the gains from orthopedic treatment.)
 
 ## Medical disclaimer
 
