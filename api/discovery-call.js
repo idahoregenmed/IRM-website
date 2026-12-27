@@ -10,7 +10,7 @@ const ALLOWED_ORIGINS = ['https://idahoregenmed.com', 'https://www.idahoregenmed
 const AREA_OF_INTEREST_FIELD_ID = 'NZGYPAvvHBPtnQzuANy9'; // CHECKBOX contact.more_info
 const PREFERRED_CALL_TIME_FIELD_ID = 'NsPgtdve9iDUg8bDvUgn'; // TEXT contact.preferred_call_time
 const AREAS_OF_CONCERN_FIELD_ID = 'a9ndZ9hAyhC9u7xJNIQ7'; // LARGE_TEXT contact.areas_of_concern
-const ALLOWED_AREAS = ['Regenerative Medicine', 'Functional Medicine', 'IV Therapy', 'Prehab/ Rehab'];
+const ALLOWED_AREAS = ['Joint, Back & Sports Pain', 'Women\'s Health & Menopause', 'Men\'s Health & Testosterone', 'Medical Weight Loss & Metabolism', 'Autoimmune & Chronic Illness', 'Nervous System & Chronic Stress', 'Integrative Cancer Support', 'Longevity & Peak Performance', 'Regenerative Aesthetics & Fat Transfer'];
 const DISCOVERY_TAG = 'discovery-call';
 const hits = new Map();
 
