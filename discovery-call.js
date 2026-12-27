@@ -67,6 +67,8 @@
         clearTimeout(to);
         if (x.j && x.j.ok) {
           form.hidden = true;
+          var intro = form.parentNode.querySelector('.contact-card__intro');
+          if (intro) intro.hidden = true;
           thanks.hidden = false;
           thanks.focus();
         } else if (x.s === 400 || x.s === 422) {
