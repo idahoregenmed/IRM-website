@@ -3673,3 +3673,48 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   background: transparent;
   font-size: 12px;
 }
+
+/* =========================================================================
+   Chevron alignment: every mobile menu chevron and every Therapies dropdown
+   chevron shares one right-hand vertical line.
+   ========================================================================= */
+/* Expanded or pressed top-level rows keep the same horizontal padding as collapsed rows. */
+.mobile__toggle[aria-expanded="true"],
+.mobile__toggle:active,
+.mobile__toggle.is-pressing {
+  padding-left: 0;
+  padding-right: 0;
+}
+/* Nested link + arrow rows: pin the chevron to the same right inset as the top-level chevrons (4px). */
+.mobile__panel--accordion .therapy-acc__toggle {
+  position: relative;
+  background: transparent;
+}
+.mobile__panel--accordion .therapy-acc__toggle .therapy-acc__chev {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  margin-top: -4.5px;
+}
+.mobile__panel--accordion .therapy-acc__toggle:hover,
+.mobile__panel--accordion .therapy-acc__toggle:focus-visible,
+.mobile__panel--accordion .therapy-acc__toggle[aria-expanded="true"] {
+  background: transparent;
+}
+.mobile__panel--accordion .therapy-acc__toggle:focus-visible {
+  outline: 2px solid rgba(0, 125, 181, .45);
+  outline-offset: -2px;
+}
+
+/* Desktop Therapies dropdown: link + arrow rows match the full-row buttons (chevron 12px from the right edge). */
+.nav__dropdown--accordion .therapy-acc__toggle {
+  position: relative;
+}
+.nav__dropdown--accordion .therapy-acc__toggle .therapy-acc__chev {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  margin-top: -4px;
+}
+
+.therapy-acc__chev { flex: 0 0 auto; }
