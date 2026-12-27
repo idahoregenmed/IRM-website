@@ -55,7 +55,7 @@
 
   let currentFile = window.location.pathname.split('/').pop() || 'index.html';
   if (currentFile && !currentFile.includes('.')) currentFile += '.html';
-  const conditionFiles = conditionMenuItems.map(item => item.url.replace('./', ''));
+  const conditionFiles = conditionMenuItems.map(item => item.url.replace('./', '')).concat(['cancer-support.html']);
 
   const buildConditionLink = item => {
     const link = document.createElement('a');
@@ -415,6 +415,7 @@
     { title: 'Stress and Nervous System Dysregulation', url: './stress-nervous-system-dysregulation.html', keywords: 'stress & nervous system dysregulation nervous system pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
     { title: 'Recovery and Performance', url: './recovery-performance.html', keywords: 'recovery & performance performance pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
     { title: 'Longevity and Healthspan', url: './longevity-healthspan.html', keywords: 'longevity & healthspan healthspan pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
+    { title: 'Integrative Cancer Support', url: './cancer-support.html', keywords: 'cancer support integrative cancer oncology oncologist chemotherapy radiation treatment recovery fatigue appetite sleep strength Boise Treasure Valley' },
     { title: 'Assessment', url: './assessment.html', keywords: 'assessment testing live blood analysis ultrasound labs imaging environmental toxins lyme gut genetics' },
     { title: 'Get to Know You Consult', url: './get-to-know-you-consult.html', keywords: 'consult consultation meet the doc new patient story goals first step' },
     { title: 'Scheduling', url: './scheduling.html', keywords: 'book now schedule appointment new patient established telehealth IV assessment lab review' },
