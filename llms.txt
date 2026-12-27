@@ -7,8 +7,7 @@
 Idaho Regenerative Medicine (IRM, formerly NHD Regenerative Medicine) specializes in root-cause, whole-person regenerative care:
 
 - Regenerative orthopedics (prolotherapy, PRP, prolozone, shockwave, ultrasound-guided injections)
-- Stem cell therapies (bone marrow, adipose, umbilical cord-derived options when clinically appropriate)
-- Biologics (PRP, exosomes, secretomes, adisomes)
+- Stem cell and exosome therapy (MFAT, BMAC, umbilical cord stem cells, and exosome therapy; exosomes are grouped under stem cells)
 - Hormone optimization (men's and women's hormones, thyroid context, vitality)
 - Metabolic optimization (weight resistance, insulin signaling, body composition)
 - IV nutrient therapy and ozone therapy (including EBOO, Major Auto Heme)
@@ -79,8 +78,7 @@ The What We Help With menu lists nine plain-English starting points, organized b
 ## Therapy categories
 
 - Regenerative Orthopedics: https://idahoregenmed.com/regenerative-orthopedics
-- Biologics: https://idahoregenmed.com/biologics
-- Stem Cell Therapies: https://idahoregenmed.com/stem-cell-therapies
+- Stem Cell & Exosome Therapy: https://idahoregenmed.com/stem-cell-therapies
 - Platelet-Rich Plasma (PRP): https://idahoregenmed.com/platelet-rich-plasma
 - Prolotherapy: https://idahoregenmed.com/prolotherapy
 - Prolozone: https://idahoregenmed.com/prolozone
