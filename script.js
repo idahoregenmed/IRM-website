@@ -41,21 +41,20 @@
   };
 
   const conditionMenuItems = [
-    { title: 'What We Help With', url: './conditions.html' },
-    { title: 'Persistent Pain Patterns', url: './persistent-pain-patterns.html' },
-    { title: 'Joint Degeneration', url: './joint-degeneration.html' },
-    { title: 'Tendon & Ligament Injuries', url: './tendon-ligament-injuries.html' },
-    { title: 'Autoimmune & Inflammatory Patterns', url: './autoimmune-inflammatory-patterns.html' },
-    { title: 'Hormone & Energy Shifts', url: './hormone-energy-shifts.html' },
-    { title: 'Metabolic Dysfunction & Weight Resistance', url: './metabolic-dysfunction-weight-resistance.html' },
-    { title: 'Stress & Nervous System Dysregulation', url: './stress-nervous-system-dysregulation.html' },
-    { title: 'Recovery & Performance', url: './recovery-performance.html' },
-    { title: 'Longevity & Healthspan', url: './longevity-healthspan.html' }
+    { title: "Women's Health & Menopause", url: './womens-health.html' },
+    { title: "Men's Health & Testosterone", url: './mens-health.html' },
+    { title: 'Joint, Back & Sports Pain', url: './persistent-pain-patterns.html' },
+    { title: 'Medical Weight Loss & Metabolism', url: './metabolic-health.html' },
+    { title: 'Autoimmune & Chronic Illness', url: './autoimmune-inflammatory-patterns.html' },
+    { title: 'Nervous System & Chronic Stress', url: './stress-nervous-system-dysregulation.html' },
+    { title: 'Integrative Cancer Support', url: './cancer-support.html' },
+    { title: 'Longevity & Peak Performance', url: './longevity-healthspan.html' },
+    { title: 'Regenerative Aesthetics & Fat Transfer', url: './regenerative-aesthetics.html' }
   ];
 
   let currentFile = window.location.pathname.split('/').pop() || 'index.html';
   if (currentFile && !currentFile.includes('.')) currentFile += '.html';
-  const conditionFiles = conditionMenuItems.map(item => item.url.replace('./', '')).concat(['cancer-support.html']);
+  const conditionFiles = conditionMenuItems.map(item => item.url.replace('./', '')).concat(['conditions.html']);
 
   const buildConditionLink = item => {
     const link = document.createElement('a');
