@@ -2283,8 +2283,8 @@ a[href$="/autonomic-response-testing.html"] { --therapy-icon: "∿"; }
 .page-section--tint {
   background: linear-gradient(180deg, var(--parchment-2) 0%, var(--parchment) 100%);
 }
-/* /womens-health only: softly fade tinted sections into the cream above and below so there is no hard horizontal seam. */
-.page-womens-health .page-section--tint {
+/* Editorial What We Help With pages (/womens-health and the category pages): softly fade tinted sections into the cream above and below so there is no hard horizontal seam. */
+:is(.page-editorial, .page-womens-health) .page-section--tint {
   background: linear-gradient(180deg, var(--cream) 0%, var(--parchment-2) 64px, var(--parchment) calc(100% - 64px), var(--cream) 100%);
 }
 .therapy-expectations {
@@ -3289,44 +3289,44 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   }
 }
 @media (max-width: 700px) {
-  /* /womens-health: tighten the blank gap above the editorial photos on mobile. */
-  .page-womens-health .page-section:has(.editorial-split) {
+  /* Editorial What We Help With pages: tighten the blank gap above the editorial photos on mobile. */
+  :is(.page-editorial, .page-womens-health) .page-section:has(.editorial-split) {
     padding-top: 24px;
   }
-  .page-womens-health .page-section:has(+ .page-section .editorial-split) {
+  :is(.page-editorial, .page-womens-health) .page-section:has(+ .page-section .editorial-split) {
     padding-bottom: 32px;
   }
 }
 
-/* /womens-health editorial splits: true alpha masks so photo edges fade to transparent and blend into both cream and tinted sections. */
-.page-womens-health .editorial-split__photo {
+/* Editorial What We Help With pages, editorial splits: true alpha masks so photo edges fade to transparent and blend into both cream and tinted sections. */
+:is(.page-editorial, .page-womens-health) .editorial-split__photo {
   overflow: visible;
 }
-.page-womens-health .editorial-split__photo::after,
-.page-womens-health .editorial-split--photo-left .editorial-split__photo::after {
+:is(.page-editorial, .page-womens-health) .editorial-split__photo::after,
+:is(.page-editorial, .page-womens-health) .editorial-split--photo-left .editorial-split__photo::after {
   content: none;
 }
 @media (min-width: 701px) {
-  .page-womens-health .page-section:has(.editorial-split) {
+  :is(.page-editorial, .page-womens-health) .page-section:has(.editorial-split) {
     padding-top: clamp(32px, 4vw, 56px);
     overflow-x: clip;
   }
-  .page-womens-health .editorial-split--photo-right {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-right {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   }
-  .page-womens-health .editorial-split--photo-left {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-left {
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   }
-  .page-womens-health .editorial-split__photo {
+  :is(.page-editorial, .page-womens-health) .editorial-split__photo {
     max-width: none;
   }
-  .page-womens-health .editorial-split--photo-left .editorial-split__photo {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-left .editorial-split__photo {
     margin-left: calc(-1 * clamp(0px, 6vw, 84px));
   }
-  .page-womens-health .editorial-split--photo-right .editorial-split__photo {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-right .editorial-split__photo {
     margin-right: calc(-1 * clamp(0px, 6vw, 84px));
   }
-  .page-womens-health .editorial-split--photo-left .editorial-split__photo img {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-left .editorial-split__photo img {
     -webkit-mask-image:
       linear-gradient(to bottom, transparent 0%, black 12%, black 85%, transparent 100%),
       linear-gradient(to right, transparent 0%, black 8%, black 76%, transparent 100%);
@@ -3340,7 +3340,7 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     mask-size: 100% 100%;
     mask-composite: intersect;
   }
-  .page-womens-health .editorial-split--photo-right .editorial-split__photo img {
+  :is(.page-editorial, .page-womens-health) .editorial-split--photo-right .editorial-split__photo img {
     -webkit-mask-image:
       linear-gradient(to bottom, transparent 0%, black 12%, black 85%, transparent 100%),
       linear-gradient(to left, transparent 0%, black 8%, black 76%, transparent 100%);
@@ -3354,12 +3354,12 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     mask-size: 100% 100%;
     mask-composite: intersect;
   }
-  .page-womens-health .editorial-split--begins {
+  :is(.page-editorial, .page-womens-health) .editorial-split--begins {
     margin-bottom: clamp(32px, 4vw, 56px);
   }
 }
 @media (max-width: 700px) {
-  .page-womens-health .editorial-split__photo img {
+  :is(.page-editorial, .page-womens-health) .editorial-split__photo img {
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 82%, transparent 100%);
     -webkit-mask-repeat: no-repeat;
     -webkit-mask-size: 100% 100%;
@@ -3367,7 +3367,7 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
     mask-repeat: no-repeat;
     mask-size: 100% 100%;
   }
-  .page-womens-health .editorial-split--begins {
+  :is(.page-editorial, .page-womens-health) .editorial-split--begins {
     margin-bottom: 28px;
   }
 }

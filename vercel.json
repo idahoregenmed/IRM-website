@@ -53,6 +53,16 @@
       "source": "/terms-of-service.html",
       "destination": "/terms",
       "permanent": true
+    },
+    {
+      "source": "/metabolic-dysfunction-weight-resistance",
+      "destination": "/metabolic-health",
+      "permanent": true
+    },
+    {
+      "source": "/metabolic-dysfunction-weight-resistance.html",
+      "destination": "/metabolic-health",
+      "permanent": true
     }
   ],
   "headers": [
