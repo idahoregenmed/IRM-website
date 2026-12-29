@@ -86,6 +86,16 @@
       "source": "/biologics.html",
       "destination": "/stem-cell-therapies",
       "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/new-patients",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/new-patients",
+      "permanent": true
     }
   ],
   "headers": [
