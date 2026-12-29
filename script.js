@@ -113,16 +113,14 @@
   ];
   const resourcesMenuItems = [
     { title: 'Resources Overview', url: './resources.html' },
-    { title: 'Discovery Call', url: './get-to-know-you-consult.html' },
     { title: 'New Patients', url: './new-patients.html' },
     { title: 'Before Your Visit', url: './before-your-visit.html' },
-    { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html' }
   ];
-  const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html']);
+  const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html', 'get-to-know-you-consult.html', 'virtual-appointments.html']);
 
   const assessmentFiles = assessmentMenuItems.map(item => item.url.replace('./', ''));
 
