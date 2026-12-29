@@ -125,6 +125,36 @@
     .page-home .home-meet__photo { max-width: 420px; margin: 0 auto; width: 100%; }
     .page-home .home-book { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
   }
+  
+  /* Hero lifestyle image with a real review quote. */
+  .page-home .home-hero__media { position: relative; margin: 0; }
+  .page-home .home-hero__media img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 62%; border-radius: 26px; box-shadow: 0 28px 70px rgba(24,61,64,.18); }
+  .page-home .home-hero__quote { position: absolute; left: 18px; right: 18px; bottom: 18px; padding: 16px 18px 14px; border-radius: 16px; background: rgba(255,252,246,.93); backdrop-filter: blur(6px); box-shadow: 0 12px 30px rgba(24,61,64,.16); }
+  .page-home .home-hero__stars, .page-home .home-review__stars { display: block; color: #D9A441; letter-spacing: 2px; font-size: .95rem; line-height: 1; }
+  .page-home .home-hero__quote blockquote { margin: 8px 0 6px; font-family: var(--serif); font-size: 1.08rem; line-height: 1.4; color: var(--evergreen); }
+  .page-home .home-hero__quote p, .page-home .home-review figcaption { margin: 0; font-size: .85rem; font-weight: 600; color: var(--evergreen); }
+  .page-home .home-hero__quote p span, .page-home .home-review figcaption span { font-weight: 400; color: var(--ink-mute); margin-left: 6px; }
+  /* Review cards across the width, with the live widget kept below. */
+  .page-home .home-reviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 26px); }
+  .page-home .home-review { display: flex; flex-direction: column; margin: 0; padding: clamp(22px, 2.4vw, 32px); background: var(--cream); border: 1px solid var(--line); border-radius: var(--r-xl); box-shadow: var(--shadow-2); }
+  .page-home .home-review blockquote { margin: 14px 0 18px; font-family: var(--serif); font-size: clamp(1.08rem, 1.3vw, 1.22rem); line-height: 1.5; color: var(--evergreen-2, var(--evergreen)); flex: 1; }
+  .page-home .home-reviews__live { display: grid; justify-items: center; gap: 14px; margin-top: clamp(28px, 4vw, 48px); }
+  .page-home .home-reviews__live-label { margin: 0; font-size: .95rem; color: var(--ink-mute); text-align: center; }
+  .page-home .home-reviews__live .review-widget { width: min(100%, 460px); }
+  @media (max-width: 860px) {
+    .page-home .home-hero__media { max-width: 520px; width: 100%; margin: 0 auto; }
+    .page-home .home-hero__media img { aspect-ratio: 4 / 3; object-position: 50% 58%; border-radius: 20px; }
+    .page-home .home-reviews { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 700px) {
+    /* On phones the quote sits under the photo so it never covers the couple. */
+    .page-home .home-hero__media img { aspect-ratio: 3 / 2; object-position: 50% 50%; border-radius: 20px 20px 0 0; }
+    .page-home .home-hero__quote { position: static; border-radius: 0 0 20px 20px; background: var(--cream); border: 1px solid var(--line); border-top: 0; box-shadow: 0 16px 36px rgba(24,61,64,.12); padding: 14px 16px 14px; }
+  }
+  @media (max-width: 480px) {
+    .page-home .home-hero__quote { left: 12px; right: 12px; bottom: 12px; padding: 12px 14px 11px; }
+    .page-home .home-hero__quote blockquote { font-size: 1rem; }
+  }
   </style>
 </head>
 <body class="page-home">
@@ -311,7 +341,7 @@
           <div class="hero__cta"><a class="btn btn--primary btn--lg" href="/scheduling">Book Your Discovery Call</a></div>
           <ul class="hero__badges" aria-label="Positioning"><li>Doctor-led, naturopathic</li><li>Discovery Call</li><li>Root-cause & longevity focused</li></ul>
         </div>
-        <aside class="hero__panel" aria-label="What patients can expect"><div class="panel__inset"><div class="panel__chip">Root-cause care</div><h2 class="panel__head">From “everything looks normal” to a clearer map.</h2><p class="panel__body">Patients often come to IRM after being told their labs are normal, their imaging does not explain the pain, or their symptoms do not fit neatly into one category. Here, those experiences become part of the map.</p><ol class="panel__steps"><li><span>01</span><p><strong>Seen</strong> Your symptoms are not dismissed.</p></li><li><span>02</span><p><strong>Mapped</strong> The pieces are connected.</p></li><li><span>03</span><p><strong>Empowered</strong> You understand the why.</p></li></ol><p class="panel__caption">Symptoms are signals, not failures.</p></div></aside>
+        <figure class="home-hero__media"><img src="./assets/home-hero-foothills-walk.jpg" alt="A smiling couple in their forties walking together on a trail through golden Idaho foothills, with mountains in the distance" width="864" height="1152" fetchpriority="high" decoding="async" /><figcaption class="home-hero__quote"><span class="home-hero__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I always feel welcome, heard and understood by the doctor and staff.”</blockquote><p>Mike Chippolla <span>Google review</span></p></figcaption></figure>
       </div>
       <nav class="marquee" aria-label="Therapy quick links"><div class="marquee__track"><a href="/regenerative-orthopedics">Regenerative Orthopedics</a><span>·</span><a href="/stem-cell-therapies">Stem Cells &amp; Exosomes</a><span>·</span><a href="/platelet-rich-plasma">PRP Therapy</a><span>·</span><a href="/prolotherapy">Prolotherapy</a><span>·</span><a href="/prolozone">Prolozone</a><span>·</span><a href="/hormone-optimization">Bioidentical Hormones</a><span>·</span><a href="/iv-nutrient-therapy">IV Therapy &amp; SOT</a><span>·</span><a href="/ozone-therapy">Ozone &amp; EBOO</a><span>·</span><a href="/peptide-therapy">Peptide Therapy</a><span>·</span><a href="/total-nervous-system-reset">Stellate Ganglion Block</a><span>·</span><a href="/regenerative-aesthetics">Regenerative Aesthetics</a><span>·</span><a href="/fat-transfer">Fat Transfer</a></div></nav>
     </section>
@@ -323,15 +353,15 @@
         <div class="home-meet__text">
           <p class="eyebrow">Meet Dr. Walton</p>
           <h2 class="h2">A doctor shaped by <em>lived experience.</em></h2>
-          <p class="prose prose--lead">Long before she became a doctor, Dr. Sara Jo Walton knew what it felt like to have real symptoms dismissed. That experience did not make her reject medicine. It made her ask better questions.</p>
-          <p class="prose">After years of symptoms being minimized or missed, she became the doctor she needed: someone who listens, investigates, educates, and helps patients understand how symptoms may connect across systems. She built IRM for people who have been told everything looks normal, yet still know something is not right.</p>
+          <p class="prose prose--lead">Dr. Walton overcame sports injuries, Lyme disease, mold illness, and co-infections that at one point put her in a wheelchair, and that recovery shaped her focus on root-cause, regenerative, whole-person care.</p>
+          <p class="prose">Long before she became a doctor, she knew what it felt like to have real symptoms dismissed. That experience did not make her reject medicine. It made her ask better questions, and she became the doctor she needed: someone who listens, investigates, and helps patients understand how symptoms may connect. She built IRM for people who have been told everything looks normal, yet still know something is not right.</p>
           <p class="home-meet__name">Dr. Sara Jo Walton, NMD</p>
           <p class="home-meet__role">Founder &amp; Medical Director</p>
           <div class="home-meet__links"><a href="/connect-with-the-experts">Meet the Team</a><a href="/story-behind-irm">Read the Story Behind IRM</a></div>
         </div>
       </div></div></section>
 
-    <section class="section section--reviews" id="reviews"><div class="container reviews"><div class="reviews__intro"><p class="eyebrow">Patient stories</p><h2 class="h2">Real stories help patients know what kind of care to expect.</h2></div><aside class="review-widget review-widget--live" aria-label="Google reviews"><script src="https://elfsightcdn.com/platform.js" async></script><div class="elfsight-app-8d39e004-a350-4d9d-99ba-59a39f010dea" data-elfsight-app-lazy></div></aside></div></section>
+    <section class="section section--reviews" id="reviews"><div class="container"><header class="section__head section__head--center"><p class="eyebrow">Patient stories</p><h2 class="h2">Real stories help patients know what kind of care to expect.</h2></header><div class="home-reviews"><figure class="home-review"><span class="home-review__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“From the first moment I sat down with Dr. Sara Jo Walton, I felt comfortable. After years of appointments where I left feeling unseen, that mattered more than I can explain.”</blockquote><figcaption>Nicola Foster <span>Google review</span></figcaption></figure><figure class="home-review"><span class="home-review__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I love Dr. Walton. I have seen her for everything from PCOS to a torn MCL. She listens to her patients and does everything she can to get you back to being in tip-top shape quickly!”</blockquote><figcaption>Alice Loescher <span>Google review</span></figcaption></figure><figure class="home-review"><span class="home-review__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“Dr. Walton is knowledgeable and compassionate. She has shown integrity in her practice and has truly gone above and beyond to help me through a challenging situation.”</blockquote><figcaption>Mary Ann Montgomery <span>Google review</span></figcaption></figure></div><div class="home-reviews__live"><p class="home-reviews__live-label">See our current Google rating and more patient reviews</p><aside class="review-widget review-widget--live" aria-label="Google reviews"><script src="https://elfsightcdn.com/platform.js" async></script><div class="elfsight-app-8d39e004-a350-4d9d-99ba-59a39f010dea" data-elfsight-app-lazy></div></aside></div></div></section>
 
     <section class="section section--approach" id="approach"><div class="container"><header class="section__head"><p class="eyebrow">Our approach</p><h2 class="h2">A whole-person framework for <em>rebuilding</em> from the root up.</h2></header><div class="steps"><article class="step"><div class="step__num">01</div><h3 class="step__title">Listen & Map</h3><p class="step__body">Your story, prior care, goals, exam findings, labs, live blood analysis, in-office ultrasound, and advanced evaluation when it helps.</p></article><article class="step"><div class="step__num">02</div><h3 class="step__title">Restore the Terrain</h3><p class="step__body">Inflammation, gut health, hormones, sleep, nutrition, drainage pathways, and stress physiology.</p></article><article class="step"><div class="step__num">03</div><h3 class="step__title">Regenerate Tissue</h3><p class="step__body">Stem cells, exosomes, peptides, and ultrasound-guided injection therapies when the terrain is ready.</p></article><article class="step"><div class="step__num">04</div><h3 class="step__title">Optimize Longevity</h3><p class="step__body">Capacity, mitochondrial function, recovery, cognition, movement, and healthspan.</p></article></div><div class="home-links"><a href="/approach">Explore Approach &amp; Philosophy</a><a href="/assessment">See how assessment works</a></div></div></section>
 
