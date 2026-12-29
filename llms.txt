@@ -49,7 +49,7 @@ Trademarks: Total Nervous System Reset™, Medicine is Broken. You're Not!™
 
 ## Core pages
 
-- Home: https://idahoregenmed.com/
+- Home: https://idahoregenmed.com/ (Regenerative and naturopathic medicine in Boise and the Treasure Valley with Dr. Sara Jo Walton, NMD. Overview of what IRM helps with, Dr. Walton's story, patient reviews, the four-phase care framework, featured therapies, and answers to common questions about areas served, virtual visits, cash-pay care, and how to start with a Discovery Call.)
 - Approach & Philosophy: https://idahoregenmed.com/approach
 - What We Help With: https://idahoregenmed.com/conditions
 - Assessment: https://idahoregenmed.com/assessment (Functional medicine assessment and testing in Boise and the Treasure Valley with Dr. Walton. Tools may include Autonomic Response Testing (ART), IMAET, live blood analysis, functional lab testing, genetic testing, RGCC testing, the InBody 970 body composition scan (muscle, fat, and water balance), and ultrasound imaging to assess musculoskeletal conditions along with orthopedic exams.)
