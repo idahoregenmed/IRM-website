@@ -67,7 +67,7 @@
     .bio-hero__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "photo" "body"; }
     .bio-hero__photo { max-width: 420px; width: 100%; margin: 24px auto; }
   }
-  @media (max-width: 480px) { .bio-hero__photo { max-width: 320px; } }
+  @media (max-width: 480px) { .bio-hero__photo { max-width: none; } .bio-hero__photo img { aspect-ratio: 4 / 5; object-position: 50% 25%; } }
   </style>
 </head>
 <body>
