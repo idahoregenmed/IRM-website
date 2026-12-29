@@ -101,13 +101,29 @@
   enhanceConditionMenus();
 
   const assessmentMenuItems = [
-    { title: 'New Patients', url: './new-patients.html' },
-    { title: 'Before Your Visit', url: './before-your-visit.html' },
     { title: 'Assessment Overview', url: './assessment.html' },
+    { title: 'Autonomic Response Testing', url: './autonomic-response-testing.html' },
+    { title: 'IMAET', url: './imaet.html' },
+    { title: 'Live Blood Analysis', url: './live-blood-analysis.html' },
+    { title: 'Functional Lab Testing', url: './functional-lab-testing.html' },
+    { title: 'Genetic Testing', url: './genetic-testing.html' },
+    { title: 'RGCC Testing', url: './rgcc-testing.html' },
+    { title: 'InBody 970 Body Composition Scan', url: './inbody-970.html' },
+    { title: 'Ultrasound Imaging', url: './ultrasound-imaging.html' }
+  ];
+  const resourcesMenuItems = [
     { title: 'Discovery Call', url: './get-to-know-you-consult.html' },
     { title: 'Virtual Appointments', url: './virtual-appointments.html' },
-    { title: 'Scheduling', url: './scheduling.html' }
+    { title: 'New Patients', url: './new-patients.html' },
+    { title: 'Before Your Visit', url: './before-your-visit.html' },
+    { title: 'Resources Overview', url: './resources.html' },
+    { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
+    { title: 'The Vitalism Club', url: './the-vitalism-club.html' },
+    { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
+    { title: 'Book & Philosophy', url: './book.html' }
   ];
+  const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html']);
+
   const assessmentFiles = assessmentMenuItems.map(item => item.url.replace('./', ''));
 
   const buildNavLink = item => {
@@ -119,10 +135,27 @@
   };
 
   const enhanceAssessmentMenus = () => {
-    const desktopDropdown = $('.nav__dropdown[aria-label="Assessment submenu"]');
-    if (desktopDropdown && !desktopDropdown.querySelector('[href="/new-patients"]')) {
+    const desktopDropdown = $('.nav__dropdown[aria-label="Assessment submenu"]') || $('.nav__item .nav__trigger[href="/assessment"] + .nav__dropdown');
+    if (desktopDropdown) {
+      desktopDropdown.setAttribute('aria-label', 'Assessment submenu');
       desktopDropdown.innerHTML = '';
       assessmentMenuItems.forEach(item => desktopDropdown.append(buildNavLink(item)));
+    }
+
+    const desktopResources = $('.nav__dropdown[aria-label="Resources submenu"]') || $('.nav__item .nav__trigger[href="/resources"] + .nav__dropdown');
+    if (desktopResources) {
+      desktopResources.setAttribute('aria-label', 'Resources submenu');
+      desktopResources.innerHTML = '';
+      resourcesMenuItems.forEach(item => desktopResources.append(buildNavLink(item)));
+    }
+    const mobileResources = document.getElementById('mobileResources');
+    if (mobileResources) {
+      mobileResources.innerHTML = '';
+      resourcesMenuItems.forEach(item => mobileResources.append(buildNavLink(item)));
+    }
+    const resourcesTrigger = $('.nav__item .nav__trigger[href="/resources"]');
+    if (resourcesTrigger && resourcesFiles.includes(currentFile)) {
+      resourcesTrigger.classList.add('is-active');
     }
 
     const desktopTrigger = $('.nav__item .nav__trigger[href="/assessment"]');
@@ -240,7 +273,7 @@
     'index.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }],
     'new-patients.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'New Patients', url: 'https://idahoregenmed.com/new-patients' }],
     'before-your-visit.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Before Your Visit', url: 'https://idahoregenmed.com/before-your-visit' }],
-    'get-to-know-you-consult.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Assessment', url: 'https://idahoregenmed.com/assessment' }, { name: 'Discovery Call', url: 'https://idahoregenmed.com/get-to-know-you-consult' }],
+    'get-to-know-you-consult.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Resources', url: 'https://idahoregenmed.com/resources' }, { name: 'Discovery Call', url: 'https://idahoregenmed.com/get-to-know-you-consult' }],
     'virtual-appointments.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Virtual Appointments', url: 'https://idahoregenmed.com/virtual-appointments' }],
     'regenerative-medicine-boise.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Regenerative Medicine in Boise', url: 'https://idahoregenmed.com/regenerative-medicine-boise' }],
     'stem-cell-therapies.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Therapies', url: 'https://idahoregenmed.com/therapies' }, { name: 'Stem Cell Therapies', url: 'https://idahoregenmed.com/stem-cell-therapies' }],
@@ -463,6 +496,13 @@
     { title: 'Perineural Therapy', url: './perineural-therapy.html', keywords: 'perineural therapy nerve pain irritated nerves burning radiating pain' },
     { title: 'Nerve Hydrodissection', url: './nerve-hydrodissection.html', keywords: 'nerve hydrodissection nerve entrapment ultrasound guided irritated nerve fascia' },
     { title: 'Autonomic Response Testing', url: './autonomic-response-testing.html', keywords: 'autonomic response testing ART interference fields nervous system assessment' },
+    { title: 'IMAET', url: './imaet.html', keywords: 'imaet immune stressors assessment testing autonomic response testing live blood analysis' },
+    { title: 'Live Blood Analysis', url: './live-blood-analysis.html', keywords: 'live blood analysis microscope blood cell patterns immune activity terrain assessment' },
+    { title: 'Functional Lab Testing', url: './functional-lab-testing.html', keywords: 'functional lab testing labs inflammation metabolism hormones nutrients gut environmental toxins mold heavy metals assessment' },
+    { title: 'Genetic Testing', url: './genetic-testing.html', keywords: 'genetic testing genetics methylation detoxification inflammation nutrient needs metabolism cardiovascular risk longevity assessment' },
+    { title: 'RGCC Testing', url: './rgcc-testing.html', keywords: 'rgcc testing cancer chronic infections lyme ebv sot q-restrain assessment' },
+    { title: 'InBody 970 Body Composition Scan', url: './inbody-970.html', keywords: 'inbody 970 body composition scan muscle fat water balance metabolic weight assessment' },
+    { title: 'Ultrasound Imaging', url: './ultrasound-imaging.html', keywords: 'ultrasound imaging musculoskeletal ultrasound orthopedic exam joints tendons ligaments nerves fascia assessment' },
     { title: 'Resources', url: './resources.html', keywords: 'resources scheduling story book philosophy education referral partners blog' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },

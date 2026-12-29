@@ -3941,3 +3941,33 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
   .discovery-toggle__inner,
   .discovery-toggle__btn .contact-toggle__chev { transition: none; }
 }
+
+/* Mobile menu: give the gold highlight on an open or pressed section comfortable
+   inner padding without moving the label or the arrow. The highlight is painted
+   by a pseudo-element that extends past the row, so padding stays unchanged. */
+.mobile__toggle {
+  position: relative;
+  isolation: isolate;
+}
+.mobile__toggle::before {
+  content: "";
+  position: absolute;
+  inset: 5px -12px;
+  border-radius: 14px;
+  background: transparent;
+  z-index: -1;
+  transition: background .25s var(--ease);
+  pointer-events: none;
+}
+.mobile__toggle[aria-expanded="true"],
+.mobile__toggle:active,
+.mobile__toggle.is-pressing {
+  background: transparent;
+}
+.mobile__toggle[aria-expanded="true"]::before {
+  background: rgba(225, 181, 82, .24);
+}
+.mobile__toggle:active::before,
+.mobile__toggle.is-pressing::before {
+  background: rgba(225, 181, 82, .92);
+}
