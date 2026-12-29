@@ -390,3 +390,5 @@ body.vc-modal-open {overflow:hidden}
 .vc-club .section__head {margin-left:0;margin-right:0}
 .vc-club .section__head.center {margin-left:auto;margin-right:auto}
 .vc-club .faq details p {font-size:inherit;line-height:inherit}
+@media (max-width:520px){.vc-club .quiz__nav{flex-wrap:wrap}.vc-club .quiz__nav .btn{padding:14px 18px;white-space:normal;text-align:center;line-height:1.2}.vc-club .quiz__nav #quiz-next{flex:1 1 160px}}
+body.vc-modal-open .fab{display:none!important}
