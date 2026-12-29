@@ -155,6 +155,23 @@
     .page-home .home-hero__quote { left: 12px; right: 12px; bottom: 12px; padding: 12px 14px 11px; }
     .page-home .home-hero__quote blockquote { font-size: 1rem; }
   }
+  @media (max-width: 1024px) {
+    /* Stacked layout: the photo sits directly under the headline. */
+    .page-home .hero__grid { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+    .page-home .hero__content { display: contents; }
+    .page-home .hero__content > * { max-width: 720px; }
+    .page-home .hero__content > .hero__cta, .page-home .hero__badges { width: 100%; }
+    .page-home .hero__content > .home-hero__who { max-width: 34ch; }
+    .page-home .hero__content > .eyebrow { order: 1; }
+    .page-home .hero__content > .display { order: 2; }
+    .page-home .hero__grid > .home-hero__media { order: 3; margin: 1.25rem 0 .5rem; width: 100%; max-width: 720px; }
+    .page-home .hero__content > .home-hero__who { order: 4; }
+    .page-home .hero__content > .hero__cta { order: 5; margin-top: 1.25rem; margin-bottom: 1.5rem; }
+    .page-home .hero__content > .hero__badges { order: 6; padding-top: 16px; }
+  }
+  @media (min-width: 861px) and (max-width: 1024px) {
+    .page-home .hero__grid > .home-hero__media img { aspect-ratio: 4 / 3; object-position: 50% 58%; border-radius: 20px; }
+  }
   </style>
 </head>
 <body class="page-home">
@@ -339,7 +356,7 @@
           <h1 class="display">If your labs say you are fine but your life says otherwise, <em>your story still matters.</em></h1>
           <p class="home-hero__who">Naturopathic regenerative medicine with Dr. Sara Jo Walton, NMD, in Boise and the Treasure Valley.</p>
           <div class="hero__cta"><a class="btn btn--primary btn--lg" href="/scheduling">Book Your Discovery Call</a></div>
-          <ul class="hero__badges" aria-label="Positioning"><li>Doctor-led, naturopathic</li><li>Discovery Call</li><li>Root-cause & longevity focused</li></ul>
+          <ul class="hero__badges" aria-label="Positioning"><li>Doctor-led, naturopathic</li><li>Root-cause & longevity focused</li></ul>
         </div>
         <figure class="home-hero__media"><img src="./assets/home-hero-foothills-walk.jpg" alt="A smiling couple in their forties walking together on a trail through golden Idaho foothills, with mountains in the distance" width="864" height="1152" fetchpriority="high" decoding="async" /><figcaption class="home-hero__quote"><span class="home-hero__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I always feel welcome, heard and understood by the doctor and staff.”</blockquote><p>Mike Chippolla <span>Google review</span></p></figcaption></figure>
       </div>
