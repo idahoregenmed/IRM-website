@@ -53,7 +53,7 @@ Trademarks: Total Nervous System Reset™, Medicine is Broken. You're Not!™
 - Home: https://idahoregenmed.com/
 - Approach: https://idahoregenmed.com/approach
 - What We Help With: https://idahoregenmed.com/conditions
-- Assessment: https://idahoregenmed.com/assessment
+- Assessment: https://idahoregenmed.com/assessment (Functional medicine assessment and testing in Boise and the Treasure Valley with Dr. Walton. Tools may include Autonomic Response Testing (ART), IMAET, live blood analysis, functional lab testing, genetic testing, RGCC testing, the InBody 970 body composition scan (muscle, fat, and water balance), and ultrasound imaging to assess musculoskeletal conditions along with orthopedic exams.)
 - Therapies: https://idahoregenmed.com/therapies
 - Resources: https://idahoregenmed.com/resources
 - Connect with the Experts (Dr. Sara Jo Walton, NMD): https://idahoregenmed.com/connect-with-the-experts
@@ -100,7 +100,7 @@ The What We Help With menu lists nine plain-English starting points, organized b
 - Rehabilitation: https://idahoregenmed.com/rehabilitation
 - Shockwave Therapy: https://idahoregenmed.com/shockwave-therapy (PiezoWave focused shockwave therapy in Boise and the Treasure Valley for stubborn tendon, fascia, plantar fascia, and joint pain. A non-injection option for tissue stuck in a slow-healing state.)
 - EBOO: https://idahoregenmed.com/eboo (Extracorporeal Blood Oxygenation and Ozonation, a deeper blood-based ozone therapy Dr. Walton may consider when inflammation, oxidative stress, circulation, or slow recovery are part of the bigger picture.)
-- Autonomic Response Testing: https://idahoregenmed.com/autonomic-response-testing (A tool Dr. Walton may use to decide where to start when your body feels overloaded, reactive, or stuck in overdrive.)
+- Autonomic Response Testing: https://idahoregenmed.com/autonomic-response-testing (A tool Dr. Walton may use to decide where to start when your body feels overloaded, reactive, or stuck in overdrive. Dr. Walton trained in Autonomic Response Testing with Dr. Dietrich Klinghardt.)
 - Perineural Therapy: https://idahoregenmed.com/perineural-therapy (Treatment around irritated nerves, often considered when pain burns, radiates, feels sharp or electric, or keeps coming back.)
 - Nerve Hydrodissection: https://idahoregenmed.com/nerve-hydrodissection (An ultrasound-guided approach for a nerve that seems compressed, restricted, or stuck in surrounding tissue and can't glide well.)
 - Intra-Articular Injections: https://idahoregenmed.com/intra-articular-injections (Injections into the joint space itself, considered when assessment shows the joint is part of the pain pattern.)
