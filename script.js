@@ -119,7 +119,7 @@
     { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
-    { title: 'Book & Philosophy', url: './book.html' },
+    { title: 'The Book', url: './book.html' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html' }
   ];
   const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html']);
@@ -461,7 +461,7 @@
   /* site search */
   const searchPages = [
     { title: 'Home', url: './index.html', keywords: 'home idaho regenerative medicine IRM Boise Garden City virtual appointments' },
-    { title: 'Approach', url: './approach.html', keywords: 'listen map restore terrain regenerate tissue optimize longevity philosophy' },
+    { title: 'Approach & Philosophy', url: './approach.html', keywords: 'listen map restore terrain regenerate tissue optimize longevity philosophy' },
     { title: 'What We Help With', url: './conditions.html', keywords: 'pain fatigue inflammation hormones weight recovery symptoms normal labs' },
     { title: 'Persistent Pain Patterns', url: './persistent-pain-patterns.html', keywords: 'persistent pain patterns pain pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
     { title: 'Joint Degeneration', url: './joint-degeneration.html', keywords: 'joint degeneration joints pain inflammation fatigue weight resistance hormones nervous system recovery longevity joints tendons ligaments healthspan what we treat' },
@@ -507,7 +507,7 @@
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
-    { title: 'Book & Philosophy', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
+    { title: 'The Book', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },
     { title: 'New Patients', url: './new-patients.html', keywords: 'new patient first visit getting started consult referral cash pay HSA FSA' },
     { title: 'Before Your Visit', url: './before-your-visit.html', keywords: 'FAQ before visit questions referral insurance payment first visit virtual what to bring hours location cash pay HSA FSA' },
