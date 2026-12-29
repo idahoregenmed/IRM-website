@@ -101,6 +101,10 @@
   .hero-gold-line{margin:.4rem 0 1rem;font-family:Fraunces,Georgia,serif;font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:600;letter-spacing:.02em;color:#B8862B;}
   </style>
   <style>@media (min-width:721px){.expert-grid .expert-card:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 9px);}}</style>
+<style>
+  .expert-name-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(0,125,181,.45); text-decoration-thickness: 1px; text-underline-offset: 6px; transition: color .2s ease, text-decoration-color .2s ease; }
+  .expert-name-link:hover, .expert-name-link:focus-visible { color: var(--evergreen); text-decoration-color: currentColor; }
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -297,7 +301,7 @@
       <div class="container">
         <header class="section__head section__head--center">
           <p class="eyebrow">Medical director</p>
-          <h2 class="h2">Dr. Sara Jo Walton, NMD</h2>
+          <h2 class="h2"><a class="expert-name-link" href="/dr-sara-jo-walton">Dr. Sara Jo Walton, NMD</a></h2>
           <p class="prose section__lead">Clinical intuition, pattern recognition, lived experience, and regenerative medicine, brought together for patients who know there is more to the story.</p>
         </header>
         <article class="expert-profile page-card page-card--blue">
