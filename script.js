@@ -112,15 +112,15 @@
     { title: 'Ultrasound Imaging', url: './ultrasound-imaging.html' }
   ];
   const resourcesMenuItems = [
+    { title: 'Resources Overview', url: './resources.html' },
     { title: 'Discovery Call', url: './get-to-know-you-consult.html' },
-    { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'New Patients', url: './new-patients.html' },
     { title: 'Before Your Visit', url: './before-your-visit.html' },
-    { title: 'Resources Overview', url: './resources.html' },
+    { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
-    { title: 'The Vitalism Club', url: './the-vitalism-club.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
-    { title: 'Book & Philosophy', url: './book.html' }
+    { title: 'Book & Philosophy', url: './book.html' },
+    { title: 'The Vitalism Club', url: './the-vitalism-club.html' }
   ];
   const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html']);
 
