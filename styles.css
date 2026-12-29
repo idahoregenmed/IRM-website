@@ -3974,12 +3974,16 @@ body:not(:has(.lp-hero)).fab-open .mobile.is-open {
 
 /* Keep the longer "Approach & Philosophy" label clear of the logo in the desktop header. */
 @media (min-width: 1025px) {
-  .nav .brand__wordmark { max-width: 124px; }
   .nav__inner { grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); }
 }
 @media (min-width: 1025px) and (max-width: 1179px) {
+  .nav .brand__wordmark { max-width: 124px; }
   .nav__inner { gap: 16px; }
   .nav__links { gap: 14px; }
   .nav__links a,
   .nav__trigger { font-size: 13px; white-space: nowrap; }
+}
+@media (min-width: 1180px) {
+  .nav__links > a,
+  .nav__links > .nav__item > .nav__trigger { white-space: nowrap; }
 }
