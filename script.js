@@ -114,7 +114,7 @@
   const resourcesMenuItems = [
     { title: 'New Patients', url: './new-patients.html' },
     { title: 'Before Your Visit', url: './before-your-visit.html' },
-    { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
+    { title: 'Meet the Team', url: './connect-with-the-experts.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html' }
@@ -501,7 +501,7 @@
     { title: 'RGCC Testing', url: './rgcc-testing.html', keywords: 'rgcc testing cancer chronic infections lyme ebv sot q-restrain assessment' },
     { title: 'InBody 970 Body Composition Scan', url: './inbody-970.html', keywords: 'inbody 970 body composition scan muscle fat water balance metabolic weight assessment' },
     { title: 'Ultrasound Imaging', url: './ultrasound-imaging.html', keywords: 'ultrasound imaging musculoskeletal ultrasound orthopedic exam joints tendons ligaments nerves fascia assessment' },
-    { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
+    { title: 'Meet the Team', url: './connect-with-the-experts.html', keywords: 'connect with the experts about bio Dr Sara Jo Walton team experts medical director founder IRM' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
