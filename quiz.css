@@ -1,5 +1,5 @@
 /* What's Your Body Telling You? quiz (/quiz) */
-.quiz-hero { padding-bottom: 0; }
+.quiz-hero { padding-bottom: 24px; }
 .quiz-hero + .page-section { padding-top: 28px; }
 .quiz-hero__intro { max-width: 720px; margin: 0 auto; text-align: center; }
 .quiz-hero__intro .lede { margin-left: auto; margin-right: auto; }
