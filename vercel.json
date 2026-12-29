@@ -96,6 +96,16 @@
       "source": "/resources.html",
       "destination": "/new-patients",
       "permanent": true
+    },
+    {
+      "source": "/before-your-visit",
+      "destination": "/new-patients",
+      "permanent": true
+    },
+    {
+      "source": "/before-your-visit.html",
+      "destination": "/new-patients",
+      "permanent": true
     }
   ],
   "headers": [

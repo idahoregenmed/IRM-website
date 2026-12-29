@@ -113,7 +113,6 @@
   ];
   const resourcesMenuItems = [
     { title: 'New Patients', url: './new-patients.html' },
-    { title: 'Before Your Visit', url: './before-your-visit.html' },
     { title: 'Meet the Team', url: './connect-with-the-experts.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html' },
@@ -256,7 +255,6 @@
         <h4>Start here</h4>
         <ul class="footer__links">
           <li><a href="/new-patients">New Patients</a></li>
-          <li><a href="/before-your-visit">Before Your Visit</a></li>
           <li><a href="/regenerative-medicine-boise">Boise &amp; Treasure Valley</a></li>
           <li><a href="/virtual-appointments">Virtual Appointments</a></li>
         </ul>
@@ -270,7 +268,6 @@
   const breadcrumbMap = {
     'index.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }],
     'new-patients.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'New Patients', url: 'https://idahoregenmed.com/new-patients' }],
-    'before-your-visit.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Before Your Visit', url: 'https://idahoregenmed.com/before-your-visit' }],
     'get-to-know-you-consult.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Discovery Call', url: 'https://idahoregenmed.com/get-to-know-you-consult' }],
     'virtual-appointments.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Virtual Appointments', url: 'https://idahoregenmed.com/virtual-appointments' }],
     'regenerative-medicine-boise.html': [{ name: 'Home', url: 'https://idahoregenmed.com/' }, { name: 'Regenerative Medicine in Boise', url: 'https://idahoregenmed.com/regenerative-medicine-boise' }],
@@ -506,8 +503,7 @@
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },
-    { title: 'New Patients', url: './new-patients.html', keywords: 'new patient first visit getting started consult referral cash pay HSA FSA' },
-    { title: 'Before Your Visit', url: './before-your-visit.html', keywords: 'FAQ before visit questions referral insurance payment first visit virtual what to bring hours location cash pay HSA FSA' },
+    { title: 'New Patients', url: './new-patients.html', keywords: 'new patient first visit getting started consult referral cash pay HSA FSA before your visit FAQ questions insurance payment virtual what to bring hours location parking cancellation intake forms' },
     { title: 'Virtual Appointments', url: './virtual-appointments.html', keywords: 'virtual telehealth remote online video consult Idaho telemedicine' },
     { title: 'Privacy Policy', url: './privacy.html', keywords: 'privacy policy data protection cookies legal' },
     { title: 'Terms of Use', url: './terms.html', keywords: 'terms of service terms conditions legal text messaging SMS consent STOP disclaimer' }
