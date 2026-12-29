@@ -119,7 +119,7 @@
     { title: 'Virtual Appointments', url: './virtual-appointments.html' },
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html' },
-    { title: 'The Book', url: './book.html' },
+    { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html' }
   ];
   const resourcesFiles = resourcesMenuItems.map(item => item.url.replace('./', '')).concat(['scheduling.html']);
@@ -507,7 +507,7 @@
     { title: 'Connect with the Experts', url: './connect-with-the-experts.html', keywords: 'about bio Dr Sara Jo Walton team experts medical director founder IRM' },
     { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
-    { title: 'The Book', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
+    { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },
     { title: 'New Patients', url: './new-patients.html', keywords: 'new patient first visit getting started consult referral cash pay HSA FSA' },
     { title: 'Before Your Visit', url: './before-your-visit.html', keywords: 'FAQ before visit questions referral insurance payment first visit virtual what to bring hours location cash pay HSA FSA' },
