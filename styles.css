@@ -536,6 +536,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav__dropdown[aria-label="Resources submenu"] a[href$="resources.html"]::before,
 .nav__dropdown[aria-label="Resources submenu"] a[href$="/resources"]::before,
 .nav__dropdown[aria-label="Resources submenu"] a[href$="/resources.html"]::before { content: "⌬"; }
+.nav__dropdown[aria-label="Resources submenu"] a[href$="/new-patients"]::before,
+.nav__dropdown[aria-label="Resources submenu"] a[href$="new-patients.html"]::before { content: "↗"; }
 .nav__dropdown[aria-label="Resources submenu"] a[href$="connect-with-the-experts.html"]::before,
 .nav__dropdown[aria-label="Resources submenu"] a[href$="/connect-with-the-experts"]::before,
 .nav__dropdown[aria-label="Resources submenu"] a[href$="/connect-with-the-experts.html"]::before { content: "☤"; font-size: 16px; }
@@ -1074,6 +1076,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 #mobileResources a[href$="resources.html"]::before,
 #mobileResources a[href$="/resources"]::before,
 #mobileResources a[href$="/resources.html"]::before { content: "⌬"; }
+#mobileResources a[href$="/new-patients"]::before,
+#mobileResources a[href$="new-patients.html"]::before { content: "↗"; }
 #mobileResources a[href$="connect-with-the-experts.html"]::before,
 #mobileResources a[href$="/connect-with-the-experts"]::before,
 #mobileResources a[href$="/connect-with-the-experts.html"]::before { content: "☤"; font-size: 18px; }
