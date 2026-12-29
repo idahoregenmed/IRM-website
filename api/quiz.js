@@ -90,7 +90,7 @@ module.exports = async (req, res) => {
     const v = clean(u[k], 150);
     if (v) utm[k] = v;
   });
-  const consentText = "By continuing, you'll receive your result and related emails from Idaho Regenerative Medicine. You can unsubscribe anytime.";
+  const consentText = "By continuing, you'll receive related emails from Idaho Regenerative Medicine. You can unsubscribe anytime.";
   const note = [
     'Quiz: "What\'s Your Body Telling You?" on /quiz',
     'Submitted: ' + new Date().toISOString(),
