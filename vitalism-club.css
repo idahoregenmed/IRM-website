@@ -379,6 +379,21 @@ body.vc-modal-open {overflow:hidden}
 .vc-club button, .vc-club input, .vc-club select, .vc-club textarea {font-family:var(--sans)}
 .vc-club .plans--tiers .plan .btn {white-space:normal}
 @media (max-width:768px){.vc-club .hero__actions .btn,.vc-club .concierge-note .btn{width:100%}}
+/* Monthly live access: hero supporting line, VIP card highlight, included-section feature block */
+.vc-club .hero__access {font-family:var(--serif);font-style:italic;font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.4;color:rgba(248,246,241,.9);margin:-10px 0 22px;max-width:46ch}
+.vc-club .plan--featured .checklist li.checklist__highlight {margin:-4px 0 2px -12px;padding:11px 14px 11px 44px;border:1px solid rgba(197,162,93,.5);border-radius:12px;background:linear-gradient(90deg,rgba(197,162,93,.2),rgba(197,162,93,.06));color:var(--gold-soft)}
+.vc-club .plan--featured .checklist li.checklist__highlight::before {left:14px;top:calc(.42em + 11px)}
+.vc-club .plan--featured .checklist li.checklist__highlight strong {color:var(--gold-soft);font-weight:600}
+.vc-club .live-feature {display:flex;align-items:center;gap:28px;margin:0 0 26px;padding:34px 40px;border-radius:var(--radius);border:1px solid rgba(197,162,93,.55);background:linear-gradient(135deg,var(--navy) 0%,var(--navy-3) 100%);box-shadow:0 18px 50px rgba(13,27,42,.16)}
+.vc-club .live-feature__icon {flex:0 0 auto;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold-2);background:rgba(197,162,93,.08)}
+.vc-club .live-feature__icon svg {width:34px;height:34px}
+.vc-club .live-feature .eyebrow {margin-bottom:8px}
+.vc-club .live-feature h3 {color:var(--ivory);font-size:clamp(1.7rem,2.6vw,2.2rem);margin-bottom:.3em}
+.vc-club .live-feature p {margin:0;color:rgba(248,246,241,.8);font-size:1.05rem;max-width:62ch}
+@media (max-width:768px) {
+  .vc-club .live-feature {flex-direction:column;align-items:flex-start;gap:18px;padding:28px 24px}
+  .vc-club .plan--featured .checklist li.checklist__highlight {margin-left:-8px}
+}
 /* Anchor targets clear the sticky IRM header */
 .vc-club section[id], .vc-club div[id], .vc-club span[id] {scroll-margin-top:110px}
 /* IRM .hero__grid adds page gutter padding, a max width, and a gap; the club hero grid has none. */
