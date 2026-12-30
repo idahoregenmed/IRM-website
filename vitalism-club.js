@@ -79,6 +79,9 @@
         : "VIP Membership from " + money(VIP_PRICING.regular.pif12.rate) + "/mo";
     }
     card.setAttribute("data-founding-open", FOUNDING_OPEN ? "true" : "false");
+    /* Value anchor names the $199 Founding monthly rate: show it only in that view. */
+    var anchor = card.querySelector("[data-vip-anchor]");
+    if (anchor) anchor.hidden = !(FOUNDING_OPEN && mode === "monthly");
     card.setAttribute("data-billing-mode", mode);
   }
 

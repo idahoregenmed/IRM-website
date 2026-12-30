@@ -129,6 +129,9 @@
 .vc-club .price__unit {font-size:1rem;color:var(--muted)}
 .vc-club .plan--featured .price__unit {color:rgba(248,246,241,.7)}
 .vc-club .plan__equiv {font-size:.9rem;color:var(--muted);min-height:1.5em;margin-bottom:18px}
+/* Value anchor under the Founding monthly price */
+.vc-club .plan__anchor {margin:8px 0 10px;font-size:.86rem;line-height:1.5;letter-spacing:.01em;color:rgba(248,246,241,.78);max-width:40ch}
+.vc-club .plan__anchor-amt {color:var(--gold-2);font-weight:600}
 .vc-club .plan--featured .plan__equiv {color:rgba(248,246,241,.7)}
 .vc-club .plan .checklist {margin:6px 0 28px}
 .vc-club .plan--featured .checklist li {color:rgba(248,246,241,.8)}
