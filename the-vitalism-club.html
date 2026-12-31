@@ -19,7 +19,7 @@
   <meta name="twitter:image:alt" content="The Vitalism Club, Where Foundations Meet Longevity, with a smiling woman in her early 40s walking a sunlit rooftop garden path with mountains behind her" />
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" /><link rel="icon" type="image/png" href="./assets/irm-dna-circle-blue.png" /><link rel="stylesheet" href="./styles.css?v=20261228i" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" />
-<link rel="stylesheet" href="./vitalism-club.css?v=20261231b" />
+<link rel="stylesheet" href="./vitalism-club.css?v=20261231c" />
   <script type="application/ld+json" data-schema="entity">
 {
   "@context": "https://schema.org",
@@ -317,7 +317,7 @@
       "name": "How do I cancel my membership?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "VIP Monthly can be cancelled anytime with 30 days' written notice."
+        "text": "Month-to-month memberships can be cancelled anytime with 30 days' written notice. Paid-in-full memberships are non-refundable and can't be cancelled."
       }
     },
     {
@@ -674,6 +674,7 @@
           </div>
           <p class="plan__anchor" data-vip-anchor>Almost <span class="plan__anchor-amt">$25,000</span> in care over 12 months if delivered in private, in-person sessions. Founding members pay $199 a month.</p>
           <p class="plan__equiv" data-vip-equiv>Save $100/mo as a Founding Member</p>
+          <p class="plan__norefund" data-vip-norefund hidden>Non-refundable</p>
           <ul class="checklist">
             <li class="checklist__highlight"><strong>Monthly live Q&amp;A with Dr. Walton</strong></li>
             <li>Longevity library and private community</li>
@@ -682,7 +683,7 @@
           </ul>
           <p class="plan__exclude">Medications, labs, and private visits aren't included.</p>
           <button type="button" class="btn btn--gold" data-open-finder aria-haspopup="dialog" aria-controls="finder-modal">Find Your Ideal Path</button>
-          <p class="plan-note-line plan-note-line--card"><span>Cancel anytime with 30 days' notice</span></p>
+          <p class="plan-note-line plan-note-line--card" data-vip-cancel-note><span>Cancel anytime with 30 days' notice</span></p>
         </article>
         <article class="plan plan--clinical reveal" id="clinical-plan-card">
           <h3>VIP Membership + Clinical Care</h3>
@@ -777,10 +778,14 @@
         <span class="eyebrow">Cancellation</span>
         <h2 id="guarantee-title">Clear terms from day one</h2>
       </div>
-      <div class="grid" style="max-width:480px;margin:0 auto">
+      <div class="grid grid--2" style="max-width:980px;margin:0 auto">
         <article class="card reveal">
-          <h3>VIP Monthly</h3>
-          <p>VIP Monthly can be cancelled anytime with 30 days' written notice.</p>
+          <h3>Month to Month</h3>
+          <p>Month-to-month memberships can be cancelled anytime with 30 days' written notice.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Paid in Full</h3>
+          <p>Paid-in-full memberships are non-refundable and can't be cancelled.</p>
         </article>
       </div>
     </div>
@@ -800,7 +805,7 @@
         <details><summary>Can I add hormone or GLP-1 support?</summary><p>Yes. Optional Clinical Add-On tracks for Hormone Optimization, GLP-1 Semaglutide, GLP-1 Tirzepatide, or a Hormone plus GLP-1 combination can be added to your VIP Membership. Every Clinical Add-On includes physician-prescribed medications delivered to your door, targeted lab testing, private physician consultations with Dr. Walton, and monthly live clinical Q&amp;As. Clinical Add-Ons have a 6- or 12-month commitment. Open the Personalized Membership Finder to see which path fits your goals and to view Clinical Add-On pricing.</p></details>
         <details><summary>How often will I meet privately with Dr. Walton on a Clinical Add-On?</summary><p>Every Clinical Add-On includes dedicated private physician consultations with Dr. Walton: a 30-minute post-lab review to build your protocol, quarterly 20-minute check-ins during active care, and a 20-minute check-in every 6 months once you are in maintenance.</p></details>
         <details><summary>What member perks are included?</summary><p>VIP Members enjoy 10% off supplements (online and in-office curated, physician-grade supplements), 10% off services at Idaho Regenerative Medicine, 10% off a curated selection of genetic, functional, and advanced longevity specialty labs, and 10% off private consultations with Dr. Walton, plus preferred member pricing on physician-vetted wellness and longevity devices and exclusive member pricing on retreats, courses, and events.</p></details>
-        <details><summary>How do I cancel my membership?</summary><p>VIP Monthly can be cancelled anytime with 30 days' written notice.</p></details>
+        <details><summary>How do I cancel my membership?</summary><p>Month-to-month memberships can be cancelled anytime with 30 days' written notice. Paid-in-full memberships are non-refundable and can't be cancelled.</p></details>
         <details><summary>Can I join from outside Idaho?</summary><p>The VIP Membership is available virtually. Clinical Add-Ons are currently offered in Idaho and Washington. Members in other states are warmly invited to join the VIP Membership now and receive priority notification as Dr. Walton's clinical licensure expands.</p></details>
       </div>
     </div>
@@ -934,4 +939,4 @@
     <div class="container footer__bottom"><p>© <span id="year"></span> Idaho Regenerative Medicine. All rights reserved.</p><p class="footer__fineprint">Information on this site is educational and is not medical advice. Regenerative therapies are offered as part of an individualized plan; outcomes vary and are not guaranteed. Website content, frameworks, and brand language are protected; unauthorized copying or derivative use is not permitted.</p><p class="footer__legal"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p></div>
     <p class="footer__disambiguation">Idaho Regenerative Medicine (formerly NHD Regenerative Medicine) is an independent clinic and is not affiliated with or associated with the Idaho Center for Regenerative Medicine or other similarly named clinics in the Treasure Valley.</p>
 
-  </footer><script src="./script.js?v=20261228h" defer></script><script src="./contact.js?v=20261227a" defer></script><script src="./vitalism-club.js?v=20261231b" defer></script></body></html>
+  </footer><script src="./script.js?v=20261228h" defer></script><script src="./contact.js?v=20261227a" defer></script><script src="./vitalism-club.js?v=20261231c" defer></script></body></html>

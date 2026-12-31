@@ -410,3 +410,5 @@ body.vc-modal-open {overflow:hidden}
 .vc-club .faq details p {font-size:inherit;line-height:inherit}
 @media (max-width:520px){.vc-club .quiz__nav{flex-wrap:wrap}.vc-club .quiz__nav .btn{padding:14px 18px;white-space:normal;text-align:center;line-height:1.2}.vc-club .quiz__nav #quiz-next{flex:1 1 160px}}
 body.vc-modal-open .fab{display:none!important}
+.vc-club .plan__norefund {margin:-10px 0 18px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+.vc-club .plan:not(.plan--featured) .plan__norefund {color:#8A6A24}

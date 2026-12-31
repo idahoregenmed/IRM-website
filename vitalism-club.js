@@ -79,6 +79,10 @@
     /* Value anchor names the $199 Founding monthly rate: show it only in that view. */
     var anchor = card.querySelector("[data-vip-anchor]");
     if (anchor) anchor.hidden = !(FOUNDING_OPEN && mode === "monthly");
+    var norefund = card.querySelector("[data-vip-norefund]");
+    if (norefund) norefund.hidden = mode !== "pif12";
+    var cancelNote = card.querySelector("[data-vip-cancel-note]");
+    if (cancelNote) cancelNote.hidden = mode === "pif12";
     card.setAttribute("data-billing-mode", mode);
   }
 
