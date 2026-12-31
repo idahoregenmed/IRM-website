@@ -9,21 +9,19 @@
   var VIP_PRICING = {
     founding: {
       monthly: { rate: 199, total: 199 },
-      pif6: { rate: 175, total: 1050 },
       pif12: { rate: 149, total: 1788 }
     },
     regular: {
       monthly: { rate: 299, total: 299 },
-      pif6: { rate: 275, total: 1650 },
       pif12: { rate: 249, total: 2988 }
     }
   };
   /* Flip to false when Founder Invitations close: the single card then shows the standard
-     VIP Membership rates ($299 / $275 / $249) with no strikethrough. */
+     VIP Membership rates ($299 / $249) with no strikethrough. */
   var FOUNDING_OPEN = true;
 
   function applyVipBilling(mode) {
-    if (mode !== "monthly" && mode !== "pif6" && mode !== "pif12") mode = "monthly";
+    if (mode !== "monthly" && mode !== "pif12") mode = "monthly";
     var founding = VIP_PRICING.founding[mode];
     var regular = VIP_PRICING.regular[mode];
     var card = document.getElementById("vip-plan-card");
@@ -49,7 +47,6 @@
         if (mode === "monthly") {
           eq.textContent = "Save " + money(regular.rate - founding.rate) + "/mo as a Founding Member";
         } else {
-          var months = mode === "pif6" ? 6 : 12;
           eq.textContent = money(founding.total) + " paid in full \u00b7 Save " + money(regular.total - founding.total);
         }
       }
@@ -60,7 +57,7 @@
       if (amt) amt.textContent = money(regular.rate);
       if (was) { was.hidden = true; was.textContent = ""; }
       if (eq) {
-        eq.textContent = mode === "monthly" ? "Billed once per month" : money(regular.total) + " paid in full for " + (mode === "pif6" ? 6 : 12) + " months";
+        eq.textContent = mode === "monthly" ? "Billed once per month" : money(regular.total) + " paid in full for 12 months";
       }
       if (lock) { lock.hidden = false; lock.textContent = "Same curriculum, community, and live Q&A"; }
     }
