@@ -248,7 +248,7 @@
         "Clinical Add-Ons are available only to adults 18 and older. Please reach out to our team at 208-370-2380 with any questions.");
     } else if (answers.goal === "vip") {
       html = banner("Your recommendation, " + name, "The VIP Membership is your ideal path",
-        "You chose the VIP Membership only. It includes your curated longevity library, private member community, Monthly Live VIP Q&amp;A, bespoke quarterly Vitality Resets, and your Monthly Vitality Check-In with a Progress Snapshot. If you ever want clinical support, you can retake the Membership Finder.");
+        "You chose the VIP Membership only. It includes your curated longevity library, private member community, Monthly Live VIP Q&amp;A, bespoke quarterly Vitality Resets, your Monthly Vitality Check-In, and a Midpoint Snapshot at Month 6 comparing your Day-1 scores to where you are now. If you ever want clinical support, you can retake the Membership Finder.");
       html += '<div class="result__actions"><a class="btn btn--gold" href="#membership">See VIP Membership Pricing</a><button type="button" class="btn btn--ghost" data-retake>Start Over</button></div>';
     } else if (!inClinicalState) {
       html = banner("Your recommendation, " + name, "Begin with the VIP Membership",
