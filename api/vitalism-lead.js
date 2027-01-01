@@ -1,28 +1,29 @@
-// POST /api/vitalism-lead  -  receives The Vitalism Club "Personalized Membership Finder" lead
-// from idahoregenmed.com/the-vitalism-club and from the standalone site https://the-vitalism-club.vercel.app,
+// POST /api/vitalism-lead  -  receives The Vitalism Club finder and reservation leads
+// from idahoregenmed.com/the-vitalism-club (and the standalone preview),
 // and upserts the contact in HighLevel (same HighLevel connection as api/quiz.js).
-// Saves first name, email, and state on the contact. Full finder details go in a contact note:
-// first name, email, state, primary goal, age confirmation, readiness confirmation, result shown, source page.
-// Tags: "vitalism-club-lead", one goal tag (vitalism-goal-vip | vitalism-goal-hormones | vitalism-goal-glp1 |
-// vitalism-goal-combo), and one path tag (vitalism-path-vip | vitalism-path-hormones | vitalism-path-glp1 |
-// vitalism-path-combo | vitalism-path-out-of-state-priority).
+// Saves first name, email, and state on the contact. Full details go in a contact note.
+// Tags always include "vitalism-club-lead" plus a goal tag and a path tag.
+// Three-tier goals: vip | inner-circle | concierge.
+// Legacy clinical-addon goals are still accepted: hormones | glp1 | both.
 // Anyone who selects under 18 is not saved. Honeypot submissions are ignored.
-// Deliberately does NOT add "quiz-body-telling-you", "discovery-call", or "contact-form", and does not
-// create or enable any workflow or email.
+// Deliberately does NOT add "quiz-body-telling-you", "discovery-call", or "contact-form".
 // CORS: only https://the-vitalism-club.vercel.app, https://idahoregenmed.com, https://www.idahoregenmed.com.
 // Required Vercel env vars: HL_PRIVATE_TOKEN, HL_LOCATION_ID
 // Optional: HL_API_BASE (defaults to https://services.leadconnectorhq.com)
 
 const HL_BASE = process.env.HL_API_BASE || 'https://services.leadconnectorhq.com';
 const ALLOWED_ORIGINS = ['https://the-vitalism-club.vercel.app', 'https://idahoregenmed.com', 'https://www.idahoregenmed.com'];
-const hits = new Map(); // best-effort per-instance rate limit
+const hits = new Map();
 
 const GOALS = {
-  vip: { label: 'VIP Membership Only', tag: 'vitalism-goal-vip' },
+  vip: { label: 'VIP Membership', tag: 'vitalism-goal-vip' },
+  'inner-circle': { label: 'Inner Circle', tag: 'vitalism-goal-inner-circle' },
+  concierge: { label: 'Concierge', tag: 'vitalism-goal-concierge' },
   hormones: { label: 'Hormone Optimization', tag: 'vitalism-goal-hormones' },
   glp1: { label: 'GLP-1 Metabolic Support', tag: 'vitalism-goal-glp1' },
   both: { label: 'Both (Hormone Optimization plus GLP-1 support)', tag: 'vitalism-goal-combo' }
 };
+const TIER_GOALS = new Set(['vip', 'inner-circle', 'concierge']);
 const CLINICAL_STATES = ['ID', 'WA'];
 const STATE_NAMES = {
   AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut',
@@ -35,20 +36,40 @@ const STATE_NAMES = {
   WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming', OTHER: 'Outside the United States'
 };
 const OUTCOMES = {
+  'tier-vip': { tag: 'vitalism-path-vip', shown: 'VIP Membership is the recommended path' },
+  'tier-inner-circle': { tag: 'vitalism-path-inner-circle', shown: 'Inner Circle is the recommended path' },
+  'tier-concierge': { tag: 'vitalism-path-concierge', shown: 'Concierge is the recommended path' },
+  'out-of-state-priority': { tag: 'vitalism-path-out-of-state-priority', shown: 'Begin with VIP Membership now, with priority notification as clinical licensure expands' },
+  'reserve-vip': { tag: 'vitalism-founding-reserve', shown: 'Founding seat reservation for VIP Membership' },
+  'apply-inner-circle': { tag: 'vitalism-inner-circle-application', shown: 'Inner Circle application' },
+  'apply-concierge': { tag: 'vitalism-concierge-application', shown: 'Concierge application' },
   vip: { tag: 'vitalism-path-vip', shown: 'The VIP Membership is your ideal path' },
   hormones: { tag: 'vitalism-path-hormones', shown: 'Clinical Add-On options with Hormone Optimization highlighted' },
-  glp1: { tag: 'vitalism-path-glp1', shown: 'Clinical Add-On options with GLP-1 Semaglutide and GLP-1 Tirzepatide highlighted' },
-  combo: { tag: 'vitalism-path-combo', shown: 'Clinical Add-On options with the Hormone + GLP-1 combinations highlighted' },
-  'out-of-state-priority': { tag: 'vitalism-path-out-of-state-priority', shown: 'Begin with the VIP Membership (priority notification as clinical licensure expands)' }
+  glp1: { tag: 'vitalism-path-glp1', shown: 'Clinical Add-On options with GLP-1 support highlighted' },
+  combo: { tag: 'vitalism-path-combo', shown: 'Clinical Add-On options with the Hormone + GLP-1 combinations highlighted' }
 };
 
-// Same outcome logic as the finder script.
-function expectedOutcome(goal, state) {
+function legacyOutcome(goal, state) {
   if (goal === 'vip') return 'vip';
   if (!CLINICAL_STATES.includes(state)) return 'out-of-state-priority';
   if (goal === 'hormones') return 'hormones';
   if (goal === 'glp1') return 'glp1';
   return 'combo';
+}
+
+function resolveOutcome(goal, state, clientOutcome) {
+  if (!TIER_GOALS.has(goal)) return legacyOutcome(goal, state);
+  const inState = CLINICAL_STATES.includes(state);
+  const allowed = {
+    vip: ['tier-vip', 'reserve-vip'],
+    'inner-circle': ['tier-inner-circle', 'apply-inner-circle'],
+    concierge: ['tier-concierge', 'apply-concierge']
+  };
+  if (clientOutcome === 'out-of-state-priority' && goal !== 'vip' && !inState) return 'out-of-state-priority';
+  if (allowed[goal].includes(clientOutcome)) return clientOutcome;
+  if (goal === 'vip') return 'tier-vip';
+  if (!inState) return 'out-of-state-priority';
+  return goal === 'inner-circle' ? 'tier-inner-circle' : 'tier-concierge';
 }
 
 const clean = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -97,10 +118,8 @@ module.exports = async (req, res) => {
   hits.set(ip, recent.concat(now));
 
   const b = await readBody(req);
-  // Spam trap: hidden honeypot filled. Pretend success, save nothing.
   if (clean(b.website, 100)) return json(res, 200, { ok: true, saved: false });
 
-  // Adults only. Anyone who selected under 18 (or did not confirm 18+) is not saved.
   const age = clean(b.age, 10);
   if (age !== 'yes') return json(res, 200, { ok: true, saved: false });
 
@@ -109,40 +128,48 @@ module.exports = async (req, res) => {
   const state = clean(b.state, 10).toUpperCase();
   const goal = clean(b.goal, 20);
   const readiness = b.readiness === true || b.readiness === 'yes' || b.readiness === 'true';
+  const notes = clean(b.notes, 2000);
+  const billingMode = clean(b.billingMode, 20);
+  const clientOutcome = clean(b.outcome, 40);
 
   if (!firstName) return json(res, 400, { ok: false, error: 'firstName' });
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json(res, 400, { ok: false, error: 'email' });
   if (!Object.prototype.hasOwnProperty.call(STATE_NAMES, state)) return json(res, 400, { ok: false, error: 'state' });
   if (!Object.prototype.hasOwnProperty.call(GOALS, goal)) return json(res, 400, { ok: false, error: 'goal' });
 
-  // Spam trap: submitted faster than a person could finish the finder. Pretend success.
   const elapsed = Number(b.elapsedMs) || 0;
   if (elapsed && elapsed < 2500) return json(res, 200, { ok: true, saved: false });
 
-  const outcome = expectedOutcome(goal, state);
+  const outcome = resolveOutcome(goal, state, clientOutcome);
   const stateName = STATE_NAMES[state];
   const page = clean(b.page, 300);
-  const sourceSite = /the-vitalism-club\.vercel\.app/.test(page) ? 'Standalone site (the-vitalism-club.vercel.app)'
+  const sourceSite = /the-vitalism-club\.vercel\.app/.test(page) ? 'Standalone preview (the-vitalism-club.vercel.app)'
     : /idahoregenmed\.com/.test(page) ? 'Idaho Regenerative Medicine (idahoregenmed.com/the-vitalism-club)'
-    : (origin === 'https://the-vitalism-club.vercel.app' ? 'Standalone site (the-vitalism-club.vercel.app)' : 'Idaho Regenerative Medicine');
+    : (origin === 'https://the-vitalism-club.vercel.app' ? 'Standalone preview (the-vitalism-club.vercel.app)' : 'Idaho Regenerative Medicine');
 
   const note = [
-    'The Vitalism Club: Personalized Membership Finder',
+    'The Vitalism Club',
     'Submitted: ' + new Date().toISOString(),
     'First name: ' + firstName,
     'Email: ' + email,
     'State: ' + stateName + (state !== 'OTHER' ? ' (' + state + ')' : ''),
-    'Primary goal: ' + GOALS[goal].label,
+    'Tier or goal: ' + GOALS[goal].label,
+    billingMode ? 'Billing: ' + billingMode : '',
     'Age confirmation: I am 18 or older',
-    'Readiness confirmation: ' + (readiness ? 'Checked: understands any Clinical Add-On begins with lab work and a review by Dr. Walton, and prescriptions are provided only when clinically appropriate.' : 'Not checked'),
-    'Result shown: ' + OUTCOMES[outcome].shown,
+    'Medication understanding: ' + (readiness ? 'Checked. Medications are not included in dues and are prescribed only when clinically appropriate.' : 'Not checked'),
+    'Result: ' + OUTCOMES[outcome].shown,
+    notes ? 'Notes: ' + notes : '',
     'Came from: ' + sourceSite,
     'Page: ' + (page || '(not provided)'),
     'Referrer: ' + (clean(b.referrer, 300) || '(none)'),
     'IP: ' + ip
-  ].join('\n');
+  ].filter(Boolean).join('\n');
 
+  const interest = outcome.replace(/^(tier|apply|reserve)-/, '');
   const tags = ['vitalism-club-lead', GOALS[goal].tag, OUTCOMES[outcome].tag];
+  if (TIER_GOALS.has(goal)) tags.push('vitalism-interest-' + (outcome === 'out-of-state-priority' ? 'vip' : interest));
+  if (outcome === 'out-of-state-priority' && goal !== 'vip') tags.push('vitalism-interest-' + goal);
+  const uniqueTags = [...new Set(tags)];
 
   try {
     const token = process.env.HL_PRIVATE_TOKEN;
@@ -155,9 +182,9 @@ module.exports = async (req, res) => {
       Accept: 'application/json'
     };
     const body = {
-      locationId, firstName, email, tags,
+      locationId, firstName, email, tags: uniqueTags,
       state: state === 'OTHER' ? stateName : state,
-      source: 'Vitalism Club Membership Finder',
+      source: 'Vitalism Club Membership',
       country: state === 'OTHER' ? undefined : 'US'
     };
     const r = await fetch(HL_BASE + '/contacts/upsert', { method: 'POST', headers: H, body: JSON.stringify(body) });

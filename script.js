@@ -499,7 +499,7 @@
     { title: 'InBody 970 Body Composition Scan', url: './inbody-970.html', keywords: 'inbody 970 body composition scan muscle fat water balance metabolic weight assessment' },
     { title: 'Ultrasound Imaging', url: './ultrasound-imaging.html', keywords: 'ultrasound imaging musculoskeletal ultrasound orthopedic exam joints tendons ligaments nerves fascia assessment' },
     { title: 'Meet the Team', url: './connect-with-the-experts.html', keywords: 'connect with the experts about bio Dr Sara Jo Walton team experts medical director founder IRM' },
-    { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership vitality whole person health restoration founding member curriculum live Q&A quarterly resets vitality check-in member perks hormones GLP-1 virtual worldwide' },
+    { title: 'The Vitalism Club', url: './the-vitalism-club.html', keywords: 'vitalism club membership three tiers VIP Membership Inner Circle Concierge founder pricing vitality labs vitality blueprint live Q&A quarterly resets hormones GLP-1 peptides virtual worldwide' },
     { title: 'The Story Behind IRM', url: './story-behind-irm.html', keywords: 'story behind IRM Dr Walton personal story naturopathic regenerative medicine' },
     { title: 'Medicine is Broken. You\u2019re Not!\u2122', url: './book.html', keywords: 'Medicine is Broken You are Not book philosophy waitlist coming soon' },
     { title: 'Regenerative Medicine in Boise', url: './regenerative-medicine-boise.html', keywords: 'Boise Garden City Meridian Eagle Nampa Treasure Valley Idaho location clinic near me regenerative medicine' },
